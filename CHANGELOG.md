@@ -1,5 +1,11 @@
 # Change log
 
+## Unreleased: Domain 04 persuasion moves
+
+- Add [research note 011](research/011_persuasion_moves_in_offers.md): eleven persuasion moves with stable IDs (PM-01 to PM-11), how each misleads and the question that defeats it, sourced from holiday 2026 scam and fine-print reviews.
+- Map the moves into Domain 04 as research-informed exposure updates on existing threats (T-CT-010, T-CT-005, TC-06, T-CT-004). This expands what the domain examines; it does not add a control, change a count, or establish incidence, reach or severity.
+- Proposed for the owner, not made here: a recognition control (working name "Persuasion move recognition (logic check)"). The readiness model pins two extension controls per domain, so adding one is a model change. Version remains 3.0.0.
+
 ## Unreleased: README release highlights and embedded Star History
 
 - Bring the published 3.0 changes onto the root README with colored NEW, UPDATED, and RETAINED labels, practical outcomes, source links, and generated domain-control counts.

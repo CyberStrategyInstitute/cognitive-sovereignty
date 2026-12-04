@@ -47,6 +47,10 @@ These map additional mechanisms to existing threat IDs. They expand what this do
 |---|---|---|
 | T-CT-004 (added) | Synthetic testimony can borrow a real person’s or institution’s credibility. | [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md) |
 | T-CT-007 (added) | False or incomplete claims can persist through derivative copies. | [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md) |
+| T-CT-010 (added) | Offers and messages use persuasion moves (PM-01 free that isn't free, PM-02 too good to be true, PM-06 the wrong way to pay, PM-07 pay now or lose it, PM-09 false urgency) to turn a person, or an agent acting for them, into a payer. | [011](../research/011_persuasion_moves_in_offers.md) |
+| T-CT-005 (added) | Borrowed trust (PM-04) and the unasked offer (PM-10): a familiar name, a near-copy of one, or a sender who found you first stands in for proof of identity. | [011](../research/011_persuasion_moves_in_offers.md) |
+| TC-06 (added) | Appeal to scarcity (PM-08) and keep it secret (PM-05) fake a crowd or remove the second opinion that would check a claim. | [011](../research/011_persuasion_moves_in_offers.md) |
+| T-CT-004 (added) | False certainty (PM-03) and anchoring (PM-11): a firm promise or a first number stands in for the source and for the decision the person meant to make. | [011](../research/011_persuasion_moves_in_offers.md) |
 <!-- domain-exposure:end -->
 
 ## 3. Cascade Position

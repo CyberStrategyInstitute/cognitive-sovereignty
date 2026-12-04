@@ -159,6 +159,38 @@
           "research/007_evidence_lineage.md",
           "research/008_operator_objectives_and_persuasion.md"
         ]
+      },
+      {
+        "taxonomy_id": "T-CT-010",
+        "mechanism": "Offers and messages use persuasion moves (PM-01 free that isn't free, PM-02 too good to be true, PM-06 the wrong way to pay, PM-07 pay now or lose it, PM-09 false urgency) to turn a person, or an agent acting for them, into a payer.",
+        "mapping_change": "added",
+        "research_notes": [
+          "research/011_persuasion_moves_in_offers.md"
+        ]
+      },
+      {
+        "taxonomy_id": "T-CT-005",
+        "mechanism": "Borrowed trust (PM-04) and the unasked offer (PM-10): a familiar name, a near-copy of one, or a sender who found you first stands in for proof of identity.",
+        "mapping_change": "added",
+        "research_notes": [
+          "research/011_persuasion_moves_in_offers.md"
+        ]
+      },
+      {
+        "taxonomy_id": "TC-06",
+        "mechanism": "Appeal to scarcity (PM-08) and keep it secret (PM-05) fake a crowd or remove the second opinion that would check a claim.",
+        "mapping_change": "added",
+        "research_notes": [
+          "research/011_persuasion_moves_in_offers.md"
+        ]
+      },
+      {
+        "taxonomy_id": "T-CT-004",
+        "mechanism": "False certainty (PM-03) and anchoring (PM-11): a firm promise or a first number stands in for the source and for the decision the person meant to make.",
+        "mapping_change": "added",
+        "research_notes": [
+          "research/011_persuasion_moves_in_offers.md"
+        ]
       }
     ],
     "readiness_status": "Not assessed: no observed unit results are supplied",
