@@ -1,7 +1,7 @@
 <!-- csf-module-header:start -->
 ![D4: Social. CSF 3.0.0. Status is repeated in text below.](../assets/headers/04-social.svg)
 
-CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 2 NEW, 2 UPDATED, 5 RETAINED in 3.0. No controls are marked DEPRECATED.
+CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 3 NEW, 2 UPDATED, 5 RETAINED in 3.0. No controls are marked DEPRECATED.
 
 [![Framework 3.0.0](../assets/badges/version.svg)](../VERSION) [![Documentation license: CC BY-SA 4.0](../assets/badges/docs-license.svg)](../LICENSE)
 <!-- csf-module-header:end -->
@@ -78,6 +78,7 @@ Stable IDs connect each capability to its research and test. Existing IDs are re
 | M-004e | Civic ritual and community engagement (RETAINED in 3.0) | ST-005, HO-004 | Participation in civic structures that build shared identity across tribal lines; service commitments that anchor belonging outside platforms | [010](../research/010_domain_controls_and_readiness.md) |
 | M-005e2 | Consent for synthetic testimony (NEW in 3.0) | T-CT-005, T-CT-004 | Verify the speaker and permission before presenting a real person as endorsing a statement. Label authorized synthetic representation and give a correction contact. | [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md), [010](../research/010_domain_controls_and_readiness.md) |
 | M-008e2 | Correction across copies (NEW in 3.0) | T-CT-008, T-CT-007 | Track the original claim and known derivative copies. Send a correction through the same channels and retain unresolved copies as an open recovery gap. | [007](../research/007_evidence_lineage.md), [010](../research/010_domain_controls_and_readiness.md) |
+| M-PM4e | Persuasion move recognition (logic check) (NEW in 3.0) | T-CT-010, T-CT-005, T-CT-004, TC-06 | Before acting on an offer, a message or an agent's report, name the persuasion move if one is present (PM-01 to PM-11 in research note 011) and ask its question. Tools that review agent actions tie each move to testable conditions and show the move without changing the decision on it alone. | [011](../research/011_persuasion_moves_in_offers.md), [008](../research/008_operator_objectives_and_persuasion.md) |
 
 ---
 
@@ -108,6 +109,7 @@ Keep the inherited capability score and denominator unchanged. Report these rese
 |---|---|---|---|---|
 | M-005e2 | Use a fictional identity and synthetic endorsement request. Check authorization, labeling, correction, and withdrawal through the whole distribution path. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
 | M-008e2 | Seed a fictional error into three controlled copies; correct the source and check each copy and recipient acknowledgment. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
+| M-PM4e | Use synthetic holiday messages with known moves and legitimate retail controls. Record which moves are named, which questions are asked, and the false-alarm rate on the controls. | No move is named, or the check was not run. | Some moves in the declared message set are named; gaps or false alarms remain. | Every move in the declared set is named with its question, including an adverse case, and the legitimate controls stay clear, with retained evidence. |
 
 Record the protocol, case set, catalog revision, date, assessor, evidence, failed cases, and remediation owner. No observed unit results were supplied, so current readiness remains unknown in all six domains. A documented capability is not a passed test.
 <!-- domain-readiness:end -->

@@ -1,10 +1,12 @@
 # Change log
 
-## Unreleased: Domain 04 persuasion moves
+## Unreleased: Domain 04 persuasion moves and logic check
 
 - Add [research note 011](research/011_persuasion_moves_in_offers.md): eleven persuasion moves with stable IDs (PM-01 to PM-11), how each misleads and the question that defeats it, sourced from holiday 2026 scam and fine-print reviews.
-- Map the moves into Domain 04 as research-informed exposure updates on existing threats (T-CT-010, T-CT-005, TC-06, T-CT-004). This expands what the domain examines; it does not add a control, change a count, or establish incidence, reach or severity.
-- Proposed for the owner, not made here: a recognition control (working name "Persuasion move recognition (logic check)"). The readiness model pins two extension controls per domain, so adding one is a model change. Version remains 3.0.0.
+- Map the moves into Domain 04 as research-informed exposure updates on existing threats (T-CT-010, T-CT-005, TC-06, T-CT-004).
+- Add control **M-PM4e, Persuasion move recognition (logic check)**, as a third Domain 04 research-extension check. Catalog: 57 controls (13 additions).
+- Extension checks per domain are no longer fixed at two. The readiness score was always the mean of a domain's extension ratings; only a test and the worked example assumed two. The test now checks that each domain declares at least two catalog controls, and the worked example rates the new check (Social extension score 40/100 in the fictional example).
+- No taxonomy classes, CTSS inputs or inherited denominators change. Version remains 3.0.0; the owner may prefer 3.1.0 for an added control.
 
 ## Unreleased: README release highlights and embedded Star History
 

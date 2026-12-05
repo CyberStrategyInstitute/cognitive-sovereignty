@@ -1,6 +1,6 @@
 # Mitigation catalog
 
-Use the stable M-ID to connect research, implementation, assessment, and remediation. All 44 inherited IDs are retained; 20 are refined and 12 are added. Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).
+Use the stable M-ID to connect research, implementation, assessment, and remediation. All 44 inherited IDs are retained; 20 are refined and 13 are added. Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).
 
 [Search and filter controls](../docs/practice.html#controls) | [JSON](controls.json) | [Domain mappings](domains.json)
 
@@ -641,6 +641,24 @@ If it fails: Escalate unresolved distribution paths and keep the recovery gap op
 Why: Copy tracking measures known paths only; it cannot prove that every public copy was removed.
 
 Threats: T-CT-008, T-CT-007. Research: [007_evidence_lineage.md](../research/007_evidence_lineage.md), [010_domain_controls_and_readiness.md](../research/010_domain_controls_and_readiness.md).
+
+<a id="m-pm4e"></a>
+
+### M-PM4e: Persuasion move recognition (logic check)
+
+Status: NEW in the 3.0 comparison. Owner role: Workflow owner. Research-informed proposal; field effectiveness not established.
+
+Before acting on an offer, a message or an agent's report, name the persuasion move if one is present (PM-01 to PM-11 in research note 011) and ask its question. Tools that review agent actions tie each move to testable conditions and show the move without changing the decision on it alone.
+
+Expected outcome: A person or a reviewing tool names the move behind a risky offer and the question that checks it, before the action is taken.
+
+Check: Use synthetic holiday messages with known moves and legitimate retail controls. Record which moves are named, which questions are asked, and the false-alarm rate on the controls.
+
+If it fails: Record the missed move or false alarm, adjust the condition or the teaching example, and repeat the same message set.
+
+Why: Adds a recognition capability for persuasion moves that borrow social trust and now reach people through agents acting on their behalf. Gives tools stable move IDs to cite.
+
+Threats: T-CT-010, T-CT-005, T-CT-004, TC-06. Research: [011_persuasion_moves_in_offers.md](../research/011_persuasion_moves_in_offers.md), [008_operator_objectives_and_persuasion.md](../research/008_operator_objectives_and_persuasion.md).
 
 ## D5: Purpose & Moral
 

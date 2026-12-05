@@ -50,12 +50,12 @@
     },
     "controls.json": {
       "path": "docs/data/controls.json",
-      "sha256_utf8_lf": "0658756c41c78f160ffba1566a6d955dc7f5e622e3e24bbd4774c96bcccf91ff",
+      "sha256_utf8_lf": "f5eecdcfbbd07e580190156bb9ef93f17bec3ee976cfa5ca82d03d8971f027c4",
       "schema_version": "1.0"
     },
     "domains.json": {
       "path": "docs/data/domains.json",
-      "sha256_utf8_lf": "0c1e18ec71d3d8e2c46ed59d9c39bcea4ca258852c8b94a31451ecfd9726105c",
+      "sha256_utf8_lf": "693597c45f42389c16e5a59e12a57971f43433b7fcda307b8b869de40d02a502",
       "schema_version": "1.0"
     },
     "resources.json": {
@@ -83,7 +83,7 @@
     "items": 87,
     "signals": 217,
     "techniques": 18,
-    "controls": 56,
+    "controls": 57,
     "domains": 6,
     "resources": 11,
     "documentation_pages": 100

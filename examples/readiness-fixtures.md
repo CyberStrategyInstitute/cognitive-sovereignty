@@ -34,6 +34,10 @@ The fictional speaker is labeled synthetic, but permission for the endorsement i
 
 The fictional correction updates the source but misses two controlled copies. Rating 1. Track and retest all three copies.
 
+## M-PM4e
+
+The fictional team names the scarcity, false urgency and "free that isn't free" moves in eight synthetic holiday texts but misses the anchoring move in a renewal notice, and flags one legitimate retailer sale. Rating 3. Add an anchoring example and retest with the same set.
+
 ## M-015f2
 
 The fictional operator objective is recorded internally but its conflict is hidden from the decision-maker. Rating 2. Show the conflict and test comprehension.

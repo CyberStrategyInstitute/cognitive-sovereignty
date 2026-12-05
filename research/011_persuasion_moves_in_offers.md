@@ -4,7 +4,7 @@
 
 # 011: Persuasion moves in everyday offers and messages
 
-**Status:** research-informed proposal, Domain 04 (Social). Field effectiveness is not established. Each move below is a named reasoning error or pressure tactic that a person can learn to spot in an offer, a message or an agent's report before acting on it. The moves are mapped into Domain 04 as exposure updates on existing threats, and CSI's Agency Check ties each move to deterministic rules and prints it as a one-line "Logic check" on its card. A recognition control is proposed in the change log for the owner to decide.
+**Status:** research-informed proposal, Domain 04 (Social). Field effectiveness is not established. Each move below is a named reasoning error or pressure tactic that a person can learn to spot in an offer, a message or an agent's report before acting on it. The moves are mapped into Domain 04 as exposure updates on existing threats and feed control [M-PM4e](../resources/mitigation-catalog.md), Persuasion move recognition (logic check). CSI's Agency Check ties each move to deterministic rules and prints it as a one-line "Logic check" on its card.
 
 ## Why Domain 04
 
