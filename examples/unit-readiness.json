@@ -78,9 +78,15 @@
       "rating": 0,
       "evidence": "examples/readiness-fixtures.md#m-005g",
       "note": "Fictional outcome for learning the record format; not a personnel or unit measurement."
+    },
+    {
+      "control_id": "M-PM4e",
+      "rating": 3,
+      "evidence": "examples/readiness-fixtures.md#m-pm4e",
+      "note": "Fictional outcome for learning the record format; not a personnel or unit measurement."
     }
   ],
-  "catalog_revision": "sha256-utf8-lf:0658756c41c78f160ffba1566a6d955dc7f5e622e3e24bbd4774c96bcccf91ff",
+  "catalog_revision": "sha256-utf8-lf:f5eecdcfbbd07e580190156bb9ef93f17bec3ee976cfa5ca82d03d8971f027c4",
   "threat_assessment": {
     "kind": "synthetic",
     "method": "CTSS-existing-v1",

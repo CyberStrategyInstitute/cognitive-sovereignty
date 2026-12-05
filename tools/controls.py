@@ -32,7 +32,7 @@ def replace_block(text,key,body):
 def views():
     controls=read_json(ROOT/'resources/controls.json');domains=read_json(ROOT/'resources/domains.json')
     validate(controls,domains)
-    lines=['# Mitigation catalog','','Use the stable M-ID to connect research, implementation, assessment, and remediation. All 44 inherited IDs are retained; 20 are refined and 12 are added. Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).','','[Search and filter controls](../docs/practice.html#controls) | [JSON](controls.json) | [Domain mappings](domains.json)','']
+    lines=['# Mitigation catalog','','Use the stable M-ID to connect research, implementation, assessment, and remediation. All 44 inherited IDs are retained; 20 are refined and 13 are added. Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).','','[Search and filter controls](../docs/practice.html#controls) | [JSON](controls.json) | [Domain mappings](domains.json)','']
     results={}
     for d in domains:
         selected=[c for c in controls if c['domain_id']==d['id']]

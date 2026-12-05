@@ -1485,5 +1485,34 @@
       "3": "The path works in some declared cases; important gaps or evidence remain.",
       "5": "The path passes the declared case set, including an adverse case, with retained evidence."
     }
+  },
+  {
+    "id": "M-PM4e",
+    "domain_id": "D4",
+    "name": "Persuasion move recognition (logic check)",
+    "kind": "added",
+    "taxonomy": [
+      "T-CT-010",
+      "T-CT-005",
+      "T-CT-004",
+      "TC-06"
+    ],
+    "implementation": "Before acting on an offer, a message or an agent's report, name the persuasion move if one is present (PM-01 to PM-11 in research note 011) and ask its question. Tools that review agent actions tie each move to testable conditions and show the move without changing the decision on it alone.",
+    "owner_role": "Workflow owner",
+    "expected_outcome": "A person or a reviewing tool names the move behind a risky offer and the question that checks it, before the action is taken.",
+    "test": "Use synthetic holiday messages with known moves and legitimate retail controls. Record which moves are named, which questions are asked, and the false-alarm rate on the controls.",
+    "failure_response": "Record the missed move or false alarm, adjust the condition or the teaching example, and repeat the same message set.",
+    "research_notes": [
+      "research/011_persuasion_moves_in_offers.md",
+      "research/008_operator_objectives_and_persuasion.md"
+    ],
+    "evidence_status": "Research-informed proposal; field effectiveness not established",
+    "readiness_profile": "research-extension-v1",
+    "rationale": "Adds a recognition capability for persuasion moves that borrow social trust and now reach people through agents acting on their behalf. Gives tools stable move IDs to cite.",
+    "anchors": {
+      "0": "No move is named, or the check was not run.",
+      "3": "Some moves in the declared message set are named; gaps or false alarms remain.",
+      "5": "Every move in the declared set is named with its question, including an adverse case, and the legitimate controls stay clear, with retained evidence."
+    }
   }
 ]

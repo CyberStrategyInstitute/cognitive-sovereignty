@@ -1,6 +1,6 @@
 # Complete CSF page map
 
-99 Markdown and HTML pages are listed, including section indexes, contribution templates, research notes, assessment resources, and historical reports. This map is generated from repository files. Stable PAGE IDs are derived from paths.
+100 Markdown and HTML pages are listed, including section indexes, contribution templates, research notes, assessment resources, and historical reports. This map is generated from repository files. Stable PAGE IDs are derived from paths.
 
 Framework 3.0.0 is published. New standards documentation in this follow-up is distinguished from changes already delivered in 3.0. [Baseline and change meanings](REPOSITORY_REVIEW.md#change-labels).
 
@@ -147,6 +147,7 @@ Framework 3.0.0 is published. New standards documentation in this follow-up is d
 | [008: Make the purpose of advice visible](research/008_operator_objectives_and_persuasion.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [009: Help people understand and leave an AI relationship](research/009_relational_influence.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [010: Put research into domain controls](research/010_domain_controls_and_readiness.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
+| [011: Persuasion moves in everyday offers and messages](research/011_persuasion_moves_in_offers.md) | NEW after published 3.0 baseline | Research documentation; study and effectiveness limits apply |
 | [Research that supports decisions](research/README.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [Weekly intake: keep every relevant item](research/intake/README.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
 | [CSF research report: week ending 2026-09-21](research/intake/reports/2026-09-21.md) | NEW in 3.0 | Historical record; original body preserved |

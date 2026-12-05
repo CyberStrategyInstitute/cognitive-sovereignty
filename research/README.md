@@ -44,6 +44,7 @@ Do not add another score for research popularity. Strong contrary evidence belon
 - [008_operator_objectives_and_persuasion.md](008_operator_objectives_and_persuasion.md)
 - [009_relational_influence.md](009_relational_influence.md)
 - [010_domain_controls_and_readiness.md](010_domain_controls_and_readiness.md)
+- [011_persuasion_moves_in_offers.md](011_persuasion_moves_in_offers.md)
 - [evidence.json](evidence.json)
 - [intake/](intake/README.md)
 - [proof-update-2026-11-07.md](proof-update-2026-11-07.md)

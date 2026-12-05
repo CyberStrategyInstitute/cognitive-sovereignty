@@ -17,8 +17,10 @@ class ControlTests(unittest.TestCase):
     def test_inherited_denominators_and_unique_ids(self):
         validate(self.controls,self.domains)
         self.assertEqual([6,8,6,7,8,9],[len(d['baseline_controls']) for d in self.domains])
-        self.assertEqual([2]*6,[len(d['extension_controls']) for d in self.domains])
-        self.assertEqual(56,len(self.controls))
+        # Extension checks per domain are not capped: each domain declares at least two, and every one is a catalog control.
+        ids={c['id'] for c in self.controls}
+        self.assertTrue(all(len(d['extension_controls'])>=2 and set(d['extension_controls'])<=ids for d in self.domains))
+        self.assertEqual(sum(len(d['baseline_controls'])+len(d['extension_controls']) for d in self.domains),len(self.controls))
         refined=[c for c in self.controls if c['kind']=='refined']
         self.assertEqual(20,len(refined))
         self.assertTrue(all(c['previous_implementation'] and c['previous_readiness_anchors'] and c['readiness_anchors'] for c in refined))
@@ -39,7 +41,7 @@ class ControlTests(unittest.TestCase):
     def test_sample_calculation_and_catalog_pin(self):
         result=assess(self.sample)
         self.assertEqual(56,score(self.sample['threat_assessment']['inputs']))
-        self.assertEqual([10,30,20,30,30,10],[d['profiles']['research-extension-v1']['score'] for d in result['domains']])
+        self.assertEqual([10,30,20,40,30,10],[d['profiles']['research-extension-v1']['score'] for d in result['domains']])
         self.assertEqual('sha256-utf8-lf:'+hashlib.sha256((ROOT/'resources/controls.json').read_text(encoding='utf-8').encode()).hexdigest(),self.sample['catalog_revision'])
 
     def test_invalid_or_unsupported_ratings_are_rejected(self):

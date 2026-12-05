@@ -26,18 +26,18 @@ CTSS is **56/100**: `3*5 + 4*6 + 1*4 + 3*3 + 2*2`. This is a synthetic scenario 
 
 ## 3. Select and test capabilities across all six domains
 
-The [catalog](../resources/mitigation-catalog.md) defines each check, outcome, failure response, and research link. This example rates only the two new research-extension checks per domain. The inherited 44 capabilities remain unassessed. The two profiles must not be combined.
+The [catalog](../resources/mitigation-catalog.md) defines each check, outcome, failure response, and research link. This example rates only the research-extension checks in each domain (two in most domains, three in Social). The inherited 44 capabilities remain unassessed. The two profiles must not be combined.
 
 | Domain | Research-extension controls | Ratings | Extension score | Inherited readiness |
 |---|---|---|---:|---|
 | Biological | M-014b, M-016b | 1, 0 | 10/100 | Unknown, 0/6 rated |
 | Cognitive | M-007c2, M-008c | 2, 1 | 30/100 | Unknown, 0/8 rated |
 | Emotional | M-005d2, M-016d2 | 1, 1 | 20/100 | Unknown, 0/6 rated |
-| Social | M-005e2, M-008e2 | 2, 1 | 30/100 | Unknown, 0/7 rated |
+| Social | M-005e2, M-008e2, M-PM4e | 2, 1, 3 | 40/100 | Unknown, 0/7 rated |
 | Purpose & Moral | M-015f2, M-HO5f2 | 2, 1 | 30/100 | Unknown, 0/8 rated |
 | Digital & AI Symbiosis | M-006g2, M-005g | 1, 0 | 10/100 | Unknown, 0/9 rated |
 
-Each extension score uses `(rating 1 + rating 2) / 10 * 100`. Evidence and fictional failure details are linked from the JSON record. None of these numbers establishes personal fitness, clinical status, mission readiness, or effective protection. No observed readiness increase can be inferred.
+Each extension score is the mean of the domain's extension ratings times 20: `(sum of ratings) / (5 * number of checks) * 100`. A domain can hold any number of extension checks; the score is unknown until every one is rated. Evidence and fictional failure details are linked from the JSON record. None of these numbers establishes personal fitness, clinical status, mission readiness, or effective protection. No observed readiness increase can be inferred.
 
 ## 4. Assign repairs and retain failures
 
