@@ -10,7 +10,9 @@ CSF 3.0.0. Documentation: NEW in 3.0. Repository documentation; implementation l
 
 CSF monitoring should answer three questions: What did we check? What changed? What should we do?
 
-The main baseline is the [complete weekly intake](../research/intake/reports/baseline.md), with 87 item-level provisional scores and original analysis from the supplied editions. Use [the event ledger method](../research/intake/README.md) and [weekly research instruction](weekly-intake-prompt.md) for ongoing work. The six broad scenarios below are a separate exercise, not a substitute for item-level research or historical trends.
+The main baseline is the [complete weekly intake](../research/intake/reports/baseline.md), with 99 item-level provisional scores (87 original and 12 December additions) and original analysis from the supplied editions. Use [the event ledger method](../research/intake/README.md) and [weekly research instruction](weekly-intake-prompt.md) for ongoing work. The six broad scenarios below are a separate exercise, not a substitute for item-level research or historical trends.
+
+Use the [December measurement protocol](influence-exposure-exit-protocol.md) for influence, sequence, provenance, feed choice, context, and usable exit. No observed results were added by this update.
 
 ## What works now
 
@@ -90,6 +92,7 @@ Use [the readiness worksheet](../resources/readiness-worksheet.md), [catalog](..
 - [assessments.json](assessments.json)
 - [automation-update-2026-11-07.json](automation-update-2026-11-07.json)
 - [example-measurements.json](example-measurements.json)
+- [influence-exposure-exit-protocol.md](influence-exposure-exit-protocol.md)
 - [latest.json](latest.json)
 - [latest.md](latest.md)
 - [measurements.json](measurements.json)

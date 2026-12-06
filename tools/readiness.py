@@ -1,11 +1,26 @@
 """Score evidenced domain capability checks separately from event CTSS."""
-import argparse,json
+import argparse,json,hashlib
 from tools.csf import ROOT, read_json
 
 
+def catalog_for(record):
+    """Resolve a declared local catalog hash, preserving historical criteria."""
+    path=ROOT/'resources/controls.json'
+    revision='sha256-utf8-lf:'+hashlib.sha256(path.read_text(encoding='utf-8').encode()).hexdigest()
+    if record.get('catalog_revision')==revision:
+        return read_json(path),read_json(ROOT/'resources/domains.json')
+    for path in sorted((ROOT/'resources/catalog-history').glob('*.json')):
+        archived=read_json(path)
+        text=json.dumps(archived['controls'],ensure_ascii=False,indent=2)+'\n'
+        actual='sha256-utf8-lf:'+hashlib.sha256(text.encode()).hexdigest()
+        if archived['catalog_revision']!=actual:raise ValueError('Archived catalog hash mismatch')
+        if record.get('catalog_revision')==actual:return archived['controls'],archived['domains']
+    raise ValueError('Unknown catalog revision; retain its catalog before assessment')
+
+
 def assess(record,controls=None,domains=None):
-    controls=controls or read_json(ROOT/'resources/controls.json')
-    domains=domains or read_json(ROOT/'resources/domains.json')
+    if controls is None and domains is None:controls,domains=catalog_for(record)
+    elif controls is None or domains is None:raise ValueError('Supply both controls and domain mappings')
     known={c['id'] for c in controls};ratings={}
     for field in ['id','kind','assessment_date','scope','protocol','case_set','assessor','catalog_revision']:
         if not record.get(field):raise ValueError('Readiness record missing '+field)

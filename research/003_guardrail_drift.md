@@ -1,5 +1,5 @@
 <!-- csf-research-status:start -->
-**UPDATED in 3.0.** Research note 003. Published as documentation in CSF 3.0.0; proposal, source-review, and validation limits below remain in force.
+**UPDATED in 3.0.** Research note 003. CSF 3.0.0 documentation; proposal, source-review, and validation limits below remain in force. This label does not establish approval or publication of a new change.
 <!-- csf-research-status:end -->
 
 # Research: Guardrail and Model Drift, the Invisible Substrate Pair

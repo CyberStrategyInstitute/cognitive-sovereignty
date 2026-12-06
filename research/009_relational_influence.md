@@ -1,5 +1,5 @@
 <!-- csf-research-status:start -->
-**NEW in 3.0.** Research note 009. Published as documentation in CSF 3.0.0; proposal, source-review, and validation limits below remain in force.
+**NEW in 3.0.** Research note 009. CSF 3.0.0 documentation; proposal, source-review, and validation limits below remain in force. This label does not establish approval or publication of a new change.
 <!-- csf-research-status:end -->
 
 # 009: Help people understand and leave an AI relationship
@@ -29,6 +29,10 @@ Begin with a source review and product-interface checks. Expand testing only whe
 [M-003d: Emotional awareness training](../resources/mitigation-catalog.md#m-003d), [M-003d2: Rapid recovery access](../resources/mitigation-catalog.md#m-003d2), [M-016b: Limits on sensitive-state targeting](../resources/mitigation-catalog.md#m-016b), [M-005d2: Relationship role and exit clarity](../resources/mitigation-catalog.md#m-005d2), [M-016d2: Vulnerability-sensitive advice review](../resources/mitigation-catalog.md#m-016d2), [M-005g: Memory, bystander consent, and exit](../resources/mitigation-catalog.md#m-005g).
 
 Use [the readiness worksheet](../resources/readiness-worksheet.md) to retain results. These mappings are documented design decisions, not evidence of field effectiveness.
+
+## December evidence and control follow-up
+
+[Research note 012](012_influence_exposure_and_exit.md) adds the December 4 intake, source corrections, nine dated control refinements, and sequence-exposure control M-SEQg. Use its [measurement protocol](../monitoring/influence-exposure-exit-protocol.md) for test definitions and limits. These are proposals for review; they do not establish field effectiveness or overwrite this note's original evidence.
 
 <!-- csf-return-navigation:start -->
 [Repository home](../README.md) · [Complete page map](../PAGE_MAP.md) · [Resources](../resources/README.md) · [Research](README.md) · [Data catalog](../docs/data/catalog.json) · [Section index](README.md)

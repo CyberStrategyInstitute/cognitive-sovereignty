@@ -10,6 +10,8 @@ CSF 3.0.0. Documentation: NEW in 3.0. Repository documentation; implementation l
 
 Start with [the catalog](../docs/data/catalog.json). Stable IDs connect taxonomy, event assessments, source signals, lenses, domain controls, assessment resources, and roadmap status. Every result should retain source, assessment date, method, scope, baseline, and provisional status.
 
+December intake preserves `evidence_family`, source/event dates, `intake_timing`, source corrections, and related research in canonical and exported event records. Related publications are not independent replications. Control `latest_change` and `guidance_history` distinguish new guidance from the published baseline. Readiness resolves pinned local catalogs from `resources/catalog-history/`; unknown hashes are rejected. These are additive fields; CTSS, existing IDs, and the three read-only MCP tools are unchanged.
+
 ## Read the data
 
 The repository JSON files are canonical. `docs/data/` is a generated, smaller static export for GitHub Pages and clients. The catalog includes hashes of those exports. Pin a commit for a reproducible assessment; a `main` URL can change. Schemas live under [schemas](../schemas/README.md).

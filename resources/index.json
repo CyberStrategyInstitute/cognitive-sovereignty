@@ -64,5 +64,11 @@
     "title": "Plan a bounded pilot",
     "path": "monitoring/pilot-plan.md",
     "outcome": "Set benefit, burden, consent, and stop criteria before participant work."
+  },
+  {
+    "id": "RES-12",
+    "title": "Test influence, sequence exposure, and usable exit",
+    "path": "monitoring/influence-exposure-exit-protocol.md",
+    "outcome": "Declare measurements and cases before testing; preserve missing evidence and separate CTSS from capability."
   }
 ]

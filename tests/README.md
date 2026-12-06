@@ -16,6 +16,7 @@ Use this index to find the section’s documents, tools, and data. Source record
 - [check_dashboards.cjs](check_dashboards.cjs)
 - [check_mcp.py](check_mcp.py)
 - [test_controls.py](test_controls.py)
+- [test_december_intake.py](test_december_intake.py)
 - [test_evidence.py](test_evidence.py)
 - [test_integration.py](test_integration.py)
 - [test_presentation.py](test_presentation.py)

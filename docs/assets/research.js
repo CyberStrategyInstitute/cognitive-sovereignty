@@ -120,6 +120,12 @@ function showScorecard(event) {
     el("h4", "Evidence and limits"),
     el("p", event.source_review),
   );
+  if (event.evidence_family) {
+    panel.append(el("p", "Evidence family: " + event.evidence_family + ". Related publications are not independent replications."));
+    panel.append(el("p", "Publication: " + (event.publication_date || "Exact day unresolved") + ". Event: " + (event.event_date || "Exact day unresolved") + ". Intake: " + event.intake_timing));
+    for (const correction of event.source_corrections || []) panel.append(el("p", correction));
+    for (const note of event.related_research || []) panel.append(link("Research decision and control changes", repo + note));
+  }
   const sources = el("ul");
   event.source_urls.forEach((url, i) => {
     const li = el("li");

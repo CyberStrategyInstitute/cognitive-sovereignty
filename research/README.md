@@ -23,6 +23,8 @@ The [weekly intake baseline](intake/reports/baseline.md) preserves the full supp
 | [010: Domain controls and readiness](010_domain_controls_and_readiness.md) | Connect the research to each domain’s controls, checks, and assessment |
 | [Scoring correction](scoring-correction-2026-11-07.md) | Understand the arithmetic repair and its limits |
 
+Latest addition: [012: Measure influence, repeated exposure, and the ability to leave](012_influence_exposure_and_exit.md). It links the [December 4 individual assessments](intake/reports/2026-12-04.md), nine control refinements, M-SEQg, and a proposed test protocol. Source review is partial and explicit; no field effectiveness is claimed.
+
 ## Add one useful record
 
 Use an official paper or direct record where possible. Record the publication date separately from the date reviewed. Say whether we read an abstract, full paper, code, or reproduced an experiment. List the tested population or system when known. State what would change our recommendation. Keep model capability, delivery, human exposure, behavior change, persistence, and recovery separate.
@@ -45,6 +47,7 @@ Do not add another score for research popularity. Strong contrary evidence belon
 - [009_relational_influence.md](009_relational_influence.md)
 - [010_domain_controls_and_readiness.md](010_domain_controls_and_readiness.md)
 - [011_persuasion_moves_in_offers.md](011_persuasion_moves_in_offers.md)
+- [012_influence_exposure_and_exit.md](012_influence_exposure_and_exit.md)
 - [evidence.json](evidence.json)
 - [intake/](intake/README.md)
 - [proof-update-2026-11-07.md](proof-update-2026-11-07.md)

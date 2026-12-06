@@ -2,6 +2,8 @@
 
 Select a scoped workflow and the relevant [mitigation IDs](mitigation-catalog.md). Keep the six domain results separate. A high threat CTSS means greater assessed severity; a high capability rating means stronger performance on the declared checks. They are not interchangeable and must not be subtracted to invent residual risk.
 
+The November 7 fictional example remains pinned to its archived pre-December catalog in [catalog history](catalog-history/pre-december-2026.json). The readiness tool resolves that local hash, preserving its criteria and denominator. Current-catalog assessments include M-SEQg; an unrated new check stays unknown. Do not update an old catalog pin without a new assessment and evidence.
+
 ## Record the assessment
 
 | Field | Record |

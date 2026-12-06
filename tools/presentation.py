@@ -103,13 +103,13 @@ def decorate(path,text):
         controls=read_json(ROOT/'resources/controls.json')
         counts=Counter(STATUS_LABELS[c['kind']] for c in controls if c['domain_id']==ident)
         text_status=f'CSF {VERSION}. Documentation: {change(path,baseline)}. {role(path)}.'
-        if ident.startswith('D') and ident[1:].isdigit():text_status+=f" Control comparison: {counts['NEW']} NEW, {counts['UPDATED']} UPDATED, {counts['RETAINED']} RETAINED in 3.0. No controls are marked DEPRECATED."
+        if ident.startswith('D') and ident[1:].isdigit():text_status+=f" Control comparison: {counts['NEW']} NEW, {counts['UPDATED']} UPDATED, {counts['RETAINED']} RETAINED versus pre-3.0, including later additions. No controls are marked DEPRECATED."
         body=f'![{ident}: {label}. CSF {VERSION}. Status is repeated in text below.]({badge})\n\n{text_status}'
         badges=f'[![Framework {VERSION}]({relative(path,"assets/badges/version.svg")})]({relative(path,"VERSION")}) [![Documentation license: CC BY-SA 4.0]({relative(path,"assets/badges/docs-license.svg")})]({relative(path,"LICENSE")})'
         text=managed(text,'csf-module-header',body+'\n\n'+badges,prepend=True)
     elif path.parent==ROOT/'research' and re.match(r'\d{3}_',path.name):
         baseline=read_json(ROOT/'docs/repository-baseline.json')
-        label=f'**{change(path,baseline)}.** Research note {path.name[:3]}. Published as documentation in CSF {VERSION}; proposal, source-review, and validation limits below remain in force.'
+        label=f'**{change(path,baseline)}.** Research note {path.name[:3]}. CSF {VERSION} documentation; proposal, source-review, and validation limits below remain in force. This label does not establish approval or publication of a new change.'
         text=managed(text,'csf-research-status',label,prepend=True)
     nav=f'[Repository home]({relative(path,"README.md")}) · [Complete page map]({relative(path,"PAGE_MAP.md")}) · [Resources]({relative(path,"resources/README.md")}) · [Research]({relative(path,"research/README.md")}) · [Data catalog]({relative(path,"docs/data/catalog.json")})'
     if module in MODULES:
@@ -125,6 +125,8 @@ def badge(label,value,color):
 
 def release_highlights(controls):
     """Show published 3.0 changes where a first-time reader can find them."""
+    published=set(read_json(ROOT/'docs/repository-baseline.json')['framework_release']['control_ids'])
+    controls=[c for c in controls if c['id'] in published]
     counts=Counter(STATUS_LABELS[c['kind']] for c in controls)
     lines=['## What changed in v3.0', '',
         'CSF 3.0 connects a news item to a score, a proposed action, a domain control, and a readiness check. You can trace why a judgment was made, repeat the assessment, and compare later results using the same method.', '',

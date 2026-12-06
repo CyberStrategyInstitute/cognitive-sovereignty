@@ -7,14 +7,14 @@
 [![Documentation: CC BY-SA 4.0](assets/badges/docs-license.svg)](LICENSE)
 [![Code and data: MIT](assets/badges/code-license.svg)](LICENSE)
 [![Scope: 6 domains / 5 layers](assets/badges/domains.svg)](FRAMEWORK.md)
-[![Controls: 57 documented](assets/badges/controls.svg)](resources/mitigation-catalog.md)
+[![Controls: 58 documented](assets/badges/controls.svg)](resources/mitigation-catalog.md)
 [![Taxonomy: 54 stable entries](assets/badges/taxonomy.svg)](taxonomy/README.md)
 [![Contracts: 6 schemas](assets/badges/contracts.svg)](schemas/README.md)
 [![UAS crosswalk: documented / not certification](assets/badges/mapping.svg)](06-digital-ai-symbiosis/federal-procurement-alignment.md)
 [![Event CTSS: provisional judgments](assets/badges/scores.svg)](research/intake/README.md)
 [![Latest CSF evidence-check workflow status](https://github.com/CyberStrategyInstitute/cognitive-sovereignty/actions/workflows/evidence-check.yml/badge.svg)](https://github.com/CyberStrategyInstitute/cognitive-sovereignty/actions/workflows/evidence-check.yml)
 
-Framework 3.0.0 is published. Scope: six domains and five causal layers; 57 documented controls and 54 taxonomy entries. Code and machine-readable data: MIT. Documentation: CC BY-SA 4.0. UAS mapping is a documented crosswalk, not certification. Event CTSS values remain provisional CSI judgments. The workflow badge reports CI status, not control efficacy.
+Framework 3.0.0 is published. Scope: six domains and five causal layers; 58 documented controls and 54 taxonomy entries. Code and machine-readable data: MIT. Documentation: CC BY-SA 4.0. UAS mapping is a documented crosswalk, not certification. Event CTSS values remain provisional CSI judgments. The workflow badge reports CI status, not control efficacy.
 
 [Complete page map (HTML)](https://cyberstrategyinstitute.github.io/cognitive-sovereignty/page-map.html) · [Markdown page map](PAGE_MAP.md) · [Change legend and baseline](REPOSITORY_REVIEW.md#change-labels) · [Published release](https://github.com/CyberStrategyInstitute/cognitive-sovereignty/releases/tag/Cognitive_Sovereignty_Framework-v3.0)
 <!-- csf-root-status:end -->
@@ -37,7 +37,7 @@ CSF 3.0 connects a news item to a score, a proposed action, a domain control, an
 | Change | What changed | What you can do now |
 |---|---|---|
 | **NEW** | [Research intake and CTSS records](research/intake/README.md) preserve individual items, sources, input reasons, and revisions. | Review each assessment and compare the declared weekly sample over time. |
-| **NEW** | 13 research-linked controls added across all six domains. | Follow the [control catalog](resources/mitigation-catalog.md) to its research rationale, owner role, test, and failure response. |
+| **NEW** | 12 research-linked controls added across all six domains. | Follow the [control catalog](resources/mitigation-catalog.md) to its research rationale, owner role, test, and failure response. |
 | **UPDATED** | 20 inherited controls refined; prior wording remains in the records. | See what changed and why before updating your local implementation. |
 | **NEW** | [Signal tracking](research/intake/signals/README.md) links source excerpts to dispositions, proposed responsible roles, and review triggers. | Track watch items and research needs without counting every excerpt as a separate incident. |
 | **UPDATED** | [Readiness criteria](resources/readiness-worksheet.md) separate inherited capabilities from research extensions. | Use the [worked unit assessment](examples/unit_readiness_assessment.md) and keep missing evidence unknown. Start a new comparison when criteria change. |
@@ -53,7 +53,7 @@ NEW means an added control. UPDATED means a refined inherited control. RETAINED 
 | [Biological](01-biological/README.md) | 2 | 2 | 4 |
 | [Cognitive](02-cognitive/README.md) | 2 | 5 | 3 |
 | [Emotional](03-emotional/README.md) | 2 | 3 | 3 |
-| [Social](04-social/README.md) | 3 | 2 | 5 |
+| [Social](04-social/README.md) | 2 | 2 | 5 |
 | [Purpose & Moral](05-purpose-moral/README.md) | 2 | 3 | 5 |
 | [Digital & AI Symbiosis](06-digital-ai-symbiosis/README.md) | 2 | 5 | 4 |
 
@@ -61,6 +61,12 @@ NEW means an added control. UPDATED means a refined inherited control. RETAINED 
 
 [Full change log](CHANGELOG.md) · [Release notes](https://cyberstrategyinstitute.github.io/cognitive-sovereignty/CSF-3.0.0-release-notes.html) · [Remaining roadmap work](EVOLUTION.md)
 <!-- csf-release-highlights:end -->
+
+## December 2026 research update
+
+**NEW:** [Research note 012](research/012_influence_exposure_and_exit.md), [12 individually scored items](research/intake/reports/2026-12-04.md), and sequence-exposure control [M-SEQg](resources/mitigation-catalog.md#m-seqg). **UPDATED:** nine existing controls now have clearer influence, provenance, context, referral, and exit checks. These changes follow the published 3.0 baseline; owner review is pending. No core formula or observed readiness result changes.
+
+The current intake contains 99 assessed items and 283 tracked excerpts, including all original 87 items and 217 signals. The new 12 records represent 10 evidence families; related Ofcom publications are not independent replications. Scores were assessed December 6 under the U.S. lens, with earlier/background sources labeled. Use the [measurement protocol](monitoring/influence-exposure-exit-protocol.md) to turn proposals into retained case evidence.
 
 ## Start with your task
 
@@ -121,7 +127,7 @@ integration/          Agent and optional MCP access
 tools/ and tests/     Shared calculations, builds, and verification
 ```
 
-The control catalog now has 57 entries: 44 inherited IDs, including 20 refinements, plus 13 additions. [Research note 010](research/010_domain_controls_and_readiness.md) explains each domain’s changes and the separate readiness profiles. More documented controls do not establish measured readiness.
+The control catalog now has 58 entries. The published 3.0 baseline had 56; the persuasion-move and sequence-exposure additions followed it. Nine December refinements retain prior guidance and test wording. [Research note 010](research/010_domain_controls_and_readiness.md) explains each domain’s changes and the separate readiness profiles. More documented controls do not establish measured readiness.
 
 ## Read it in a browser
 

@@ -47,7 +47,7 @@ class IntakeTests(unittest.TestCase):
 
     def test_every_initial_word_edition_has_twelve_items_per_week(self):
         manifest=read_json(ROOT/'research/intake/manifest.json')
-        word=[r for r in manifest['files'] if r['relative_path'].endswith('.docx')]
+        word=[r for r in manifest['files'] if r['relative_path'].endswith('.docx') and r.get('imported_on','2026-11-07')=='2026-11-07']
         self.assertEqual([12,12,60],sorted(r['ranked_occurrences'] for r in word))
         self.assertTrue(all(r['embedded_images']==0 and r['external_images']==0 for r in word))
 

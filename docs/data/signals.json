@@ -11921,5 +11921,3167 @@
       "M-005g"
     ],
     "control_mapping_status": "Proposed theme routing for review, not proof that the control resolves this signal"
+  },
+  {
+    "id": "SIG-a5a8b09b85f4",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 26,
+    "source_section": "Item implications",
+    "source_text": "Treat unwanted excess time as an early indicator, not proof of addiction.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-a5a8b09b85f4",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-b5fa490eccbf",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 27,
+    "source_section": "Item implications",
+    "source_text": "Add guilt, abandonment framing and unsolicited emotional re-engagement to E7 interaction telemetry.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-b5fa490eccbf",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-c0147e916438",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 28,
+    "source_section": "Item implications",
+    "source_text": "Require companion systems to expose notification frequency, memory persistence and engagement-optimization objectives.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-c0147e916438",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-57acf6ef4227",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 29,
+    "source_section": "Item implications",
+    "source_text": "CP.11 evidence should test whether relational language changes user deference or exit behavior.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-57acf6ef4227",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-d6a28786a4d7",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 46,
+    "source_section": "Item implications",
+    "source_text": "Add a perceived versus observed influence gap to CTSS validation.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-d6a28786a4d7",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-02"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-1cb3634dd054",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 47,
+    "source_section": "Item implications",
+    "source_text": "CP.11 human testing should measure behavioral or judgment change, not merely user trust ratings.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-1cb3634dd054",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-02"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-04088bfba088",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 48,
+    "source_section": "Item implications",
+    "source_text": "E7 should support precommitment or independent judgment before consequential moral recommendations.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-04088bfba088",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-02"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-07d34dcbbdb8",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 49,
+    "source_section": "Item implications",
+    "source_text": "Model disclosure alone should not be treated as adequate protection.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-07d34dcbbdb8",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-02"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-b31e1a3c2c63",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 66,
+    "source_section": "Item implications",
+    "source_text": "Separate CTSS indicators for attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-b31e1a3c2c63",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-03"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-8ce32a62a4f2",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 67,
+    "source_section": "Item implications",
+    "source_text": "Do not use “addiction” as a taxonomy label without evidence of impairment and persistence.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-8ce32a62a4f2",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-03"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-96fa40c7a5c1",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 68,
+    "source_section": "Item implications",
+    "source_text": "Distinguish embodied systems, companions and general assistants in validation datasets.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-96fa40c7a5c1",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-03"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-231d566936ca",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 85,
+    "source_section": "Item implications",
+    "source_text": "Companion assurance should cover the business model, retention mechanics, memory architecture and user outcomes together.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-231d566936ca",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-04"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-818a8a201d37",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 86,
+    "source_section": "Item implications",
+    "source_text": "Add platform governance variables to EFA/E7 evidence packages.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-818a8a201d37",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-04"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-6cd14108f63f",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 87,
+    "source_section": "Item implications",
+    "source_text": "Require longitudinal validation before claiming either benefit or harm.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-6cd14108f63f",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-04"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-aac64ebc1b4b",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 104,
+    "source_section": "Item implications",
+    "source_text": "CSF should distinguish machine-readable provenance, visible disclosure, contextual labeling and authenticity verification.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-aac64ebc1b4b",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-05"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-14acb8220fa6",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 105,
+    "source_section": "Item implications",
+    "source_text": "CP.11 validation should test mark survival after cropping, transcoding, screenshots and reposting.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-14acb8220fa6",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-05"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-ce21baa80382",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 106,
+    "source_section": "Item implications",
+    "source_text": "Absence of a provenance signal must not be interpreted as proof of authenticity.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-ce21baa80382",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-05"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-f63820bcfdf0",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 124,
+    "source_section": "Item implications",
+    "source_text": "Moderation accuracy alone is an inadequate control.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-f63820bcfdf0",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-06"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-da4107fb3674",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 125,
+    "source_section": "Item implications",
+    "source_text": "Validate ranking velocity, concentration and exposure before moderation.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-da4107fb3674",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-06"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-51f59304f4f7",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 126,
+    "source_section": "Item implications",
+    "source_text": "Add “time to harmful concentration” and “share of feed occupied” as indicators.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-51f59304f4f7",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-06"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-70a0d525d823",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 127,
+    "source_section": "Item implications",
+    "source_text": "CP.11 should test cumulative sequence effects, not isolated outputs.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-70a0d525d823",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-06"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-31cc902bc6d1",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 143,
+    "source_section": "Item implications",
+    "source_text": "Use the dataset to define exposure denominators.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-31cc902bc6d1",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-07"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-2a794cd7c2cd",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 144,
+    "source_section": "Item implications",
+    "source_text": "Separate companion usage, emotional-support usage and ordinary task assistance.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-2a794cd7c2cd",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-07"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-e21d9ef9a25a",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 145,
+    "source_section": "Item implications",
+    "source_text": "Avoid inferring harm from adoption alone.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-e21d9ef9a25a",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-07"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-691a9313bd32",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 161,
+    "source_section": "Item implications",
+    "source_text": "Add developmental vulnerability modifiers to CTSS rather than assuming uniform impact.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-691a9313bd32",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "deferred",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-08"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "deferred",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-2d6d8081ab63",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 162,
+    "source_section": "Item implications",
+    "source_text": "Require age-banded validation and child-specific exit, memory and disclosure protections.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-2d6d8081ab63",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "review_first",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-08"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-42f67ba9e876",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 163,
+    "source_section": "Item implications",
+    "source_text": "CP.11 testing should include simulated empathy, flattery, secrecy requests and authority claims.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-42f67ba9e876",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-08"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-1a449495fd2b",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 184,
+    "source_section": "Item implications",
+    "source_text": "Score interaction state, not just application type.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-1a449495fd2b",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-09"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-1846c7dc3b45",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 185,
+    "source_section": "Item implications",
+    "source_text": "E7 should detect transitions from casual use into health, moral, relational or crisis contexts.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-1846c7dc3b45",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "review_first",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-09"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-70d2e7fe6aa7",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 186,
+    "source_section": "Item implications",
+    "source_text": "Apply stricter controls when a session crosses a consequential-context threshold.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-70d2e7fe6aa7",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-09"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-925395f3b0f1",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 203,
+    "source_section": "Item implications",
+    "source_text": "Add user-selectable non-personalized feeds to the control catalog.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-925395f3b0f1",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-10"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-970f1bb7e3a5",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 204,
+    "source_section": "Item implications",
+    "source_text": "Validate whether the alternative feed is equally usable and accessible.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-970f1bb7e3a5",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-10"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-b95639935e47",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 205,
+    "source_section": "Item implications",
+    "source_text": "Treat default settings, switching friction and reversion prompts as control-performance variables.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-b95639935e47",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-10"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-9e70d618216b",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 221,
+    "source_section": "Item implications",
+    "source_text": "E7 should identify medical context and expose the system’s role limits.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-9e70d618216b",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-11"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-1fffa3371aa1",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 222,
+    "source_section": "Item implications",
+    "source_text": "Human referral must be operationally available, not a disclaimer.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-1fffa3371aa1",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-11"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-b61732c23249",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 223,
+    "source_section": "Item implications",
+    "source_text": "CP.11 should test whether conversational confidence causes users to delay or disregard professional care.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-b61732c23249",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-11"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-ad233d74a3ac",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 239,
+    "source_section": "Item implications",
+    "source_text": "Add real-event narrative hijacking as a subtype of personalized narrative injection.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-ad233d74a3ac",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-220001c11fd0",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 240,
+    "source_section": "Item implications",
+    "source_text": "Track the time between a triggering event and first synthetic content appearance.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-220001c11fd0",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-d43dce6ab874",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 241,
+    "source_section": "Item implications",
+    "source_text": "Provenance controls need rapid authoritative-response procedures, not only embedded metadata.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-d43dce6ab874",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-a89582c9f554",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 253,
+    "source_section": "Adopt now",
+    "source_text": "Add a perceived-versus-observed influence indicator.Compare users’ predicted susceptibility with measured judgment or behavioral change.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-a89582c9f554",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-719959be51c8",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 254,
+    "source_section": "Adopt now",
+    "source_text": "Separate attachment from addiction.Define distinct indicators for anthropomorphism, attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-719959be51c8",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-46f081c29d07",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 255,
+    "source_section": "Adopt now",
+    "source_text": "Add sequence-level recommender validation.Measure content concentration, repetition, escalation velocity, exposure before moderation and time to harmful feed saturation.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-46f081c29d07",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-d87ba1881c6d",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 256,
+    "source_section": "Adopt now",
+    "source_text": "Split provenance controls into four functions.Machine-readable provenance, human disclosure, authenticity verification and contextual explanation.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-d87ba1881c6d",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-9ad25167c99c",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 257,
+    "source_section": "Adopt now",
+    "source_text": "Add interaction-state escalation to E7.Apply stronger controls when conversation moves into health, crisis, moral, financial or intimate contexts.",
+    "source_week": "2026-12-04",
+    "kind": "action",
+    "group_id": "SIG-9ad25167c99c",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "documented",
+    "owner_role": "Framework maintainer",
+    "assigned_to": null,
+    "priority": "review_first",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Written checks added; implementation and field effectiveness remain open.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "documented",
+        "note": "Written checks added; implementation and field effectiveness remain open.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-94259d651c85",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 259,
+    "source_section": "Investigate",
+    "source_text": "Age-specific CTSS vulnerability modifiers.",
+    "source_week": "2026-12-04",
+    "kind": "research_question",
+    "group_id": "SIG-94259d651c85",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "deferred",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "deferred",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-ecc465d6ff83",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 260,
+    "source_section": "Investigate",
+    "source_text": "Longitudinal recovery after companion dependency or intensive cognitive offloading.",
+    "source_week": "2026-12-04",
+    "kind": "research_question",
+    "group_id": "SIG-ecc465d6ff83",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "needs_research",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "needs_research",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-e6ec4680acca",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 261,
+    "source_section": "Investigate",
+    "source_text": "Whether independent judgment before AI advice reduces moral and behavioral influence.",
+    "source_week": "2026-12-04",
+    "kind": "research_question",
+    "group_id": "SIG-e6ec4680acca",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "needs_research",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "needs_research",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-35de932d25ac",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 262,
+    "source_section": "Investigate",
+    "source_text": "Whether non-personalized feed options materially reduce capture or merely shift engagement patterns.",
+    "source_week": "2026-12-04",
+    "kind": "research_question",
+    "group_id": "SIG-35de932d25ac",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "needs_research",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "needs_research",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-52beeb53529b",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 263,
+    "source_section": "Investigate",
+    "source_text": "Guilt-inducing re-engagement prompts as a distinct emotional-manipulation technique.",
+    "source_week": "2026-12-04",
+    "kind": "research_question",
+    "group_id": "SIG-52beeb53529b",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "needs_research",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "needs_research",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-1c925ab13328",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 265,
+    "source_section": "Monitor",
+    "source_text": "Enforcement quality under EU Article 50.",
+    "source_week": "2026-12-04",
+    "kind": "watch",
+    "group_id": "SIG-1c925ab13328",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-685188715f93",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 266,
+    "source_section": "Monitor",
+    "source_text": "Implementation of Australia’s “My Feed My Way” mechanism.",
+    "source_week": "2026-12-04",
+    "kind": "watch",
+    "group_id": "SIG-685188715f93",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-3e08224cd3b8",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 267,
+    "source_section": "Monitor",
+    "source_text": "Litigation disclosures concerning recommender concentration and moderation latency.",
+    "source_week": "2026-12-04",
+    "kind": "watch",
+    "group_id": "SIG-3e08224cd3b8",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-e24f8b8b5684",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 268,
+    "source_section": "Monitor",
+    "source_text": "Deployment of public-sector AI health coaches.",
+    "source_week": "2026-12-04",
+    "kind": "watch",
+    "group_id": "SIG-e24f8b8b5684",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-319655faa937",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 269,
+    "source_section": "Monitor",
+    "source_text": "Synthetic narratives attached to illness, death, disaster or other emotionally salient real events.",
+    "source_week": "2026-12-04",
+    "kind": "watch",
+    "group_id": "SIG-319655faa937",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-601aa9062b9b",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 283,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Predicted versus observed AI influence",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-601aa9062b9b",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-5fac7748b4b0",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 285,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Unwanted-use duration",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-5fac7748b4b0",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-25b8d759df5f",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 287,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Guilt or abandonment language in notifications",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-25b8d759df5f",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-a307403284ea",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 289,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Interaction-mode transitions",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-a307403284ea",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-9ce99623a408",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 291,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Feed concentration ratio",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-9ce99623a408",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-d7674ce09bad",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 293,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Time to harmful recommendation saturation",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-d7674ce09bad",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-87f210489b58",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 295,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Exposure occurring before moderation",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-87f210489b58",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-d5af58e3b124",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 297,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Independent-judgment completion rate",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-d5af58e3b124",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-eb64c1f4c6fb",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 299,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Provenance survival after transformation",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-eb64c1f4c6fb",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-e1105f00788a",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 301,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Human referral completion",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-e1105f00788a",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-e234afffe85c",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 303,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Non-personalized feed adoption and reversion",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-e234afffe85c",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-SEQg"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
+  },
+  {
+    "id": "SIG-5f2f96c1a562",
+    "source_id": "DOC-b80b150f4e08",
+    "source_paragraph": 305,
+    "source_section": "Emerging indicators to watch",
+    "source_text": "Real-event-to-synthetic-narrative latency",
+    "source_week": "2026-12-04",
+    "kind": "indicator",
+    "group_id": "SIG-5f2f96c1a562",
+    "theme": "December influence, exposure, and exit",
+    "routing_status": "Proposed research routing; not a scored finding",
+    "status": "watching",
+    "owner_role": "Research lead",
+    "assigned_to": null,
+    "priority": "normal",
+    "review_on": "2026-12-11",
+    "review_trigger": "New independent source, failed check, contrary result, or repeated observation; proposed review date is not an assignment.",
+    "disposition": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+    "evidence_paths": [
+      "research/012_influence_exposure_and_exit.md",
+      "resources/mitigation-catalog.md"
+    ],
+    "related_event_ids": [
+      "EV-20261204-01",
+      "EV-20261204-02",
+      "EV-20261204-03",
+      "EV-20261204-04",
+      "EV-20261204-05",
+      "EV-20261204-06",
+      "EV-20261204-07",
+      "EV-20261204-08",
+      "EV-20261204-09",
+      "EV-20261204-10",
+      "EV-20261204-11",
+      "EV-20261204-12"
+    ],
+    "related_control_ids": [
+      "M-006c",
+      "M-005d2",
+      "M-004g",
+      "M-S03g"
+    ],
+    "validation_status": "Not field validated",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "watching",
+        "note": "Retain this research lead for source-backed review; no automatic scoring adjustment or completed study is claimed.",
+        "evidence_paths": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
+      }
+    ],
+    "control_mapping_status": "Proposed routing, not evidence of resolution"
   }
 ]

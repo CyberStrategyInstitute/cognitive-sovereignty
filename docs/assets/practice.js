@@ -36,8 +36,7 @@
           " · " +
           c.domain_id +
           " · " +
-          { added: "NEW", refined: "UPDATED", inherited: "RETAINED" }[c.kind] +
-          " in 3.0",
+          (c.latest_change || ({ added: "NEW", refined: "UPDATED", inherited: "RETAINED" }[c.kind] + " versus pre-3.0")),
         "eyebrow",
       ),
       node("h3", c.name),

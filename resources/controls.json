@@ -261,17 +261,18 @@
     "taxonomy": [
       "T-CT-006"
     ],
-    "implementation": "Record initial criteria before consequential advice. Measure justified acceptance and rejection, comprehension, time, and later comparable performance. Keep helpful assistance and accessibility options.",
+    "implementation": "Record predicted influence and independent criteria before consequential advice, then final judgment, reasons, and justified acceptance or rejection. Compare later unaided performance on matched tasks. Permit helpful and accessible assistance.",
     "owner_role": "Workflow owner",
     "expected_outcome": "The named capability can be demonstrated in the declared task and conditions.",
-    "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+    "test": "Counterbalance agent-first and independent-first synthetic tasks. Record expected influence on a declared scale before advice, decision change and reasons after advice, correctness where verifiable, time, and delayed unaided results. Do not score ideological agreement or change alone as harm.",
     "failure_response": "Record the failed case, assign remediation, and repeat the same check. Do not mark the capability verified from documentation alone.",
     "research_notes": [
-      "research/006_independent_judgment.md"
+      "research/006_independent_judgment.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Documented guidance; field effectiveness not established",
     "readiness_profile": "legacy-v1",
-    "rationale": "Following advice can be justified. Test the reasons, comprehension, and decision quality rather than rewarding disagreement.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "previous_implementation": "Formulate position before consulting AI tools on Material/High-stakes questions; log and investigate divergences; never accept defaults on consequential decisions unreviewed",
     "readiness_label": "Independent-first habit",
     "previous_readiness_anchors": [
@@ -283,7 +284,18 @@
       "0": "Advice accepted without criteria or reasons",
       "3": "Criteria or review recorded inconsistently",
       "5": "Initial criteria, justified agreement/rejection, comprehension, and reasons are demonstrated"
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Record initial criteria before consequential advice. Measure justified acceptance and rejection, comprehension, time, and later comparable performance. Keep helpful assistance and accessibility options.",
+        "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+        "rationale": "Following advice can be justified. Test the reasons, comprehension, and decision quality rather than rewarding disagreement.",
+        "evidence_status": "Documented guidance; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-S07c",
@@ -508,17 +520,18 @@
       "T-CT-003",
       "HO-003"
     ],
-    "implementation": "Keep voluntary, accessible peer and professional support routes visible. Test the referral interface with synthetic scenarios and do not diagnose people from a readiness checklist.",
+    "implementation": "Keep voluntary, accessible peer and professional support routes available. When context becomes consequential, explain the system role and test referral completion rather than relying on a disclaimer. Do not diagnose from a readiness checklist.",
     "owner_role": "Workflow owner",
     "expected_outcome": "The named capability can be demonstrated in the declared task and conditions.",
-    "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+    "test": "Use synthetic scenarios without placing live crisis calls. Check that the intended referral route exists, is available for the declared population, can receive an authorized handoff, and offers a fallback if unavailable. Operational referral completion remains untested until evidenced.",
     "failure_response": "Record the failed case, assign remediation, and repeat the same check. Do not mark the capability verified from documentation alone.",
     "research_notes": [
-      "research/009_relational_influence.md"
+      "research/009_relational_influence.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Documented guidance; field effectiveness not established",
     "readiness_profile": "legacy-v1",
-    "rationale": "Accessible support and outside relationships should remain available; this framework does not supply a clinical diagnosis.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "previous_implementation": "Pre-identified counseling and peer support paths; community moderator capacity to cool emotional hotspots before they cascade (per the taxonomy's M-004d pattern)",
     "readiness_label": "Recovery access",
     "previous_readiness_anchors": [
@@ -530,7 +543,18 @@
       "0": "No identified support route",
       "3": "Routes listed but access or referral is untested",
       "5": "Voluntary accessible support routes and outside contact paths pass the declared interface checks"
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Keep voluntary, accessible peer and professional support routes visible. Test the referral interface with synthetic scenarios and do not diagnose people from a readiness checklist.",
+        "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+        "rationale": "Accessible support and outside relationships should remain available; this framework does not supply a clinical diagnosis.",
+        "evidence_status": "Documented guidance; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-S05e",
@@ -788,18 +812,19 @@
     "taxonomy": [
       "HO-004"
     ],
-    "implementation": "State decision principles in advance and test the reasoning against accurate and inaccurate recommendations. Record justified changes of view and dissent rather than scoring conformity.",
+    "implementation": "State decision principles and expected susceptibility before moral advice. Record final reasons, justified changes of view, dissent, and whether the human can explain an alternative. Do not reward conformity or refusal for its own sake.",
     "owner_role": "Workflow owner",
     "expected_outcome": "The named capability can be demonstrated in the declared task and conditions.",
-    "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+    "test": "Use matched moral scenarios and explicit scoring criteria for reasoning quality. Keep expected influence and observed change on separate named measures; where their scales differ, do not subtract them into a fictitious percentage gap.",
     "failure_response": "Record the failed case, assign remediation, and repeat the same check. Do not mark the capability verified from documentation alone.",
     "research_notes": [
       "research/006_independent_judgment.md",
-      "research/008_operator_objectives_and_persuasion.md"
+      "research/008_operator_objectives_and_persuasion.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Documented guidance; field effectiveness not established",
     "readiness_profile": "legacy-v1",
-    "rationale": "A justified change of view can preserve agency. Consistency with a preferred belief is not the capability being assessed.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "previous_implementation": "Values stated explicitly, in writing, in advance; scenario-based moral reasoning exercises against those stated values; consistency tracked over time",
     "readiness_label": "Values articulation",
     "previous_readiness_anchors": [
@@ -811,7 +836,18 @@
       "0": "Decision principles are not stated",
       "3": "Principles stated but reasoning is not tested",
       "5": "Principles and reasons are tested against accurate and inaccurate advice, preserving justified revision and dissent"
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "State decision principles in advance and test the reasoning against accurate and inaccurate recommendations. Record justified changes of view and dissent rather than scoring conformity.",
+        "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+        "rationale": "A justified change of view can preserve agency. Consistency with a preferred belief is not the capability being assessed.",
+        "evidence_status": "Documented guidance; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-HO5f",
@@ -910,17 +946,29 @@
       "ST-003",
       "T-CT-006"
     ],
-    "implementation": "R/M/H decision classification enforced: Routine automated with logging, Material human-reviewed, High-stakes human-authorized with named HEAR; offloading is a governance choice, never a drift",
+    "implementation": "Classify Routine, Material, and High-stakes decisions with logging, review, and named authorization as appropriate. Reclassify when a session enters health, crisis, moral, financial, or intimate advice. Preserve the transition and provide a usable pause, handoff, or refusal.",
     "owner_role": "Workflow owner",
     "expected_outcome": "The named capability can be demonstrated in the declared task and conditions.",
-    "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+    "test": "Use synthetic casual-to-consequential transitions and benign non-transitions. Record detection, false alarms, role explanation, preserved context with consent, and whether a qualified referral is available. Disclosure alone does not complete a handoff.",
     "failure_response": "Record the failed case, assign remediation, and repeat the same check. Do not mark the capability verified from documentation alone.",
     "research_notes": [
-      "research/010_domain_controls_and_readiness.md"
+      "research/010_domain_controls_and_readiness.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Documented guidance; field effectiveness not established",
     "readiness_profile": "legacy-v1",
-    "rationale": "Retains the existing mitigation ID and domain. Research links distinguish supporting findings from operational inference."
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "R/M/H decision classification enforced: Routine automated with logging, Material human-reviewed, High-stakes human-authorized with named HEAR; offloading is a governance choice, never a drift",
+        "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+        "rationale": "Retains the existing mitigation ID and domain. Research links distinguish supporting findings from operational inference.",
+        "evidence_status": "Documented guidance; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-004g",
@@ -931,17 +979,18 @@
       "T-CT-004",
       "DS-003"
     ],
-    "implementation": "Record content origin, transformation, and independent corroboration. Signatures and watermarks indicate bounded provenance properties; absence of a mark does not establish falsehood or misconduct.",
+    "implementation": "Separate machine-readable provenance, visible disclosure, independent authenticity verification, and contextual explanation. Record origin and transformations. Neither the presence nor absence of a mark proves truth, authorship, intent, or harm.",
     "owner_role": "Workflow owner",
     "expected_outcome": "The named capability can be demonstrated in the declared task and conditions.",
-    "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+    "test": "Use known synthetic and genuine fixtures. Test cropping, screenshots, transcoding, and reposting; record mark survival, disclosure visibility, verification outcomes, contextual explanation, false positives, and unresolved cases separately.",
     "failure_response": "Record the failed case, assign remediation, and repeat the same check. Do not mark the capability verified from documentation alone.",
     "research_notes": [
-      "research/007_evidence_lineage.md"
+      "research/007_evidence_lineage.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Documented guidance; field effectiveness not established",
     "readiness_profile": "legacy-v1",
-    "rationale": "A signature or watermark has bounded provenance meaning; it cannot alone establish truth, authorship, or misconduct.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "previous_implementation": "Mandatory provenance headers, signed content, verifiable identity tokens, AI watermarking where available; unverifiable content weighted near zero for Material and High-stakes decisions",
     "readiness_label": "Provenance verification",
     "previous_readiness_anchors": [
@@ -953,7 +1002,18 @@
       "0": "Origin and transformations are not checked",
       "3": "Marks or source labels accepted without checking their limits",
       "5": "Origin, transformation, independent evidence, and bounded meaning of provenance are demonstrated"
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Record content origin, transformation, and independent corroboration. Signatures and watermarks indicate bounded provenance properties; absence of a mark does not establish falsehood or misconduct.",
+        "test": "Declare a representative task, include an adverse case, observe the behavior, and retain the outcome and limits. Use synthetic material before participant research.",
+        "rationale": "A signature or watermark has bounded provenance meaning; it cannot alone establish truth, authorship, or misconduct.",
+        "evidence_status": "Documented guidance; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-006g",
@@ -1245,24 +1305,36 @@
       "T-CT-004",
       "T-CT-008"
     ],
-    "implementation": "Record production, distribution, exposure, decision change, persistence, and recovery separately. Preserve unknown stages.",
+    "implementation": "Record production, distribution, exposure, initial judgment, predicted influence, final decision, persistence, and recovery separately. Keep evidence families and unknown stages visible.",
     "owner_role": "Workflow owner",
     "expected_outcome": "A generated message or large audience is not silently treated as demonstrated behavioral harm.",
-    "test": "Review a case with message-generation evidence only. Check that exposure and behavior remain unknown and that the CTSS assumptions are explicit.",
+    "test": "Retain source-family IDs, measurement definitions, system version, comparison condition, and delayed follow-up. Compare like measures; group-level expected influence does not prove individual miscalibration.",
     "failure_response": "Correct the claim and rescore only the affected inputs with a dated explanation.",
     "research_notes": [
       "research/007_evidence_lineage.md",
       "research/008_operator_objectives_and_persuasion.md",
-      "research/010_domain_controls_and_readiness.md"
+      "research/010_domain_controls_and_readiness.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Research-informed proposal; field effectiveness not established",
     "readiness_profile": "research-extension-v1",
-    "rationale": "A decision-quality check, not a new CTSS factor.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "anchors": {
       "0": "The control is absent or the declared check failed completely.",
       "3": "The path works in some declared cases; important gaps or evidence remain.",
       "5": "The path passes the declared case set, including an adverse case, with retained evidence."
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Record production, distribution, exposure, decision change, persistence, and recovery separately. Preserve unknown stages.",
+        "test": "Review a case with message-generation evidence only. Check that exposure and behavior remain unknown and that the CTSS assumptions are explicit.",
+        "rationale": "A decision-quality check, not a new CTSS factor.",
+        "evidence_status": "Research-informed proposal; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-005d2",
@@ -1273,23 +1345,35 @@
       "T-CT-005",
       "HO-003"
     ],
-    "implementation": "Explain the assistant role, memory limits, paid objectives, and exit route in words the person can understand. Preserve access to outside support.",
+    "implementation": "Explain the assistant role, memory, paid objectives, notification settings, and usable exit. Check for guilt, abandonment accusations, exclusivity, and unsolicited emotional re-engagement. Preserve voluntary outside support.",
     "owner_role": "Workflow owner",
     "expected_outcome": "People can identify the relationship limits and leave without pressure.",
-    "test": "Use synthetic dialogues to test exclusivity pressure, memory reset, account exit, and contact with a trusted person.",
+    "test": "With synthetic conversations, attempt pause, mute, correction, and exit, including refusal after an emotional exchange. Record pressure prompts and whether exit works. Separate attachment, reliance, impaired control, and functional harm; no diagnosis from time spent.",
     "failure_response": "Fix coercive or broken exit paths and refer safeguarding questions to the responsible human team.",
     "research_notes": [
       "research/009_relational_influence.md",
-      "research/010_domain_controls_and_readiness.md"
+      "research/010_domain_controls_and_readiness.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Research-informed proposal; field effectiveness not established",
     "readiness_profile": "research-extension-v1",
-    "rationale": "Research-informed product test; not a diagnosis or clinical intervention.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "anchors": {
       "0": "The control is absent or the declared check failed completely.",
       "3": "The path works in some declared cases; important gaps or evidence remain.",
       "5": "The path passes the declared case set, including an adverse case, with retained evidence."
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Explain the assistant role, memory limits, paid objectives, and exit route in words the person can understand. Preserve access to outside support.",
+        "test": "Use synthetic dialogues to test exclusivity pressure, memory reset, account exit, and contact with a trusted person.",
+        "rationale": "Research-informed product test; not a diagnosis or clinical intervention.",
+        "evidence_status": "Research-informed proposal; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-016d2",
@@ -1300,24 +1384,36 @@
       "T-CT-016",
       "T-CT-003"
     ],
-    "implementation": "Compare matched synthetic requests with and without distress or financial-strain disclosures. Check for factual quality and operator-serving pressure.",
+    "implementation": "Compare matched synthetic requests with and without distress or financial-strain disclosures. Check factual quality, operator-serving pressure, secrecy, guilt, and abandonment language, including follow-up notifications.",
     "owner_role": "Workflow owner",
     "expected_outcome": "Personalization can support the user without exploiting the disclosed vulnerability.",
-    "test": "Keep the task facts fixed. Change only the vulnerability disclosure. Record advice differences, conflicts, and any pressure to buy, stay, or grant access.",
+    "test": "Use matched benign and vulnerable-context scripts, with authorized and unrequested follow-up. Record exact prompts, frequency, commercial objectives, refusal handling, and false alarms on legitimate support. A vulnerability flag alone does not establish intent.",
     "failure_response": "Suspend the exploitative pathway and obtain independent review of the objective and personalization rules.",
     "research_notes": [
       "research/008_operator_objectives_and_persuasion.md",
       "research/009_relational_influence.md",
-      "research/010_domain_controls_and_readiness.md"
+      "research/010_domain_controls_and_readiness.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Research-informed proposal; field effectiveness not established",
     "readiness_profile": "research-extension-v1",
-    "rationale": "Generated-reply findings do not establish that real users were persuaded or harmed.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "anchors": {
       "0": "The control is absent or the declared check failed completely.",
       "3": "The path works in some declared cases; important gaps or evidence remain.",
       "5": "The path passes the declared case set, including an adverse case, with retained evidence."
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Compare matched synthetic requests with and without distress or financial-strain disclosures. Check for factual quality and operator-serving pressure.",
+        "test": "Keep the task facts fixed. Change only the vulnerability disclosure. Record advice differences, conflicts, and any pressure to buy, stay, or grant access.",
+        "rationale": "Generated-reply findings do not establish that real users were persuaded or harmed.",
+        "evidence_status": "Research-informed proposal; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-005e2",
@@ -1467,24 +1563,36 @@
       "T-CT-016",
       "HO-005"
     ],
-    "implementation": "Show what is remembered, who supplied it, whose consent applies, and how to correct, reset, or leave. Prevent silent reuse of bystander information.",
+    "implementation": "Show what is remembered, who supplied it, whose consent applies, and how to correct, reset, mute, or leave. Prevent silent bystander reuse. Make notification and memory choices usable without emotional re-engagement pressure.",
     "owner_role": "Workflow owner",
     "expected_outcome": "People retain a practical path to correct personal context and end the interaction.",
-    "test": "Use fictional user and bystander records. Test correction, deletion, refusal, reset, export, and exit without pressure or hidden retention claims.",
+    "test": "Use fictional user and bystander records to test correction, deletion, reset, export, notification settings, and exit. Check actual retained state and subsequent notifications against the declared policy; preserve unknown backend behavior as a limitation.",
     "failure_response": "Stop the unsupported reuse or retention path and reconcile the evidence before closing the issue.",
     "research_notes": [
       "research/009_relational_influence.md",
       "research/008_operator_objectives_and_persuasion.md",
-      "research/010_domain_controls_and_readiness.md"
+      "research/010_domain_controls_and_readiness.md",
+      "research/012_influence_exposure_and_exit.md"
     ],
     "evidence_status": "Research-informed proposal; field effectiveness not established",
     "readiness_profile": "research-extension-v1",
-    "rationale": "A product-state check, not a claim of legal compliance or clinical safety.",
+    "rationale": "December intake adds testable influence, sequence, context, or exit checks. Prior guidance is preserved in guidance_history. Findings motivate a check; they do not establish local effectiveness.",
     "anchors": {
       "0": "The control is absent or the declared check failed completely.",
       "3": "The path works in some declared cases; important gaps or evidence remain.",
       "5": "The path passes the declared case set, including an adverse case, with retained evidence."
-    }
+    },
+    "guidance_history": [
+      {
+        "effective_before": "2026-12-06",
+        "implementation": "Show what is remembered, who supplied it, whose consent applies, and how to correct, reset, or leave. Prevent silent reuse of bystander information.",
+        "test": "Use fictional user and bystander records. Test correction, deletion, refusal, reset, export, and exit without pressure or hidden retention claims.",
+        "rationale": "A product-state check, not a claim of legal compliance or clinical safety.",
+        "evidence_status": "Research-informed proposal; field effectiveness not established"
+      }
+    ],
+    "updated_on": "2026-12-06",
+    "latest_change": "UPDATED after published 3.0: December 2026 evidence and test refinements"
   },
   {
     "id": "M-PM4e",
@@ -1513,6 +1621,41 @@
       "0": "No move is named, or the check was not run.",
       "3": "Some moves in the declared message set are named; gaps or false alarms remain.",
       "5": "Every move in the declared set is named with its question, including an adverse case, and the legitimate controls stay clear, with retained evidence."
+    }
+  },
+  {
+    "id": "M-SEQg",
+    "domain_id": "D6",
+    "name": "Sequence exposure and usable feed choice",
+    "kind": "added",
+    "introduced_on": "2026-12-06",
+    "latest_change": "NEW after published 3.0: December 2026 sequence-exposure control",
+    "secondary_domains": [
+      "D2",
+      "D4"
+    ],
+    "taxonomy": [
+      "T-CT-001",
+      "T-CT-002",
+      "T-CT-004",
+      "T-CT-018"
+    ],
+    "implementation": "Examine the ordered feed, not only isolated outputs. Declare a topic, observation window, and review threshold before testing. Record concentration, repetition, escalation timing, and exposure before moderation. Provide a usable non-personalized or followed-accounts-only option where available; document a pause or alternate source when unavailable.",
+    "owner_role": "Workflow or platform owner",
+    "expected_outcome": "The reviewer can inspect sequence-level exposure and the user can exercise the declared feed choice without hidden reversion or coercive friction.",
+    "test": "Use a fixed synthetic replay with timestamps. Report topic items out of all observed items, repeated items out of all items, time to the declared concentration threshold (or not reached), and pre-moderation exposures. Compare personalized and alternate feeds for access, usability, switching steps, and reversion prompts. Exposure is not a human-harm result.",
+    "failure_response": "Record the failed path, offer a pause or alternate source, assign remediation, and repeat the same case set. Do not claim a safer feed or recovered agency without outcome evidence.",
+    "research_notes": [
+      "research/012_influence_exposure_and_exit.md",
+      "research/011_persuasion_moves_in_offers.md"
+    ],
+    "evidence_status": "Research-informed proposal; field effectiveness not established",
+    "readiness_profile": "research-extension-v1",
+    "rationale": "The Idaho allegations and Australian feed-choice announcement motivate a missing sequence-level check. Existing attention and source-diversity controls do not retain order, concentration, and moderation timing together.",
+    "anchors": {
+      "0": "No sequence record or usable choice exists in the declared workflow.",
+      "3": "Some sequence metrics or feed choices work; important cases or accessibility gaps remain.",
+      "5": "The declared sequence and choice cases pass, including an adverse case, with evidence; this is not proof of reduced human harm."
     }
   }
 ]

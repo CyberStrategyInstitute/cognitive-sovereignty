@@ -1,10 +1,11 @@
 import copy
+import json
 import hashlib
 import unittest
 from unittest.mock import patch
 from tools.csf import ROOT, read_json, score
 from tools.controls import validate, views
-from tools.readiness import assess, observed_summary
+from tools.readiness import assess, observed_summary, catalog_for
 from tools.query import get_record
 
 
@@ -42,7 +43,7 @@ class ControlTests(unittest.TestCase):
         result=assess(self.sample)
         self.assertEqual(56,score(self.sample['threat_assessment']['inputs']))
         self.assertEqual([10,30,20,40,30,10],[d['profiles']['research-extension-v1']['score'] for d in result['domains']])
-        self.assertEqual('sha256-utf8-lf:'+hashlib.sha256((ROOT/'resources/controls.json').read_text(encoding='utf-8').encode()).hexdigest(),self.sample['catalog_revision'])
+        self.assertEqual('sha256-utf8-lf:'+hashlib.sha256((json.dumps(catalog_for(self.sample)[0],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),self.sample['catalog_revision'])
 
     def test_invalid_or_unsupported_ratings_are_rejected(self):
         for bad in (True,-1,6,1.5):

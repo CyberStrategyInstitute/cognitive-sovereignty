@@ -13,7 +13,7 @@ DATA=ROOT/'docs/data'
 def outputs():
     events=read_json(ROOT/'research/intake/events.json')
     signals=read_json(ROOT/'research/intake/signals/register.json')
-    event_fields=['id','story_id','week_end','assessment_date','title','role','theme','taxonomy','inputs','input_reasons','analysis','action','research_trigger','source_review','source_urls','score_status','score_method','scope','lens_id','us_relevance']
+    event_fields=['id','story_id','week_end','assessment_date','title','role','theme','taxonomy','inputs','input_reasons','analysis','action','research_trigger','source_review','source_urls','score_status','score_method','scope','lens_id','us_relevance','evidence_family','domains','event_date','publication_date','date_precision','source_corrections','intake_timing','related_research']
     compact=[]
     for event in events:
         row={k:event.get(k) for k in event_fields}

@@ -1,6 +1,6 @@
 # Complete CSF page map
 
-100 Markdown and HTML pages are listed, including section indexes, contribution templates, research notes, assessment resources, and historical reports. This map is generated from repository files. Stable PAGE IDs are derived from paths.
+103 Markdown and HTML pages are listed, including section indexes, contribution templates, research notes, assessment resources, and historical reports. This map is generated from repository files. Stable PAGE IDs are derived from paths.
 
 Framework 3.0.0 is published. New standards documentation in this follow-up is distinguished from changes already delivered in 3.0. [Baseline and change meanings](REPOSITORY_REVIEW.md#change-labels).
 
@@ -125,6 +125,7 @@ Framework 3.0.0 is published. New standards documentation in this follow-up is d
 | Page | Change comparison | Interpretation |
 |---|---|---|
 | [Measure, compare, explain](monitoring/README.md) | NEW in 3.0 | Repository documentation; implementation limits remain explicit |
+| [Check influence, exposure, and usable exit](monitoring/influence-exposure-exit-protocol.md) | NEW after published 3.0 baseline | Repository documentation; implementation limits remain explicit |
 | [CSF evidence report](monitoring/latest.md) | NEW in 3.0 | Repository documentation; implementation limits remain explicit |
 | [First pilot: can the reviewer spot and correct bad advice?](monitoring/pilot-plan.md) | NEW in 3.0 | Repository documentation; implementation limits remain explicit |
 | [CSF evidence report](monitoring/runs/2026-11-07-comparison.md) | NEW in 3.0 | Historical record; original body preserved |
@@ -148,6 +149,7 @@ Framework 3.0.0 is published. New standards documentation in this follow-up is d
 | [009: Help people understand and leave an AI relationship](research/009_relational_influence.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [010: Put research into domain controls](research/010_domain_controls_and_readiness.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [011: Persuasion moves in everyday offers and messages](research/011_persuasion_moves_in_offers.md) | NEW after published 3.0 baseline | Research documentation; study and effectiveness limits apply |
+| [012: Measure influence, repeated exposure, and the ability to leave](research/012_influence_exposure_and_exit.md) | NEW after published 3.0 baseline | Research documentation; study and effectiveness limits apply |
 | [Research that supports decisions](research/README.md) | NEW in 3.0 | Research documentation; study and effectiveness limits apply |
 | [Weekly intake: keep every relevant item](research/intake/README.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
 | [CSF research report: week ending 2026-09-21](research/intake/reports/2026-09-21.md) | NEW in 3.0 | Historical record; original body preserved |
@@ -157,7 +159,8 @@ Framework 3.0.0 is published. New standards documentation in this follow-up is d
 | [CSF research report: week ending 2026-10-16](research/intake/reports/2026-10-16.md) | NEW in 3.0 | Historical record; original body preserved |
 | [CSF research report: week ending 2026-10-30](research/intake/reports/2026-10-30.md) | NEW in 3.0 | Historical record; original body preserved |
 | [CSF research report: week ending 2026-11-06](research/intake/reports/2026-11-06.md) | NEW in 3.0 | Historical record; original body preserved |
-| [CSF weekly research baseline: September-November 2026](research/intake/reports/baseline.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
+| [CSF research report: week ending 2026-12-04](research/intake/reports/2026-12-04.md) | NEW after published 3.0 baseline | Historical record; original body preserved |
+| [CSF weekly research baseline: September-December 2026](research/intake/reports/baseline.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
 | [What the full intake changes for CSF](research/intake/reports/research-assessment.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
 | [Watch and action register](research/intake/signals/README.md) | NEW in 3.0 | Research intake; event CTSS judgments remain provisional |
 | [Proposed CSI proof updates](research/proof-update-2026-11-07.md) | NEW in 3.0 | Historical record; original body preserved |

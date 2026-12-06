@@ -22,7 +22,7 @@ def query(collection, text='', limit=20, offset=0, week=None, status=None):
     rows=records(collection)
     filtered=[r for r in rows if (not text or text.casefold() in json.dumps(r,ensure_ascii=False).casefold()) and (not week or r.get('week_end',r.get('source_week'))==week) and (not status or r.get('status',r.get('score_status'))==status)]
     # Return summaries by default; get_record provides the full provenance.
-    fields=['id','title','name','source_text','week_end','source_week','assessment_date','status','score_status','theme','role','inputs','taxonomy','source_urls','analysis','disposition','review_on','domain_id','kind','implementation','expected_outcome','test','research_notes','path','outcome','priority','target','next_action','module','change','framework_version','source_owner','historical_body_preserved']
+    fields=['evidence_family','domains','event_date','publication_date','intake_timing','related_research','latest_change','id','title','name','source_text','week_end','source_week','assessment_date','status','score_status','theme','role','inputs','taxonomy','source_urls','analysis','disposition','review_on','domain_id','kind','implementation','expected_outcome','test','research_notes','path','outcome','priority','target','next_action','module','change','framework_version','source_owner','historical_body_preserved']
     results=[]
     for row in filtered[offset:offset+limit]:
         item={k:row[k] for k in fields if k in row}
