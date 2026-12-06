@@ -3,10 +3,10 @@ import re
 from tools.csf import ROOT,read_json
 from tools.version import VERSION
 
-PAGES=[('docs/index.html','Learn'),('docs/csf-explorer.html','Taxonomy'),('docs/csf-command-center.html','Command center'),('docs/research.html','Research and scores'),('docs/guide.html','How to use it'),('docs/practice.html','Controls and readiness'),('command-center/index.html','Command center'),('docs/page-map.html','Page map'),('docs/CSF-3.0.0-release-notes.html','Release notes')]
+PAGES=[('docs/index.html','Learn'),('docs/csf-explorer.html','Taxonomy'),('docs/csf-command-center.html','Command center'),('docs/research.html','Research and scores'),('docs/guide.html','How to use it'),('docs/practice.html','Controls and readiness'),('command-center/index.html','Command center'),('docs/page-map.html','Page map'),('docs/CSF-3.0.0-release-notes.html','Release notes'),('docs/CSF-2026-12-04-release-notes.html','December update')]
 
 def navigation(active,prefix):
-    links=[('index.html','Learn'),('research.html','Research and scores'),('csf-explorer.html','Taxonomy'),('practice.html','Controls and readiness'),('csf-command-center.html','Command center'),('guide.html','How to use it'),('page-map.html','Page map'),('CSF-3.0.0-release-notes.html','Release notes')]
+    links=[('index.html','Learn'),('research.html','Research and scores'),('csf-explorer.html','Taxonomy'),('practice.html','Controls and readiness'),('csf-command-center.html','Command center'),('guide.html','How to use it'),('page-map.html','Page map'),('CSF-3.0.0-release-notes.html','Release notes'),('CSF-2026-12-04-release-notes.html','December update')]
     nav='<nav class="csf-site-nav" aria-label="Main"><a class="csf-brand" href="'+prefix+'index.html"><img src="'+prefix+'assets/brand/csi-shield-white-orange.svg" width="32" height="48" alt="Cyber Strategy Institute shield"><span>CSI / CSF v'+VERSION+'</span></a>'
     for href,label in links:nav+='<a href="'+prefix+href+'"'+(' aria-current="page"' if label==active else '')+'>'+label+'</a>'
     return nav+'<a href="https://github.com/CyberStrategyInstitute/cognitive-sovereignty">Repository</a></nav>'

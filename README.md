@@ -64,7 +64,9 @@ NEW means an added control. UPDATED means a refined inherited control. RETAINED 
 
 ## December 2026 research update
 
-**NEW:** [Research note 012](research/012_influence_exposure_and_exit.md), [12 individually scored items](research/intake/reports/2026-12-04.md), and sequence-exposure control [M-SEQg](resources/mitigation-catalog.md#m-seqg). **UPDATED:** nine existing controls now have clearer influence, provenance, context, referral, and exit checks. These changes follow the published 3.0 baseline; owner review is pending. No core formula or observed readiness result changes.
+[Read the December release-note draft](docs/CSF-2026-12-04-release-notes.html). The underlying research update was [merged in PR #8](https://github.com/CyberStrategyInstitute/cognitive-sovereignty/pull/8); this note is a separate documentation draft.
+
+**NEW:** [Research note 012](research/012_influence_exposure_and_exit.md), [12 individually scored items](research/intake/reports/2026-12-04.md), and sequence-exposure control [M-SEQg](resources/mitigation-catalog.md#m-seqg). **UPDATED:** nine existing controls now have clearer influence, provenance, context, referral, and exit checks. These changes follow the published 3.0 baseline and were merged in PR #8. Scores remain provisional and control effectiveness remains untested. No core formula or observed readiness result changes.
 
 The current intake contains 99 assessed items and 283 tracked excerpts, including all original 87 items and 217 signals. The new 12 records represent 10 evidence families; related Ofcom publications are not independent replications. Scores were assessed December 6 under the U.S. lens, with earlier/background sources labeled. Use the [measurement protocol](monitoring/influence-exposure-exit-protocol.md) to turn proposals into retained case evidence.
 
