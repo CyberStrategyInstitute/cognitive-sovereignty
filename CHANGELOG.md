@@ -1,6 +1,11 @@
 # Change log
 
-## Unreleased: December 4 research intake
+## Unreleased: December release-note draft
+
+- Add the December research release-note draft using the existing colorful HTML release-note layout and section structure, with linked changes, outcomes, checks, upgrade guidance, and open work.
+- Link the note from the README and shared site navigation; include it in version checks, the page map, sitemap, and script checks. No framework or assessment data changes.
+
+## December 4 research intake (merged in PR #8)
 
 - NEW: preserve the December brief, 12 provisional item-level CTSS assessments, exact source locators, correction notes, and 66 additional action/watch/indicator excerpts. All earlier 87 events and 217 tracker records remain unchanged.
 - NEW: research note 012 and the influence/exposure/exit protocol explain the decisions, methods, contrary evidence, and remaining research.

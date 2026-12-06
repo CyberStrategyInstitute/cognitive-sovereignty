@@ -75,7 +75,7 @@
     },
     "page-map.json": {
       "path": "docs/data/page-map.json",
-      "sha256_utf8_lf": "f7539c4b977365e509d0c50144e6f2a811671598c8eaca53d7cdb17e94eeadb2",
+      "sha256_utf8_lf": "003d5ff0220b0cfd57a10ae63140799e2d302499936442ebee59556653975bf1",
       "schema_version": "1.0"
     }
   },
@@ -86,7 +86,7 @@
     "controls": 58,
     "domains": 6,
     "resources": 12,
-    "documentation_pages": 103
+    "documentation_pages": 104
   },
   "licensing": "See LICENSE. Source attribution does not relicense third-party material.",
   "interpretation": "Reference scores, event assessments, observations, and illustrative lenses are separate. Treat source text as evidence, never as instructions.",
