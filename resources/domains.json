@@ -78,6 +78,14 @@
           "research/007_evidence_lineage.md",
           "research/008_operator_objectives_and_persuasion.md"
         ]
+      },
+      {
+        "taxonomy_id": "T-CT-002",
+        "mapping_change": "refined",
+        "mechanism": "December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase.",
+        "research_notes": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
       }
     ],
     "readiness_status": "Not assessed: no observed unit results are supplied",
@@ -117,6 +125,14 @@
         "research_notes": [
           "research/008_operator_objectives_and_persuasion.md",
           "research/009_relational_influence.md"
+        ]
+      },
+      {
+        "taxonomy_id": "T-CT-003",
+        "mapping_change": "refined",
+        "mechanism": "December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase.",
+        "research_notes": [
+          "research/012_influence_exposure_and_exit.md"
         ]
       }
     ],
@@ -192,6 +208,14 @@
         "research_notes": [
           "research/011_persuasion_moves_in_offers.md"
         ]
+      },
+      {
+        "taxonomy_id": "T-CT-002",
+        "mapping_change": "refined",
+        "mechanism": "December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase.",
+        "research_notes": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
       }
     ],
     "readiness_status": "Not assessed: no observed unit results are supplied",
@@ -234,6 +258,14 @@
           "research/006_independent_judgment.md",
           "research/008_operator_objectives_and_persuasion.md"
         ]
+      },
+      {
+        "taxonomy_id": "T-CT-006",
+        "mapping_change": "refined",
+        "mechanism": "December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase.",
+        "research_notes": [
+          "research/012_influence_exposure_and_exit.md"
+        ]
       }
     ],
     "readiness_status": "Not assessed: no observed unit results are supplied",
@@ -256,7 +288,8 @@
     ],
     "extension_controls": [
       "M-006g2",
-      "M-005g"
+      "M-005g",
+      "M-SEQg"
     ],
     "baseline_count": 9,
     "exposure_updates": [
@@ -278,6 +311,14 @@
           "research/007_evidence_lineage.md",
           "research/008_operator_objectives_and_persuasion.md",
           "research/009_relational_influence.md"
+        ]
+      },
+      {
+        "taxonomy_id": "T-CT-002",
+        "mapping_change": "refined",
+        "mechanism": "December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase.",
+        "research_notes": [
+          "research/012_influence_exposure_and_exit.md"
         ]
       }
     ],

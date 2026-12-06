@@ -53,7 +53,7 @@ async def main():
             result=await session.call_tool('search_records',{'collection':'events','limit':1000})
             assert result.isError
             resource=await session.read_resource('csf://catalog')
-            assert json.loads(resource.contents[0].text)['counts']['items']==87
+            assert json.loads(resource.contents[0].text)['counts']['items']==len(read_json(ROOT/'research/intake/events.json'))
     print('PASS: schemas, MCP discovery, read-only lookup, pagination, scoring, unknowns, strict inputs, path denial, and bounded queries.')
 
 

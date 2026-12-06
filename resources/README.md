@@ -32,6 +32,7 @@ The threat template, CTSS, 0-5 capability ratings, and 0-4 Domain 6 self-report 
 
 - [advanced-checks.md](advanced-checks.md)
 - [assessment-template.md](assessment-template.md)
+- [catalog-history/](catalog-history/)
 - [controls.json](controls.json)
 - [ctss-calculator.md](ctss-calculator.md)
 - [decision-record.md](decision-record.md)

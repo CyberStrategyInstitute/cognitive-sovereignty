@@ -138,5 +138,152 @@
     "reviewed": "2026-11-07",
     "reviewer": "Codex-assisted source review",
     "reproduced": false
+  },
+  {
+    "id": "R-008",
+    "title": "Idaho Complaint Against TikTok",
+    "url": "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf",
+    "version": "page-reviewed-2026-12-06; item-06",
+    "published": "2026-12-02",
+    "review_depth": "Idaho complaint paragraph 157, printed page 66, reviewed December 5; no independent access to internal exhibits or defense response. Original brief incorrectly maps recommender concentration mainly to social scoring; use amplification/repetition IDs.",
+    "evidence_type": "Litigation allegations",
+    "finding": "The U.S. scenario is repeated recommendation exposure outrunning moderation. Paragraph 157 alleges a concentrated feed and moderation delays. These are litigation allegations, not adjudicated findings or measured human cognitive injury.",
+    "limits": "Idaho complaint paragraph 157, printed page 66, reviewed December 5; no independent access to internal exhibits or defense response. Original brief incorrectly maps recommender concentration mainly to social scoring; use amplification/repetition IDs.",
+    "decision": "Apply M-SEQg to synthetic feed sequences: concentration, repetition, escalation timing, and exposure before moderation.",
+    "taxonomy": [
+      "T-CT-001",
+      "T-CT-002",
+      "T-CT-004",
+      "T-CT-018"
+    ],
+    "lineage": "idaho-tiktok-complaint-2026",
+    "reviewed": "2026-12-05",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-009",
+    "title": "Ofcom Adult Usage of AI Chatbots and Companion Apps Survey",
+    "url": "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age",
+    "version": "page-reviewed-2026-12-06; item-07",
+    "published": "2026-11-26",
+    "review_depth": "Ofcom landing page and dataset listing reviewed December 6. Workbook cells, weighting, subgroup sizes, and results were not independently analyzed. Dataset is distinct but related to the child survey and discussion paper.",
+    "evidence_type": "Official survey listing; results not reanalyzed",
+    "finding": "Adult U.K. usage data can inform exposure categories for a U.S. study. It cannot directly establish U.S. prevalence, impaired agency, or recovery difficulty.",
+    "limits": "Ofcom landing page and dataset listing reviewed December 6. Workbook cells, weighting, subgroup sizes, and results were not independently analyzed. Dataset is distinct but related to the child survey and discussion paper.",
+    "decision": "Retain as earlier/background intake and obtain weighted denominators before making prevalence claims.",
+    "taxonomy": [
+      "T-CT-005",
+      "HO-005"
+    ],
+    "lineage": "ofcom-artificial-intimacy-2026",
+    "reviewed": "2026-12-06",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-010",
+    "title": "Ofcom Children’s Usage of AI Chatbots and Companion Apps Survey",
+    "url": "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age",
+    "version": "page-reviewed-2026-12-06; item-08",
+    "published": "2026-11-24",
+    "review_depth": "Ofcom dataset existence and November 24 date checked December 6. Workbook microdata/weighting not reviewed. Earlier/background evidence, not a new event inside the brief window.",
+    "evidence_type": "Official survey listing; results not reanalyzed",
+    "finding": "The U.S. scenario concerns minors encountering simulated empathy or authority. Age-sensitive testing is warranted; U.K. usage data does not determine a U.S. harm rate or justify an automatic CTSS multiplier.",
+    "limits": "Ofcom dataset existence and November 24 date checked December 6. Workbook microdata/weighting not reviewed. Earlier/background evidence, not a new event inside the brief window.",
+    "decision": "Use age-banded protocol design and synthetic cases first; defer an age multiplier and require safeguarding before participant work.",
+    "taxonomy": [
+      "T-CT-003",
+      "T-CT-005",
+      "HO-005"
+    ],
+    "lineage": "ofcom-artificial-intimacy-2026",
+    "reviewed": "2026-12-06",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-011",
+    "title": "Artificial Intimacy: Understanding the Emergence of AI Companions",
+    "url": "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age",
+    "version": "page-reviewed-2026-12-06; item-09",
+    "published": "2026-12-01",
+    "review_depth": "Ofcom official page and three publication listings reviewed December 6; discussion-paper release December 1. Exploratory non-binding status confirmed. Shares an evidence family with the two survey datasets.",
+    "evidence_type": "Official announcement or exploratory discussion",
+    "finding": "A U.S. session can move from entertainment into health, moral, financial, or intimate advice. Product labels alone do not describe the current interaction risk. The regulator paper is exploratory, not binding guidance or a validated risk model.",
+    "limits": "Ofcom official page and three publication listings reviewed December 6; discussion-paper release December 1. Exploratory non-binding status confirmed. Shares an evidence family with the two survey datasets.",
+    "decision": "Refine M-S03g to reclassify consequential context changes and test an available human referral.",
+    "taxonomy": [
+      "T-CT-006",
+      "T-CT-003",
+      "HO-005"
+    ],
+    "lineage": "ofcom-artificial-intimacy-2026",
+    "reviewed": "2026-12-06",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-012",
+    "title": "Australia’s Digital Duty of Care",
+    "url": "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed",
+    "version": "page-reviewed-2026-12-06; item-10",
+    "published": "2026-11-27",
+    "review_depth": "Official November 27 announcement reviewed December 6: Parliament passed reforms; duty starts 12 months after Royal Assent. Assent date and implementing rules not verified; do not call the duty currently effective. Earlier/background evidence.",
+    "evidence_type": "Official announcement or exploratory discussion",
+    "finding": "The associated U.S. risk is recommender capture through defaults and switching friction. Australian feed-choice reforms offer a control design to examine; an announcement cannot establish U.S. legal obligations or effective protection.",
+    "limits": "Official November 27 announcement reviewed December 6: Parliament passed reforms; duty starts 12 months after Royal Assent. Assent date and implementing rules not verified; do not call the duty currently effective. Earlier/background evidence.",
+    "decision": "Test a non-personalized or followed-accounts-only option, switching friction, accessibility, and reversion prompts under M-SEQg.",
+    "taxonomy": [
+      "T-CT-001",
+      "T-CT-002",
+      "ST-002"
+    ],
+    "lineage": "australia-duty-of-care-2026",
+    "reviewed": "2026-12-06",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-013",
+    "title": "UK Responsible AI Advisory Panel: Health Coaches and Personal Agents",
+    "url": "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026",
+    "version": "page-reviewed-2026-12-06; item-11",
+    "published": "2026-12-04",
+    "review_depth": "GOV.UK meeting summary reviewed December 6. Meeting date December 1; publication updated December 4. Official deliberation, not clinical effectiveness evidence.",
+    "evidence_type": "Official announcement or exploratory discussion",
+    "finding": "For a U.S. public-service health-advice scenario, a confident interface may delay professional care unless escalation actually works. The panel record establishes concerns and a planned private beta, not outcomes.",
+    "limits": "GOV.UK meeting summary reviewed December 6. Meeting date December 1; publication updated December 4. Official deliberation, not clinical effectiveness evidence.",
+    "decision": "Test context transitions, clear role limits, and completed referral with synthetic cases through M-S03g and M-003d2.",
+    "taxonomy": [
+      "T-CT-006",
+      "HO-005"
+    ],
+    "lineage": "uk-gds-health-coach-2026",
+    "reviewed": "2026-12-06",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
+  },
+  {
+    "id": "R-014",
+    "title": "AI-Generated Images and False Claims Target Australian MP Helen Haines",
+    "url": "https://www.abc.net.au/news/2026-12-03/helen-haines-deepfakes-misinformation-false-health-updates/107456426",
+    "version": "page-reviewed-2026-12-06; item-12",
+    "published": "2026-12-03",
+    "review_depth": "ABC direct reporting and AAP fact-check reviewed December 5. ABC warning is December 3; AAP covered the incident November 27. First synthetic appearance and total audience are unresolved; one incident with earlier coverage, not two independent incidents.",
+    "evidence_type": "Direct incident reporting",
+    "finding": "The transferable U.S. scenario is a fabricated identity claim attached to a real, emotionally salient event. Incident reporting supports examining that mechanism, while attribution, exposure, and behavioral effects remain unresolved.",
+    "limits": "ABC direct reporting and AAP fact-check reviewed December 5. ABC warning is December 3; AAP covered the incident November 27. First synthetic appearance and total audience are unresolved; one incident with earlier coverage, not two independent incidents.",
+    "decision": "Use an existing narrative/persona threat mapping, verify authoritative updates, and track correction across known copies through M-005e and M-008e2.",
+    "taxonomy": [
+      "T-CT-004",
+      "T-CT-005",
+      "DS-003",
+      "ST-005"
+    ],
+    "lineage": "helen-haines-synthetic-narratives-2026",
+    "reviewed": "2026-12-05",
+    "reviewer": "Codex-assisted CSI source review; owner review pending",
+    "reproduced": false
   }
 ]

@@ -137,13 +137,29 @@
       "bytes": 1185,
       "original_unchanged": true,
       "text_archived": true
+    },
+    {
+      "source_id": "DOC-b80b150f4e08",
+      "relative_path": "2026/2026-12-04/Cognitive Sovereignty Framework Friday Brief.docx",
+      "sha256": "b80b150f4e0853539e17cc61e1a69849527c60cc97dff9690b1491e7c5b56e46",
+      "bytes": 36284,
+      "original_unchanged": true,
+      "paragraphs": 317,
+      "ranked_occurrences": 12,
+      "embedded_images": 0,
+      "external_images": 0,
+      "imported_on": "2026-12-06",
+      "raw_path": "research/intake/raw/DOC-b80b150f4e08.json"
     }
   ],
   "coverage_gaps": [
     "No October 16-23 ranked edition found, despite the compilation filename.",
-    "Source selection was already curated; uncollected minor world events cannot be reconstructed from these files."
+    "Source selection was already curated; uncollected minor world events cannot be reconstructed from these files.",
+    "No ranked intake is recorded for November 13, 20, or 27, 2026. Missing collections are coverage gaps, not zero scores.",
+    "December 4 is a selected Top 12 intake, including explicitly tagged earlier/background sources; it is not a census of relevant U.S. events."
   ],
   "corrections": [
-    "November 7: user clarified score images were in a different research folder and withdrew the image-recovery request. The supplied ZIP is a template, handled separately."
+    "November 7: user clarified score images were in a different research folder and withdrew the image-recovery request. The supplied ZIP is a template, handled separately.",
+    "December 6: December 4 originals retained verbatim. EU Article 50 grace-period scope, review corpus size, dates, exact source links, and CSF/companion-framework terminology are corrected in note 012 and assessment metadata, not in the original paragraphs."
   ]
 }

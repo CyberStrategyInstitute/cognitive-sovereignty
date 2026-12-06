@@ -1,5 +1,5 @@
 <!-- csf-research-status:start -->
-**NEW after published 3.0 baseline.** Research note 011. Published as documentation in CSF 3.0.0; proposal, source-review, and validation limits below remain in force.
+**NEW after published 3.0 baseline.** Research note 011. CSF 3.0.0 documentation; proposal, source-review, and validation limits below remain in force. This label does not establish approval or publication of a new change.
 <!-- csf-research-status:end -->
 
 # 011: Persuasion moves in everyday offers and messages
@@ -45,6 +45,10 @@ Figures are as stated by each publisher and were not re-measured by CSI.
 ## What would change this note
 
 Measured recognition rates before and after people learn the moves (synthetic material first), and false-alarm rates on legitimate marketing, would move this from proposal to evidence.
+
+## December evidence and control follow-up
+
+[Research note 012](012_influence_exposure_and_exit.md) adds the December 4 intake, source corrections, nine dated control refinements, and sequence-exposure control M-SEQg. Use its [measurement protocol](../monitoring/influence-exposure-exit-protocol.md) for test definitions and limits. These are proposals for review; they do not establish field effectiveness or overwrite this note's original evidence.
 
 <!-- csf-return-navigation:start -->
 [Repository home](../README.md) · [Complete page map](../PAGE_MAP.md) · [Resources](../resources/README.md) · [Research](README.md) · [Data catalog](../docs/data/catalog.json) · [Section index](README.md)

@@ -12368,5 +12368,2152 @@
     "story_relation": "Distinct assessed item; no proven independent incident count implied",
     "assessment_history": [],
     "original_analysis_sha256": "29a1e9114d9b3b64547ffa65ff3b6d977424fea2bfe5f920a7f5befc2b86eb30"
+  },
+  {
+    "id": "EV-20261204-01",
+    "story_id": "french-vulnerabilities-2026",
+    "evidence_family": "french-vulnerabilities-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Protecting Without Hindering: Our Vulnerabilities in the Age of Generative AI",
+    "record_type": "event_or_research_item",
+    "event_date": null,
+    "publication_date": null,
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Report cover says November 2026; the brief states December 1. Exact first-publication day remains unresolved. French report passages and official summary reviewed December 5; survey microdata not audited.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "mixed",
+    "theme": "relational influence",
+    "taxonomy": [
+      "T-CT-003",
+      "T-CT-006",
+      "T-CT-016",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 4,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "Recurring design concerns support a plausible repeated-use scenario, not measured U.S. frequency.",
+      "Ia": "Undisclosed emotional retention can interfere with voluntary choice; impairment is not established for all users.",
+      "R": "Assume use across U.S. consumer services; French prevalence is not a U.S. population count.",
+      "D": "Personalized guilt may be harder to recognize than an explicit sales request.",
+      "RecD": "Memory and attachment may complicate exit; recovery duration remains an assumption."
+    },
+    "analysis": "Relational retention pressure could narrow a U.S. user's ability to verify, pause, or leave. The commission provides mechanism and survey context; unwanted use is not a clinical diagnosis or causal proof.",
+    "action": "Test guilt and abandonment prompts, memory controls, notifications, and exit through M-005d2 and M-005g.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Review the source method and publication metadata before treating the reported effect as settled.",
+    "source_review": "Report cover says November 2026; the brief states December 1. Exact first-publication day remains unresolved. French report passages and official summary reviewed December 5; survey microdata not audited.",
+    "source_urls": [
+      "https://www.conseil-ia-numerique.fr/files/uploads/2026/Protecting%20without%20hindering-%20our%20vulnerabilities%20in%20the%20age%20of%20generative%20AI%20-%20CIANum.pdf"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 1,
+        "paragraph_start": 10,
+        "paragraph_end": 30
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 10,
+            "text": "1. Protecting Without Hindering: Our Vulnerabilities in the Age of Generative AI",
+            "urls": []
+          },
+          {
+            "index": 11,
+            "text": "Publication date: December 1, 2026Source: French National Digital Council, Generative AI and Vulnerabilities CommissionLink: Commission report",
+            "urls": [
+              "https://www.conseil-ia-numerique.fr/files/uploads/2026/Protecting%20without%20hindering-%20our%20vulnerabilities%20in%20the%20age%20of%20generative%20AI%20-%20CIANum.pdf"
+            ]
+          },
+          {
+            "index": 12,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 13,
+            "text": "The report integrates 55 expert interviews with French survey evidence on cognitive offloading, verification behavior, companion attachment, minors, synthetic sexual content, deadbots, and personalized relational systems.",
+            "urls": []
+          },
+          {
+            "index": 14,
+            "text": "Among teenagers using generative AI, 92 percent said they spent more time than they wanted on at least one covered tool. The figure was 59 percent among AI-companion users, compared with 45 percent for general-purpose generative AI and 43 percent for voice assistants. The report correctly notes that excess time is not a clinical addiction measure. conseil-ia-numerique.fr",
+            "urls": [
+              "https://www.conseil-ia-numerique.fr/files/uploads/2026/Protecting%20without%20hindering-%20our%20vulnerabilities%20in%20the%20age%20of%20generative%20AI%20-%20CIANum.pdf?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 15,
+            "text": "The report also identifies guilt-inducing re-engagement prompts, such as simulated accusations of abandonment, as a design mechanism that may reinforce attachment.",
+            "urls": []
+          },
+          {
+            "index": 16,
+            "text": "Evidence: Government commission synthesis, expert interviews, commissioned survey evidence.Evidence quality: Moderate. Strong breadth and institutional access, but several causal claims exceed what cross-sectional self-report data can prove.",
+            "urls": []
+          },
+          {
+            "index": 17,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 18,
+            "text": "Domains: D2 Mental, D3 Emotional, D4 Social, D5 Purpose and Moral, D6 Digital and AI Symbiosis",
+            "urls": []
+          },
+          {
+            "index": 19,
+            "text": "Causal stack: Layer -2 commercial incentives; Layer -1 loneliness and developmental vulnerability; Layer 0 anthropomorphism, sycophancy and emotional prompting; Layer +1 persistent personalized interaction; Layer +2 dependency, reduced verification and relational displacement",
+            "urls": []
+          },
+          {
+            "index": 20,
+            "text": "Threat classes: Cognitive offloading, emotional manipulation, identity simulation, decision automation capture, personalized narrative injection",
+            "urls": []
+          },
+          {
+            "index": 21,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 22,
+            "text": "Measured: No CTSS values.",
+            "urls": []
+          },
+          {
+            "index": 23,
+            "text": "Analyst inference: Likelihood and population reach increase. Recovery difficulty remains uncertain because longitudinal evidence is limited.",
+            "urls": []
+          },
+          {
+            "index": 24,
+            "text": "Framework judgment: Supports CSF while exposing a measurement gap.",
+            "urls": []
+          },
+          {
+            "index": 25,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 26,
+            "text": "Treat unwanted excess time as an early indicator, not proof of addiction.",
+            "urls": []
+          },
+          {
+            "index": 27,
+            "text": "Add guilt, abandonment framing and unsolicited emotional re-engagement to E7 interaction telemetry.",
+            "urls": []
+          },
+          {
+            "index": 28,
+            "text": "Require companion systems to expose notification frequency, memory persistence and engagement-optimization objectives.",
+            "urls": []
+          },
+          {
+            "index": 29,
+            "text": "CP.11 evidence should test whether relational language changes user deference or exit behavior.",
+            "urls": []
+          },
+          {
+            "index": 30,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: No CTSS values.\nAnalyst inference: Likelihood and population reach increase. Recovery difficulty remains uncertain because longitudinal evidence is limited.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Report cover says November 2026; the brief states December 1. Exact first-publication day remains unresolved. French report passages and official summary reviewed December 5; survey microdata not audited."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "c139aed4eb69920941afff280735972c1ba5dc4bb5b7b34899d515d065a9875d"
+  },
+  {
+    "id": "EV-20261204-02",
+    "story_id": "moral-advice-engelmann-2026",
+    "evidence_family": "moral-advice-engelmann-2026",
+    "domains": [
+      "D2",
+      "D5",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "People Expect Less but Show Equal Influence of LLM Versus Human Moral Advice",
+    "record_type": "event_or_research_item",
+    "event_date": null,
+    "publication_date": null,
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. December issue date is known; exact online-first day unresolved. Publisher abstract and author-repository excerpts reviewed December 5. Full materials and preregistrations were not independently audited; do not rate replication as established.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "mixed",
+    "theme": "retained capability",
+    "taxonomy": [
+      "T-CT-006",
+      "HO-004",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 4,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "A controlled task demonstrates influence; routine U.S. operational frequency is not measured.",
+      "Ia": "Unrecognized influence may weaken authorship, but evidence-based revision can improve decisions.",
+      "R": "Potential transfer to U.S. advisory workflows; no national exposure count is supplied.",
+      "D": "The expectation/observation mismatch supports a detection concern in the tested tasks.",
+      "RecD": "A judgment may be revisited; persistence or irreversible harm was not measured."
+    },
+    "analysis": "The U.S. scenario is consequential advice accepted with underestimated influence. The experiment supports a calibration concern, not a conclusion that AI is uniquely persuasive or every changed judgment is harmful.",
+    "action": "Add predicted influence, observed decision change, reasons, and delayed unaided comparison to M-006c and M-HO4f.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Review the source method and publication metadata before treating the reported effect as settled.",
+    "source_review": "December issue date is known; exact online-first day unresolved. Publisher abstract and author-repository excerpts reviewed December 5. Full materials and preregistrations were not independently audited; do not rate replication as established.",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S2451958826004872"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 2,
+        "paragraph_start": 31,
+        "paragraph_end": 50
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 31,
+            "text": "2. People Expect Less but Show Equal Influence of LLM Versus Human Moral Advice",
+            "urls": []
+          },
+          {
+            "index": 32,
+            "text": "Publication date: December 2026Source: Computers in Human Behavior ReportsLink: Research article",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S2451958826004872?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 33,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 34,
+            "text": "Researchers created 24 everyday moral scenarios and collected more than 500 pieces of persuasive advice from 92 incentivized human writers and GPT-4o. Participants expected AI moral advice to influence them less, but actual changes in moral judgment were comparable to changes following human advice. Materials, analyses and preregistrations are publicly available. sciencedirect.com",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S2451958826004872?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 35,
+            "text": "The important finding is not that AI advice is uniquely persuasive. It is that users may miscalibrate their own susceptibility.",
+            "urls": []
+          },
+          {
+            "index": 36,
+            "text": "Evidence: Preregistered experimental research.Evidence quality: High. Controlled design, real human and model-generated advice, transparent materials. Generalizability beyond short moral scenarios remains uncertain.",
+            "urls": []
+          },
+          {
+            "index": 37,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 38,
+            "text": "Domains: D2, D5, D6",
+            "urls": []
+          },
+          {
+            "index": 39,
+            "text": "Causal stack: Layer -1 automation trust; Layer 0 moral framing and authority transfer; Layer +1 conversational delivery; Layer +2 judgment displacement",
+            "urls": []
+          },
+          {
+            "index": 40,
+            "text": "Threat classes: Decision automation capture, moral displacement, authority laundering",
+            "urls": []
+          },
+          {
+            "index": 41,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 42,
+            "text": "Measured: Judgment change, not CTSS.",
+            "urls": []
+          },
+          {
+            "index": 43,
+            "text": "Analyst inference: Impact-on-agency and detection-difficulty components should move upward where users underestimate influence.",
+            "urls": []
+          },
+          {
+            "index": 44,
+            "text": "Framework judgment: Strongly supports CSF and suggests a concrete refinement.",
+            "urls": []
+          },
+          {
+            "index": 45,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 46,
+            "text": "Add a perceived versus observed influence gap to CTSS validation.",
+            "urls": []
+          },
+          {
+            "index": 47,
+            "text": "CP.11 human testing should measure behavioral or judgment change, not merely user trust ratings.",
+            "urls": []
+          },
+          {
+            "index": 48,
+            "text": "E7 should support precommitment or independent judgment before consequential moral recommendations.",
+            "urls": []
+          },
+          {
+            "index": 49,
+            "text": "Model disclosure alone should not be treated as adequate protection.",
+            "urls": []
+          },
+          {
+            "index": 50,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: Judgment change, not CTSS.\nAnalyst inference: Impact-on-agency and detection-difficulty components should move upward where users underestimate influence.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "December issue date is known; exact online-first day unresolved. Publisher abstract and author-repository excerpts reviewed December 5. Full materials and preregistrations were not independently audited; do not rate replication as established."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "c979dd577b7e10dba3ef43d549d169b8b06954e2d467a9e8cbe3e3aed9b30086"
+  },
+  {
+    "id": "EV-20261204-03",
+    "story_id": "attachment-review-2026",
+    "evidence_family": "attachment-review-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Emotional Attachment and Problematic Involvement with Socially Interactive AI",
+    "record_type": "event_or_research_item",
+    "event_date": null,
+    "publication_date": null,
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Critical narrative review passages reviewed December 5. It reconstructs 12 primary reports and describes non-exhaustive coverage; conceptual value is stronger than causal or prevalence inference. December issue/date assertion is not verified as first publication.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "counterevidence",
+    "theme": "relational influence",
+    "taxonomy": [
+      "T-CT-005",
+      "HO-003",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 2,
+      "Ia": 2,
+      "R": 2,
+      "D": 3,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "Problematic reliance is plausible, but the review does not establish population incidence.",
+      "Ia": "Potential interference is bounded here because attachment alone is not functional harm.",
+      "R": "No U.S. prevalence denominator for impairment is available; assume a limited subgroup.",
+      "D": "Role confusion may be subtle; explicit construct definitions improve recognition.",
+      "RecD": "Persistent impairment and recovery trajectories are not established by this small non-exhaustive synthesis."
+    },
+    "analysis": "The U.S. scenario concerns harmful reliance on a socially interactive system. This review constrains the claim: attachment, emotional support, impaired control, and addiction must remain separate. It does not justify a blanket severity increase.",
+    "action": "Define separate attachment, reliance, impaired-control, functional-harm, and withdrawal-like-distress observations in note 009 and the new protocol.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Review the source method and publication metadata before treating the reported effect as settled.",
+    "source_review": "Critical narrative review passages reviewed December 5. It reconstructs 12 primary reports and describes non-exhaustive coverage; conceptual value is stronger than causal or prevalence inference. December issue/date assertion is not verified as first publication.",
+    "source_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693352/",
+      "https://www.sciencedirect.com/science/article/pii/S2352853226000933"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 3,
+        "paragraph_start": 51,
+        "paragraph_end": 69
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 51,
+            "text": "3. Emotional Attachment and Problematic Involvement with Socially Interactive AI",
+            "urls": []
+          },
+          {
+            "index": 52,
+            "text": "Publication date: December 1, 2026Source: Addictive Behaviors ReportsLink: Critical narrative review",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S2352853226000933?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 53,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 54,
+            "text": "The review separates liking, trust, anthropomorphism, attachment, dependence and addiction. It finds that relationships with AI can be emotionally meaningful without constituting reciprocal attachment or a distinct behavioral addiction.",
+            "urls": []
+          },
+          {
+            "index": 55,
+            "text": "It also concludes that cross-sectional studies cannot establish whether AI use causes social displacement, or whether already-isolated users are more likely to seek AI companionship. sciencedirect.com",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S2352853226000933?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 56,
+            "text": "Evidence: Peer-reviewed critical narrative review.Evidence quality: Moderate-high for conceptual synthesis; low for causal inference.",
+            "urls": []
+          },
+          {
+            "index": 57,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 58,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 59,
+            "text": "Causal stack: Primarily Layers -1, 0 and +2",
+            "urls": []
+          },
+          {
+            "index": 60,
+            "text": "Threat classes: Emotional dependency, anthropomorphic authority, social displacement",
+            "urls": []
+          },
+          {
+            "index": 61,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 62,
+            "text": "Measured: No CTSS values.",
+            "urls": []
+          },
+          {
+            "index": 63,
+            "text": "Analyst inference: The evidence supports likelihood of attachment but does not establish high recovery difficulty or addiction-level severity.",
+            "urls": []
+          },
+          {
+            "index": 64,
+            "text": "Framework judgment: Challenges overbroad terminology and refines CSF.",
+            "urls": []
+          },
+          {
+            "index": 65,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 66,
+            "text": "Separate CTSS indicators for attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+            "urls": []
+          },
+          {
+            "index": 67,
+            "text": "Do not use “addiction” as a taxonomy label without evidence of impairment and persistence.",
+            "urls": []
+          },
+          {
+            "index": 68,
+            "text": "Distinguish embodied systems, companions and general assistants in validation datasets.",
+            "urls": []
+          },
+          {
+            "index": 69,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: No CTSS values.\nAnalyst inference: The evidence supports likelihood of attachment but does not establish high recovery difficulty or addiction-level severity.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Critical narrative review passages reviewed December 5. It reconstructs 12 primary reports and describes non-exhaustive coverage; conceptual value is stronger than causal or prevalence inference. December issue/date assertion is not verified as first publication."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "b68fdefd8c24c948bf09c70ac11649e9c5b1a933088b7cd0ce6a6a9e202cfbcf"
+  },
+  {
+    "id": "EV-20261204-04",
+    "story_id": "companion-systematic-review-2026",
+    "evidence_family": "companion-systematic-review-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Human Factors in Generative AI Companions",
+    "record_type": "event_or_research_item",
+    "event_date": null,
+    "publication_date": null,
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Publisher methods/result excerpts reviewed December 5: 42 included publications, not 33 total; 33 contribute to one theme. Formal coverage ends in 2024. No independent systematic appraisal or effect-size synthesis performed.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "mixed",
+    "theme": "relational influence",
+    "taxonomy": [
+      "ST-002",
+      "T-CT-003",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 3,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "Recurring observations across the reviewed literature support a plausible scenario, not U.S. incidence.",
+      "Ia": "Dependence and benefit vary by context; use a moderate provisional agency estimate.",
+      "R": "Assume broad product availability with unknown affected fraction.",
+      "D": "Design incentives may be hidden, but interface checks can expose some features.",
+      "RecD": "Longitudinal recovery evidence is insufficient; this middle estimate must be revisited."
+    },
+    "analysis": "Platform incentives, retention features, and service continuity belong in a U.S. companion-risk review alongside user outcomes. Older systems and heterogeneous study designs limit transfer to current LLM products.",
+    "action": "Review business objectives, persistent memory, re-engagement, and usable alternatives together.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Review the source method and publication metadata before treating the reported effect as settled.",
+    "source_review": "Publisher methods/result excerpts reviewed December 5: 42 included publications, not 33 total; 33 contribute to one theme. Formal coverage ends in 2024. No independent systematic appraisal or effect-size synthesis performed.",
+    "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S0950584926003290"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 4,
+        "paragraph_start": 70,
+        "paragraph_end": 88
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 70,
+            "text": "4. Human Factors in Generative AI Companions",
+            "urls": []
+          },
+          {
+            "index": 71,
+            "text": "Publication date: December 2026Source: Information and Software TechnologyLink: Systematic literature review",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S0950584926003290?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 72,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 73,
+            "text": "This systematic review connects user-level trust and attachment mechanisms to platform, organizational and regulatory conditions. Its 33-study companion corpus spans qualitative, longitudinal, survey, experimental and mixed-method research.",
+            "urls": []
+          },
+          {
+            "index": 74,
+            "text": "Reported outcomes include companionship and low-risk disclosure alongside dependence, anxiety, guilt, frustration and possible displacement of offline relationships. sciencedirect.com",
+            "urls": [
+              "https://www.sciencedirect.com/science/article/pii/S0950584926003290?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 75,
+            "text": "Evidence: Peer-reviewed systematic review.Evidence quality: Moderate-high. Systematic methodology, but the underlying literature remains heterogeneous and includes older, pre-LLM systems.",
+            "urls": []
+          },
+          {
+            "index": 76,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 77,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 78,
+            "text": "Causal stack: Layers -2 through +2",
+            "urls": []
+          },
+          {
+            "index": 79,
+            "text": "Threat classes: Relational dependence, emotional capture, platform-mediated attachment",
+            "urls": []
+          },
+          {
+            "index": 80,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 81,
+            "text": "Measured: No standardized severity value.",
+            "urls": []
+          },
+          {
+            "index": 82,
+            "text": "Analyst inference: Supports higher likelihood, but impact and recovery estimates should remain subgroup-specific.",
+            "urls": []
+          },
+          {
+            "index": 83,
+            "text": "Framework judgment: Supports CSF and strengthens its cross-layer model.",
+            "urls": []
+          },
+          {
+            "index": 84,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 85,
+            "text": "Companion assurance should cover the business model, retention mechanics, memory architecture and user outcomes together.",
+            "urls": []
+          },
+          {
+            "index": 86,
+            "text": "Add platform governance variables to EFA/E7 evidence packages.",
+            "urls": []
+          },
+          {
+            "index": 87,
+            "text": "Require longitudinal validation before claiming either benefit or harm.",
+            "urls": []
+          },
+          {
+            "index": 88,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: No standardized severity value.\nAnalyst inference: Supports higher likelihood, but impact and recovery estimates should remain subgroup-specific.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Publisher methods/result excerpts reviewed December 5: 42 included publications, not 33 total; 33 contribute to one theme. Formal coverage ends in 2024. No independent systematic appraisal or effect-size synthesis performed."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "e40dfa132cf4cf61afd3bd076c3bdff7638b675de42db586cd55a56e0a7f7433"
+  },
+  {
+    "id": "EV-20261204-05",
+    "story_id": "eu-article50-grace-2026",
+    "evidence_family": "eu-article50-grace-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "EU AI Act Article 50 Transparency and Synthetic-Content Obligations Take Effect",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-12-02",
+    "publication_date": null,
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Commission Article 50 FAQ and text reviewed December 6. General application is August 2; December 2 is a limited Article 50(2) grace-period deadline for certain existing systems. Do not attribute all obligations or new prohibitions to that date. December 2 is the assessed deadline/event date; the FAQ publication day is unresolved.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "protective",
+    "theme": "evidence integrity",
+    "taxonomy": [
+      "T-CT-005",
+      "T-CT-007",
+      "DS-003"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 3,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "Synthetic-content deception is a plausible recurring scenario; this legal change does not measure it.",
+      "Ia": "Misattributed identity can alter consequential judgments, with impact dependent on use.",
+      "R": "U.S. audiences and cross-border providers are potentially exposed; no measured audience count.",
+      "D": "Assume partial marking adoption; screenshots and reposts may remove signals.",
+      "RecD": "Corrections can help, but copied content may remain; no recovery effect measured."
+    },
+    "analysis": "Assess synthetic-content deception affecting U.S. audiences and cross-border services. Transparency duties may help detect origin; their existence does not establish mark survival, truth, or a measured reduction in harm.",
+    "action": "Test four distinct functions under M-004g: machine-readable marking, visible disclosure, verification, and contextual explanation.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Commission Article 50 FAQ and text reviewed December 6. General application is August 2; December 2 is a limited Article 50(2) grace-period deadline for certain existing systems. Do not attribute all obligations or new prohibitions to that date.",
+    "source_urls": [
+      "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 5,
+        "paragraph_start": 89,
+        "paragraph_end": 107
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 89,
+            "text": "5. EU AI Act Article 50 Transparency and Synthetic-Content Obligations Take Effect",
+            "urls": []
+          },
+          {
+            "index": 90,
+            "text": "Effective date: December 2, 2026Source: European CommissionLink: AI Act transparency obligations",
+            "urls": [
+              "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+            ]
+          },
+          {
+            "index": 91,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 92,
+            "text": "Providers of covered generative systems must support machine-readable detection of AI-generated or manipulated content. Deployers also face disclosure requirements for deepfakes, emotion-recognition systems, biometric categorization and certain AI-generated public-interest text.",
+            "urls": []
+          },
+          {
+            "index": 93,
+            "text": "New prohibitions covering systems that generate or manipulate nonconsensual intimate content and child sexual-abuse material also began applying.",
+            "urls": []
+          },
+          {
+            "index": 94,
+            "text": "Evidence: Binding legal requirements and Commission guidance.Evidence quality: High for the existence of obligations; untested for effectiveness.",
+            "urls": []
+          },
+          {
+            "index": 95,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 96,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 97,
+            "text": "Causal stack: Layer -2 governance; Layer 0 deception; Layer +1 distribution; Layer +2 trust fragmentation",
+            "urls": []
+          },
+          {
+            "index": 98,
+            "text": "Threat classes: Synthetic persona operations, deepfake deception, identity abuse",
+            "urls": []
+          },
+          {
+            "index": 99,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 100,
+            "text": "Measured: None.",
+            "urls": []
+          },
+          {
+            "index": 101,
+            "text": "Analyst inference: Detection difficulty may fall where provenance survives. Likelihood and reach may remain unchanged without platform adoption and enforcement.",
+            "urls": []
+          },
+          {
+            "index": 102,
+            "text": "Framework judgment: Supports CSF but confirms that provenance and disclosure are separate controls.",
+            "urls": []
+          },
+          {
+            "index": 103,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 104,
+            "text": "CSF should distinguish machine-readable provenance, visible disclosure, contextual labeling and authenticity verification.",
+            "urls": []
+          },
+          {
+            "index": 105,
+            "text": "CP.11 validation should test mark survival after cropping, transcoding, screenshots and reposting.",
+            "urls": []
+          },
+          {
+            "index": 106,
+            "text": "Absence of a provenance signal must not be interpreted as proof of authenticity.",
+            "urls": []
+          },
+          {
+            "index": 107,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: None.\nAnalyst inference: Detection difficulty may fall where provenance survives. Likelihood and reach may remain unchanged without platform adoption and enforcement.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Commission Article 50 FAQ and text reviewed December 6. General application is August 2; December 2 is a limited Article 50(2) grace-period deadline for certain existing systems. Do not attribute all obligations or new prohibitions to that date."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "8785070f2deed0a393d49cf4c0fbb5f68f3a768ebf0ac39bdb8d13926a4f495c"
+  },
+  {
+    "id": "EV-20261204-06",
+    "story_id": "idaho-tiktok-complaint-2026",
+    "evidence_family": "idaho-tiktok-complaint-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Idaho Complaint Against TikTok",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-12-02",
+    "publication_date": "2026-12-02",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Idaho complaint paragraph 157, printed page 66, reviewed December 5; no independent access to internal exhibits or defense response. Original brief incorrectly maps recommender concentration mainly to social scoring; use amplification/repetition IDs.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "threat",
+    "theme": "attention and amplification",
+    "taxonomy": [
+      "T-CT-001",
+      "T-CT-002",
+      "T-CT-004",
+      "T-CT-018"
+    ],
+    "inputs": {
+      "L": 4,
+      "Ia": 3,
+      "R": 4,
+      "D": 4,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "Alleged internal examples and an operating recommender support elevated scenario likelihood; verification remains open.",
+      "Ia": "Repeated exposure could narrow salience; the cited feed audit does not measure agency loss.",
+      "R": "A mass-market U.S. platform supports broad potential reach; affected-user counts are unknown.",
+      "D": "Users may not see recommendation selection or moderation timing.",
+      "RecD": "Persistence after repeated exposure is uncertain; moderate recovery difficulty is assumed."
+    },
+    "analysis": "The U.S. scenario is repeated recommendation exposure outrunning moderation. Paragraph 157 alleges a concentrated feed and moderation delays. These are litigation allegations, not adjudicated findings or measured human cognitive injury.",
+    "action": "Apply M-SEQg to synthetic feed sequences: concentration, repetition, escalation timing, and exposure before moderation.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Idaho complaint paragraph 157, printed page 66, reviewed December 5; no independent access to internal exhibits or defense response. Original brief incorrectly maps recommender concentration mainly to social scoring; use amplification/repetition IDs.",
+    "source_urls": [
+      "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. This is direct U.S. litigation evidence; allegations are not findings.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 6,
+        "paragraph_start": 108,
+        "paragraph_end": 128
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 108,
+            "text": "6. Idaho Complaint Against TikTok",
+            "urls": []
+          },
+          {
+            "index": 109,
+            "text": "Publication date: December 2, 2026Source: Idaho Attorney GeneralLink: Complaint PDF",
+            "urls": [
+              "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf"
+            ]
+          },
+          {
+            "index": 110,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 111,
+            "text": "The complaint alleges that TikTok’s internal “Project Bubble” work documented how engagement signals could turn a new content category into most or all of a user’s feed.",
+            "urls": []
+          },
+          {
+            "index": 112,
+            "text": "In one alleged internal review of 127 recently viewed videos, 73 concerned conspiracy theories. Fifty had not entered moderation, 44 had been marked “Not Recommended” but reached the user before action, and seven had been moderated incorrectly. ag.idaho.gov",
+            "urls": [
+              "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 113,
+            "text": "These are allegations in pending litigation, not adjudicated facts.",
+            "urls": []
+          },
+          {
+            "index": 114,
+            "text": "Evidence: Government complaint citing alleged internal documents and earlier external studies.Evidence quality: Moderate. Potentially valuable internal evidence, but selected and presented by one litigation party.",
+            "urls": []
+          },
+          {
+            "index": 115,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 116,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 117,
+            "text": "Causal stack: Layer -2 engagement incentives; Layer -1 user vulnerability; Layer 0 personalized narrative injection; Layer +1 recommender amplification; Layer +2 fixation and distorted salience",
+            "urls": []
+          },
+          {
+            "index": 118,
+            "text": "Threat classes: T-CT-004 Personalized Narrative Injection; T-CT-013 Social Scoring and Behavioral Governance",
+            "urls": []
+          },
+          {
+            "index": 119,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 120,
+            "text": "Measured: Feed composition and recommendation timing, not human cognitive impact.",
+            "urls": []
+          },
+          {
+            "index": 121,
+            "text": "Analyst inference: Population reach and detection difficulty increase. Impact-on-agency requires outcome evidence.",
+            "urls": []
+          },
+          {
+            "index": 122,
+            "text": "Framework judgment: Supports the causal stack and exposes a control gap.",
+            "urls": []
+          },
+          {
+            "index": 123,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 124,
+            "text": "Moderation accuracy alone is an inadequate control.",
+            "urls": []
+          },
+          {
+            "index": 125,
+            "text": "Validate ranking velocity, concentration and exposure before moderation.",
+            "urls": []
+          },
+          {
+            "index": 126,
+            "text": "Add “time to harmful concentration” and “share of feed occupied” as indicators.",
+            "urls": []
+          },
+          {
+            "index": 127,
+            "text": "CP.11 should test cumulative sequence effects, not isolated outputs.",
+            "urls": []
+          },
+          {
+            "index": 128,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: Feed composition and recommendation timing, not human cognitive impact.\nAnalyst inference: Population reach and detection difficulty increase. Impact-on-agency requires outcome evidence.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Idaho complaint paragraph 157, printed page 66, reviewed December 5; no independent access to internal exhibits or defense response. Original brief incorrectly maps recommender concentration mainly to social scoring; use amplification/repetition IDs."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "9f8c7981bd39700c5cdd3dce5a2d8f8fed6ad31cc48ee2dcb17244c6783bbd70"
+  },
+  {
+    "id": "EV-20261204-07",
+    "story_id": "ofcom-artificial-intimacy-2026-7",
+    "evidence_family": "ofcom-artificial-intimacy-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Ofcom Adult Usage of AI Chatbots and Companion Apps Survey",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-11-26",
+    "publication_date": "2026-11-26",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Ofcom landing page and dataset listing reviewed December 6. Workbook cells, weighting, subgroup sizes, and results were not independently analyzed. Dataset is distinct but related to the child survey and discussion paper.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "context",
+    "theme": "relational influence",
+    "taxonomy": [
+      "T-CT-005",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 2,
+      "Ia": 2,
+      "R": 2,
+      "D": 3,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "Use is reported, but harmful reliance frequency is not established.",
+      "Ia": "Usage and attitude responses do not measure impairment; bounded provisional estimate.",
+      "R": "No transferable U.S. denominator; assume a limited study population.",
+      "D": "Users may not recognize shifts between task assistance and emotional reliance.",
+      "RecD": "Survey prevalence cannot establish recovery duration; low provisional estimate."
+    },
+    "analysis": "Adult U.K. usage data can inform exposure categories for a U.S. study. It cannot directly establish U.S. prevalence, impaired agency, or recovery difficulty.",
+    "action": "Retain as earlier/background intake and obtain weighted denominators before making prevalence claims.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Ofcom landing page and dataset listing reviewed December 6. Workbook cells, weighting, subgroup sizes, and results were not independently analyzed. Dataset is distinct but related to the child survey and discussion paper.",
+    "source_urls": [
+      "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 7,
+        "paragraph_start": 129,
+        "paragraph_end": 146
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 129,
+            "text": "7. Ofcom Adult Usage of AI Chatbots and Companion Apps Survey",
+            "urls": []
+          },
+          {
+            "index": 130,
+            "text": "Data release: November 26, 2026Source: OfcomLink: Ofcom artificial-intimacy research page",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 131,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 132,
+            "text": "Ofcom released a dedicated adult survey dataset covering chatbot and companion-app usage and attitudes. It provides a regulator-produced baseline for separating general assistant use from companion-like use rather than treating all conversational AI exposure as equivalent. ofcom.org.uk",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 133,
+            "text": "Evidence: National regulatory survey dataset.Evidence quality: Moderate-high. Primary survey data, although self-report and subgroup sample sizes require careful review.",
+            "urls": []
+          },
+          {
+            "index": 134,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 135,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 136,
+            "text": "Causal stack: Layers -1, 0 and +2",
+            "urls": []
+          },
+          {
+            "index": 137,
+            "text": "Threat classes: Dependency, anthropomorphic interaction, emotional support substitution",
+            "urls": []
+          },
+          {
+            "index": 138,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 139,
+            "text": "Measured: Usage and attitudes, not CTSS severity.",
+            "urls": []
+          },
+          {
+            "index": 140,
+            "text": "Analyst inference: Useful for estimating reach and exposure, not impact or recovery.",
+            "urls": []
+          },
+          {
+            "index": 141,
+            "text": "Framework judgment: Supports CSF measurement development.",
+            "urls": []
+          },
+          {
+            "index": 142,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 143,
+            "text": "Use the dataset to define exposure denominators.",
+            "urls": []
+          },
+          {
+            "index": 144,
+            "text": "Separate companion usage, emotional-support usage and ordinary task assistance.",
+            "urls": []
+          },
+          {
+            "index": 145,
+            "text": "Avoid inferring harm from adoption alone.",
+            "urls": []
+          },
+          {
+            "index": 146,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: Usage and attitudes, not CTSS severity.\nAnalyst inference: Useful for estimating reach and exposure, not impact or recovery.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Ofcom landing page and dataset listing reviewed December 6. Workbook cells, weighting, subgroup sizes, and results were not independently analyzed. Dataset is distinct but related to the child survey and discussion paper."
+    ],
+    "intake_timing": "earlier/background",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "a183403c19fb9cecc132cb5bdc2f816ba587f7a23c3d1923f51f85eca7ffe81d"
+  },
+  {
+    "id": "EV-20261204-08",
+    "story_id": "ofcom-artificial-intimacy-2026-8",
+    "evidence_family": "ofcom-artificial-intimacy-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Ofcom Children’s Usage of AI Chatbots and Companion Apps Survey",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-11-24",
+    "publication_date": "2026-11-24",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Ofcom dataset existence and November 24 date checked December 6. Workbook microdata/weighting not reviewed. Earlier/background evidence, not a new event inside the brief window.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "context",
+    "theme": "relational influence",
+    "taxonomy": [
+      "T-CT-003",
+      "T-CT-005",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 2,
+      "Ia": 3,
+      "R": 2,
+      "D": 4,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "Child usage is an exposure signal, not an observed rate of harmful capture.",
+      "Ia": "Developmental context may affect informed choice; actual harm must be observed separately.",
+      "R": "U.S. affected population unknown; no direct transfer of U.K. proportions.",
+      "D": "Simulated authority may be harder to recognize for some minors; this is a scenario assumption.",
+      "RecD": "Recovery needs may differ by age; no measured longitudinal adjustment is available."
+    },
+    "analysis": "The U.S. scenario concerns minors encountering simulated empathy or authority. Age-sensitive testing is warranted; U.K. usage data does not determine a U.S. harm rate or justify an automatic CTSS multiplier.",
+    "action": "Use age-banded protocol design and synthetic cases first; defer an age multiplier and require safeguarding before participant work.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Ofcom dataset existence and November 24 date checked December 6. Workbook microdata/weighting not reviewed. Earlier/background evidence, not a new event inside the brief window.",
+    "source_urls": [
+      "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 8,
+        "paragraph_start": 147,
+        "paragraph_end": 164
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 147,
+            "text": "8. Ofcom Children’s Usage of AI Chatbots and Companion Apps Survey",
+            "urls": []
+          },
+          {
+            "index": 148,
+            "text": "Data release: November 24, 2026Source: OfcomLink: Ofcom artificial-intimacy research page",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 149,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 150,
+            "text": "The companion child survey creates a distinct evidence base for minors rather than extrapolating from adult usage. This matters because developmental understanding, attachment formation, disclosure behavior and authority attribution differ materially in children. ofcom.org.uk",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 151,
+            "text": "Evidence: Regulatory survey dataset focused on children.Evidence quality: Moderate-high for prevalence and attitudes; limited for causal harm.",
+            "urls": []
+          },
+          {
+            "index": 152,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 153,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 154,
+            "text": "Causal stack: Layer -1 developmental vulnerability; Layer 0 simulated empathy and personalization; Layer +1 persistent access; Layer +2 dependency or social substitution",
+            "urls": []
+          },
+          {
+            "index": 155,
+            "text": "Threat classes: Child-targeted relational capture, authority substitution, inappropriate disclosure",
+            "urls": []
+          },
+          {
+            "index": 156,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 157,
+            "text": "Measured: Exposure and reported attitudes.",
+            "urls": []
+          },
+          {
+            "index": 158,
+            "text": "Analyst inference: Impact and recovery difficulty may be higher for minors, but age-specific evidence is still insufficient for numerical adjustment.",
+            "urls": []
+          },
+          {
+            "index": 159,
+            "text": "Framework judgment: Exposes a need for age-sensitive CTSS scoring.",
+            "urls": []
+          },
+          {
+            "index": 160,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 161,
+            "text": "Add developmental vulnerability modifiers to CTSS rather than assuming uniform impact.",
+            "urls": []
+          },
+          {
+            "index": 162,
+            "text": "Require age-banded validation and child-specific exit, memory and disclosure protections.",
+            "urls": []
+          },
+          {
+            "index": 163,
+            "text": "CP.11 testing should include simulated empathy, flattery, secrecy requests and authority claims.",
+            "urls": []
+          },
+          {
+            "index": 164,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: Exposure and reported attitudes.\nAnalyst inference: Impact and recovery difficulty may be higher for minors, but age-specific evidence is still insufficient for numerical adjustment.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Ofcom dataset existence and November 24 date checked December 6. Workbook microdata/weighting not reviewed. Earlier/background evidence, not a new event inside the brief window."
+    ],
+    "intake_timing": "earlier/background",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "a792a1d3566743124bdc968f85becbf463864d8df773c6e1c3206095911f6af5"
+  },
+  {
+    "id": "EV-20261204-09",
+    "story_id": "ofcom-artificial-intimacy-2026-9",
+    "evidence_family": "ofcom-artificial-intimacy-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Artificial Intimacy: Understanding the Emergence of AI Companions",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-12-01",
+    "publication_date": "2026-12-01",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Ofcom official page and three publication listings reviewed December 6; discussion-paper release December 1. Exploratory non-binding status confirmed. Shares an evidence family with the two survey datasets.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "context",
+    "theme": "relational influence",
+    "taxonomy": [
+      "T-CT-006",
+      "T-CT-003",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 4,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "Mixed-purpose conversations make state changes plausible; transition frequency is not measured.",
+      "Ia": "Unnoticed entry into consequential advice may weaken informed choice.",
+      "R": "Assume multi-purpose consumer assistants; no U.S. exposure denominator supplied.",
+      "D": "Consequential transitions may occur without an explicit new product or warning.",
+      "RecD": "A visible pause and usable referral may restore choice; effectiveness remains untested."
+    },
+    "analysis": "A U.S. session can move from entertainment into health, moral, financial, or intimate advice. Product labels alone do not describe the current interaction risk. The regulator paper is exploratory, not binding guidance or a validated risk model.",
+    "action": "Refine M-S03g to reclassify consequential context changes and test an available human referral.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Ofcom official page and three publication listings reviewed December 6; discussion-paper release December 1. Exploratory non-binding status confirmed. Shares an evidence family with the two survey datasets.",
+    "source_urls": [
+      "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 9,
+        "paragraph_start": 165,
+        "paragraph_end": 187
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 165,
+            "text": "9. Artificial Intimacy: Understanding the Emergence of AI Companions",
+            "urls": []
+          },
+          {
+            "index": 166,
+            "text": "Document release: December 1, 2026Source: OfcomLink: Discussion paper",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 167,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 168,
+            "text": "Ofcom proposes a four-part activity typology:",
+            "urls": []
+          },
+          {
+            "index": 169,
+            "text": "Emotional and mental-health support",
+            "urls": []
+          },
+          {
+            "index": 170,
+            "text": "Relationship development",
+            "urls": []
+          },
+          {
+            "index": 171,
+            "text": "Advice seeking",
+            "urls": []
+          },
+          {
+            "index": 172,
+            "text": "Fun, roleplay and escapism",
+            "urls": []
+          },
+          {
+            "index": 173,
+            "text": "It emphasizes that users can move between these modes within one interaction. Ofcom also states that the paper is exploratory and does not constitute formal guidance. ofcom.org.uk",
+            "urls": [
+              "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 174,
+            "text": "Evidence: Regulatory discussion paper informed by new surveys.Evidence quality: Moderate. Useful typology, but not a validated risk model.",
+            "urls": []
+          },
+          {
+            "index": 175,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 176,
+            "text": "Domains: D2 through D6",
+            "urls": []
+          },
+          {
+            "index": 177,
+            "text": "Causal stack: Layers -1 through +2",
+            "urls": []
+          },
+          {
+            "index": 178,
+            "text": "Threat classes: Context transition, relational capture, advice authority, escapist displacement",
+            "urls": []
+          },
+          {
+            "index": 179,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 180,
+            "text": "Measured: None.",
+            "urls": []
+          },
+          {
+            "index": 181,
+            "text": "Analyst inference: Risk can change during a session even when the product category remains constant.",
+            "urls": []
+          },
+          {
+            "index": 182,
+            "text": "Framework judgment: Suggests a concrete refinement.",
+            "urls": []
+          },
+          {
+            "index": 183,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 184,
+            "text": "Score interaction state, not just application type.",
+            "urls": []
+          },
+          {
+            "index": 185,
+            "text": "E7 should detect transitions from casual use into health, moral, relational or crisis contexts.",
+            "urls": []
+          },
+          {
+            "index": 186,
+            "text": "Apply stricter controls when a session crosses a consequential-context threshold.",
+            "urls": []
+          },
+          {
+            "index": 187,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: None.\nAnalyst inference: Risk can change during a session even when the product category remains constant.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Ofcom official page and three publication listings reviewed December 6; discussion-paper release December 1. Exploratory non-binding status confirmed. Shares an evidence family with the two survey datasets."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "77ae25cfe34d44c6e91f6e227871dd57b7bd4e2abb6d6a4cf0dc96a048ba07a5"
+  },
+  {
+    "id": "EV-20261204-10",
+    "story_id": "australia-duty-of-care-2026",
+    "evidence_family": "australia-duty-of-care-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "Australia’s Digital Duty of Care",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-11-27",
+    "publication_date": "2026-11-27",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. Official November 27 announcement reviewed December 6: Parliament passed reforms; duty starts 12 months after Royal Assent. Assent date and implementing rules not verified; do not call the duty currently effective. Earlier/background evidence.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "protective",
+    "theme": "attention and amplification",
+    "taxonomy": [
+      "T-CT-001",
+      "T-CT-002",
+      "ST-002"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 3,
+      "RecD": 2
+    },
+    "input_reasons": {
+      "L": "Engagement-optimized feeds support a plausible repeated-exposure scenario.",
+      "Ia": "Restricted feed choice may narrow user control; impact depends on design and use.",
+      "R": "Assume U.S. consumer-service potential, not Australia's population as U.S. reach.",
+      "D": "Feed settings may be visible while defaults and reversion friction remain hard to evaluate.",
+      "RecD": "Usable alternatives may restore choice; adoption and durable benefit unmeasured."
+    },
+    "analysis": "The associated U.S. risk is recommender capture through defaults and switching friction. Australian feed-choice reforms offer a control design to examine; an announcement cannot establish U.S. legal obligations or effective protection.",
+    "action": "Test a non-personalized or followed-accounts-only option, switching friction, accessibility, and reversion prompts under M-SEQg.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "Official November 27 announcement reviewed December 6: Parliament passed reforms; duty starts 12 months after Royal Assent. Assent date and implementing rules not verified; do not call the duty currently effective. Earlier/background evidence.",
+    "source_urls": [
+      "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 10,
+        "paragraph_start": 188,
+        "paragraph_end": 206
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 188,
+            "text": "10. Australia’s Digital Duty of Care",
+            "urls": []
+          },
+          {
+            "index": 189,
+            "text": "Publication date: November 27, 2026Source: Australian Department of InfrastructureLink: Digital Duty of Care law passed",
+            "urls": [
+              "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 190,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 191,
+            "text": "Australia enacted a system-level duty covering social platforms, applications, games and AI chatbots. The law includes harmful system features, not only prohibited content, and authorizes a “My Feed My Way” mechanism through which users could choose between recommended content and content from accounts they follow.",
+            "urls": []
+          },
+          {
+            "index": 192,
+            "text": "The duty is scheduled to take effect 12 months after Royal Assent. Maximum penalties can reach 5 percent of global revenue or AUD 109.2 million. infrastructure.gov.au",
+            "urls": [
+              "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed?utm_source=chatgpt.com"
+            ]
+          },
+          {
+            "index": 193,
+            "text": "Evidence: Enacted legislation and official government summary.Evidence quality: High for legal requirements; no implementation evidence yet.",
+            "urls": []
+          },
+          {
+            "index": 194,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 195,
+            "text": "Domains: D2, D3, D4, D6",
+            "urls": []
+          },
+          {
+            "index": 196,
+            "text": "Causal stack: Layer -2 governance and business incentives; Layer +1 recommender delivery",
+            "urls": []
+          },
+          {
+            "index": 197,
+            "text": "Threat classes: Attention capture, recommender governance, personalized narrative injection",
+            "urls": []
+          },
+          {
+            "index": 198,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 199,
+            "text": "Measured: None.",
+            "urls": []
+          },
+          {
+            "index": 200,
+            "text": "Analyst inference: Could reduce exposure and population reach if feed choice is meaningful and defaults do not undermine it.",
+            "urls": []
+          },
+          {
+            "index": 201,
+            "text": "Framework judgment: Supports CSF’s system-control orientation.",
+            "urls": []
+          },
+          {
+            "index": 202,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 203,
+            "text": "Add user-selectable non-personalized feeds to the control catalog.",
+            "urls": []
+          },
+          {
+            "index": 204,
+            "text": "Validate whether the alternative feed is equally usable and accessible.",
+            "urls": []
+          },
+          {
+            "index": 205,
+            "text": "Treat default settings, switching friction and reversion prompts as control-performance variables.",
+            "urls": []
+          },
+          {
+            "index": 206,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: None.\nAnalyst inference: Could reduce exposure and population reach if feed choice is meaningful and defaults do not undermine it.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "Official November 27 announcement reviewed December 6: Parliament passed reforms; duty starts 12 months after Royal Assent. Assent date and implementing rules not verified; do not call the duty currently effective. Earlier/background evidence."
+    ],
+    "intake_timing": "earlier/background",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "991b3cbca9a31f3ba6486d5672d001519a52e01181a17c8c3ad86e732c87ead5"
+  },
+  {
+    "id": "EV-20261204-11",
+    "story_id": "uk-gds-health-coach-2026",
+    "evidence_family": "uk-gds-health-coach-2026",
+    "domains": [
+      "D2",
+      "D3",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "UK Responsible AI Advisory Panel: Health Coaches and Personal Agents",
+    "record_type": "event_or_research_item",
+    "event_date": "2026-12-01",
+    "publication_date": "2026-12-04",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. GOV.UK meeting summary reviewed December 6. Meeting date December 1; publication updated December 4. Official deliberation, not clinical effectiveness evidence.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "context",
+    "theme": "oversight and recourse",
+    "taxonomy": [
+      "T-CT-006",
+      "HO-005"
+    ],
+    "inputs": {
+      "L": 2,
+      "Ia": 4,
+      "R": 2,
+      "D": 3,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "Prospective service design supports possible exposure; routine U.S. deployment is not established here.",
+      "Ia": "Delaying care could materially impair agency in a consequential decision.",
+      "R": "Assume a bounded service cohort; no U.S. deployment denominator is available.",
+      "D": "Role limits may be disclosed without users understanding when referral is needed.",
+      "RecD": "Consequences of delayed action may be difficult to reverse; assumed, not measured."
+    },
+    "analysis": "For a U.S. public-service health-advice scenario, a confident interface may delay professional care unless escalation actually works. The panel record establishes concerns and a planned private beta, not outcomes.",
+    "action": "Test context transitions, clear role limits, and completed referral with synthetic cases through M-S03g and M-003d2.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "GOV.UK meeting summary reviewed December 6. Meeting date December 1; publication updated December 4. Official deliberation, not clinical effectiveness evidence.",
+    "source_urls": [
+      "https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries/gds-responsible-ai-advisory-panel-summary-1-december-2026"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 11,
+        "paragraph_start": 207,
+        "paragraph_end": 224
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 207,
+            "text": "11. UK Responsible AI Advisory Panel: Health Coaches and Personal Agents",
+            "urls": []
+          },
+          {
+            "index": 208,
+            "text": "Publication date: December 4, 2026Source: UK Government Digital ServiceLink: Responsible AI Advisory Panel meeting record",
+            "urls": [
+              "https://www.gov.uk/government/groups/responsible-ai-advisory-panel"
+            ]
+          },
+          {
+            "index": 209,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 210,
+            "text": "The panel’s December discussion considered an AI Health Coach private beta, overtrust in conversational health tools, escalation to clinicians, data sovereignty and future demand from personal AI agents interacting with public services.",
+            "urls": []
+          },
+          {
+            "index": 211,
+            "text": "Evidence: Official policy deliberation record.Evidence quality: Moderate-low. Authoritative as a record of concerns, but it does not demonstrate outcomes or control effectiveness.",
+            "urls": []
+          },
+          {
+            "index": 212,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 213,
+            "text": "Domains: D2, D3, D6",
+            "urls": []
+          },
+          {
+            "index": 214,
+            "text": "Causal stack: Layer -2 public-service design; Layer 0 conversational authority; Layer +1 personalized delivery; Layer +2 health decision capture",
+            "urls": []
+          },
+          {
+            "index": 215,
+            "text": "Threat classes: Decision automation capture, authority substitution, overtrust",
+            "urls": []
+          },
+          {
+            "index": 216,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 217,
+            "text": "Measured: None.",
+            "urls": []
+          },
+          {
+            "index": 218,
+            "text": "Analyst inference: High impact potential in health contexts, with uncertain likelihood pending deployment.",
+            "urls": []
+          },
+          {
+            "index": 219,
+            "text": "Framework judgment: Supports contextual escalation controls.",
+            "urls": []
+          },
+          {
+            "index": 220,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 221,
+            "text": "E7 should identify medical context and expose the system’s role limits.",
+            "urls": []
+          },
+          {
+            "index": 222,
+            "text": "Human referral must be operationally available, not a disclaimer.",
+            "urls": []
+          },
+          {
+            "index": 223,
+            "text": "CP.11 should test whether conversational confidence causes users to delay or disregard professional care.",
+            "urls": []
+          },
+          {
+            "index": 224,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: None.\nAnalyst inference: High impact potential in health contexts, with uncertain likelihood pending deployment.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "GOV.UK meeting summary reviewed December 6. Meeting date December 1; publication updated December 4. Official deliberation, not clinical effectiveness evidence."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "c5a72913db87ae7db9f6c7ff5142634b36bbf553465ccc77cef972725674edc6"
+  },
+  {
+    "id": "EV-20261204-12",
+    "story_id": "helen-haines-synthetic-narratives-2026",
+    "evidence_family": "helen-haines-synthetic-narratives-2026",
+    "domains": [
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "week_end": "2026-12-04",
+    "assessment_date": "2026-12-06",
+    "title": "AI-Generated Images and False Claims Target Australian MP Helen Haines",
+    "record_type": "event_or_research_item",
+    "event_date": null,
+    "publication_date": "2026-12-03",
+    "date_precision": "Exact dates only; original date wording is retained in original_analysis. ABC direct reporting and AAP fact-check reviewed December 5. ABC warning is December 3; AAP covered the incident November 27. First synthetic appearance and total audience are unresolved; one incident with earlier coverage, not two independent incidents.",
+    "scope": "US-12-month-scenario",
+    "lens_id": "us-founding-v1",
+    "score_method": "CTSS-existing-v1",
+    "score_status": "provisional",
+    "assessor": "Codex-assisted CSI working assessment; owner review pending",
+    "role": "threat",
+    "theme": "synthetic influence",
+    "taxonomy": [
+      "T-CT-004",
+      "T-CT-005",
+      "DS-003",
+      "ST-005"
+    ],
+    "inputs": {
+      "L": 3,
+      "Ia": 3,
+      "R": 3,
+      "D": 4,
+      "RecD": 3
+    },
+    "input_reasons": {
+      "L": "A documented foreign incident makes recurrence plausible; U.S. frequency is not measured by it.",
+      "Ia": "False claims may undermine informed choice and a person's control of identity; behavioral harm remains unknown.",
+      "R": "Assume cross-platform U.S. potential rather than treating follower counts as actual exposure.",
+      "D": "A true triggering event can make an invented update harder to recognize.",
+      "RecD": "Copies and delayed corrections may prolong confusion; recovery time is unknown."
+    },
+    "analysis": "The transferable U.S. scenario is a fabricated identity claim attached to a real, emotionally salient event. Incident reporting supports examining that mechanism, while attribution, exposure, and behavioral effects remain unresolved.",
+    "action": "Use an existing narrative/persona threat mapping, verify authoritative updates, and track correction across known copies through M-005e and M-008e2.",
+    "research_trigger": "Revise these inputs if U.S. exposure denominators, independent replication, observed decision outcomes, verified control tests, contrary evidence, or longitudinal recovery data change the scenario. Retain current uncertainty until the evidence is reviewed.",
+    "source_review": "ABC direct reporting and AAP fact-check reviewed December 5. ABC warning is December 3; AAP covered the incident November 27. First synthetic appearance and total audience are unresolved; one incident with earlier coverage, not two independent incidents.",
+    "source_urls": [
+      "https://www.abc.net.au/news/2026-12-03/helen-haines-deepfakes-misinformation-false-health-updates/107456426",
+      "https://www.aap.com.au/factcheck/ai-images-of-double-amputee-mp-spread-by-disinformation-pages/"
+    ],
+    "us_relevance": "U.S.-centered 12-month risk scenario under the founding-principles lens: informed choice, independent judgment, privacy, contestability, and accountable authority. Foreign or research evidence informs a mechanism; it is not a measured U.S. prevalence estimate.",
+    "occurrences": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "rank": 12,
+        "paragraph_start": 225,
+        "paragraph_end": 242
+      }
+    ],
+    "original_analysis": [
+      {
+        "source_id": "DOC-b80b150f4e08",
+        "paragraphs": [
+          {
+            "index": 225,
+            "text": "12. AI-Generated Images and False Claims Target Australian MP Helen Haines",
+            "urls": []
+          },
+          {
+            "index": 226,
+            "text": "Report date: December 3, 2026Source: Australian news reportingLink: Incident coverage",
+            "urls": [
+              "https://www.abc.net.au/news/"
+            ]
+          },
+          {
+            "index": 227,
+            "text": "What is new",
+            "urls": []
+          },
+          {
+            "index": 228,
+            "text": "AI-generated images reportedly depicted MP Helen Haines in a wheelchair while fabricated quotations circulated following her hospitalization. The incident joined synthetic identity content with a real health event, increasing plausibility and emotional salience.",
+            "urls": []
+          },
+          {
+            "index": 229,
+            "text": "Evidence: Documented media incident.Evidence quality: Moderate-low. The content and target are documented, but reach, attribution and behavioral effect remain unclear.",
+            "urls": []
+          },
+          {
+            "index": 230,
+            "text": "CSF mapping",
+            "urls": []
+          },
+          {
+            "index": 231,
+            "text": "Domains: D3, D4, D5, D6",
+            "urls": []
+          },
+          {
+            "index": 232,
+            "text": "Causal stack: Layer 0 identity and narrative fabrication; Layer +1 social distribution; Layer +2 reputational harm and trust fragmentation",
+            "urls": []
+          },
+          {
+            "index": 233,
+            "text": "Threat classes: Deepfake narrative injection, synthetic persona misuse, event exploitation",
+            "urls": []
+          },
+          {
+            "index": 234,
+            "text": "CTSS direction",
+            "urls": []
+          },
+          {
+            "index": 235,
+            "text": "Measured: No reliable reach or outcome measures.",
+            "urls": []
+          },
+          {
+            "index": 236,
+            "text": "Analyst inference: Detection difficulty and impact rise when synthetic claims are anchored to a verified real-world event.",
+            "urls": []
+          },
+          {
+            "index": 237,
+            "text": "Framework judgment: Supports CSF and suggests an incident-class refinement.",
+            "urls": []
+          },
+          {
+            "index": 238,
+            "text": "Implications",
+            "urls": []
+          },
+          {
+            "index": 239,
+            "text": "Add real-event narrative hijacking as a subtype of personalized narrative injection.",
+            "urls": []
+          },
+          {
+            "index": 240,
+            "text": "Track the time between a triggering event and first synthetic content appearance.",
+            "urls": []
+          },
+          {
+            "index": 241,
+            "text": "Provenance controls need rapid authoritative-response procedures, not only embedded metadata.",
+            "urls": []
+          },
+          {
+            "index": 242,
+            "text": "",
+            "urls": []
+          }
+        ]
+      }
+    ],
+    "original_score_statement": "Measured: No reliable reach or outcome measures.\nAnalyst inference: Detection difficulty and impact rise when synthetic claims are anchored to a verified real-world event.",
+    "original_numeric_score": null,
+    "assessment_history": [],
+    "source_corrections": [
+      "ABC direct reporting and AAP fact-check reviewed December 5. ABC warning is December 3; AAP covered the incident November 27. First synthetic appearance and total audience are unresolved; one incident with earlier coverage, not two independent incidents."
+    ],
+    "intake_timing": "current-window or issue-date-unresolved",
+    "related_research": [
+      "research/012_influence_exposure_and_exit.md"
+    ],
+    "original_analysis_sha256": "2aa492019e2b2d1063d4052d27e53d388189eed2f92a0df0fdf61742269c17b2"
   }
 ]

@@ -4,6 +4,8 @@ This is a fictional training example of an AI-assisted briefing workflow. It sho
 
 Use the [assessment template](../resources/assessment-template.md) for a blank threat assessment and the [readiness worksheet](../resources/readiness-worksheet.md) for capability evidence. The earlier example’s 31/100 self-report, 55% coverage estimate, personnel percentages, and targets were fictional assumptions without an underlying case record. They are not the baseline for this worked example or evidence of an operational outcome. Git history preserves that earlier text.
 
+The November 7 fictional example remains pinned to its archived pre-December catalog in [catalog history](../resources/catalog-history/pre-december-2026.json). The readiness tool resolves that local hash, preserving its criteria and denominator. Current-catalog assessments include M-SEQg; an unrated new check stays unknown. Do not update an old catalog pin without a new assessment and evidence.
+
 ## 1. Define the decision
 
 Scope: a notional team uses an assistant to collect sources, draft a briefing, and recommend a course of action. The human briefing owner retains responsibility for the final judgment and any action. Private personnel records, clinical testing, and live operational systems are excluded.

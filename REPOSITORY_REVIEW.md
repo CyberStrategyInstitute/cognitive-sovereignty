@@ -51,6 +51,16 @@ The comparison draws control counts from `resources/controls.json`; the generato
 
 Rendered GitHub review covered the final release labels and embedded chart at default and 390-pixel widths. Badges stack at phone width, the chart scales, and comparison tables use GitHub's horizontal scrolling. The viewport override was restored. Dark-theme source markup is present but dark appearance was not visually exercised. Chart availability remains dependent on Star History. This review does not establish full-site accessibility or field effectiveness.
 
+## December research integration: 2026-12-06
+
+The December 4 brief is preserved as a hashed raw extract, 12 provisional CTSS records assessed December 6, source corrections, and 66 new tracked excerpts. Earlier 87 event objects, 217 tracker objects, source occurrences, original signals, taxonomy, lens profiles, VERSION, synthetic example, and observed-readiness collection are checked against prior hashes in the December receipt.
+
+Research note 012 and its protocol explain nine control refinements and M-SEQg. Each revised control retains prior guidance. The old fictional readiness example resolves a local archived catalog; current-catalog checks do not silently rescore history. New guidance remains pending owner review; no observed outcomes or new taxonomy IDs are added.
+
+Current badges/counts, section maps, domain control views, exports, bounded agent lookup, and web scorecards rebuild from owning records. Published release highlights use the release tag's explicit control-ID set, so later additions no longer inflate the original 3.0 release count.
+
+Validation includes source preservation, original paragraph locators, all 12 scores, evidence-family grouping, missing-week behavior, catalog-pin resolution, old-versus-current readiness denominators, schemas, and MCP protocol checks. Browser preview was attempted twice but the browser runtime could not start in this session. Script and contract checks passed; the updated research/practice views were not visually exercised. Source-review limits and unverified publication days remain explicit in note 012.
+
 <!-- csf-return-navigation:start -->
 [Repository home](README.md) · [Complete page map](PAGE_MAP.md) · [Resources](resources/README.md) · [Research](research/README.md) · [Data catalog](docs/data/catalog.json)
 <!-- csf-return-navigation:end -->

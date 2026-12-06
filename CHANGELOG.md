@@ -1,5 +1,14 @@
 # Change log
 
+## Unreleased: December 4 research intake
+
+- NEW: preserve the December brief, 12 provisional item-level CTSS assessments, exact source locators, correction notes, and 66 additional action/watch/indicator excerpts. All earlier 87 events and 217 tracker records remain unchanged.
+- NEW: research note 012 and the influence/exposure/exit protocol explain the decisions, methods, contrary evidence, and remaining research.
+- NEW: M-SEQg tests sequence exposure and usable feed choice; related domains D2/D4, primary D6. No taxonomy IDs are added.
+- UPDATED: nine controls retain prior implementation/test wording and gain dated checks for influence, relational pressure, provenance, context, and referral.
+- UPDATED: generators, exports, web scorecards, indexes, source-family interpretation, current counts, and historical catalog resolution support ongoing intake without rewriting historical assessment dates or readiness criteria.
+- RETAINED: six domains, five layers, CTSS weights, baseline lens, earlier event/signal objects, and unknown observed readiness. Version remains 3.0.0; no new release or field-effectiveness claim.
+
 ## Unreleased: Domain 04 persuasion moves and logic check
 
 - Add [research note 011](research/011_persuasion_moves_in_offers.md): eleven persuasion moves with stable IDs (PM-01 to PM-11), how each misleads and the question that defeats it, sourced from holiday 2026 scam and fine-print reviews.

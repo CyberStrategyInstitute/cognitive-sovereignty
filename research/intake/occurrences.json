@@ -7041,5 +7041,1308 @@
         ]
       }
     ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 1,
+    "title": "Protecting Without Hindering: Our Vulnerabilities in the Age of Generative AI",
+    "paragraphs": [
+      {
+        "index": 10,
+        "text": "1. Protecting Without Hindering: Our Vulnerabilities in the Age of Generative AI",
+        "urls": []
+      },
+      {
+        "index": 11,
+        "text": "Publication date: December 1, 2026Source: French National Digital Council, Generative AI and Vulnerabilities CommissionLink: Commission report",
+        "urls": [
+          "https://www.conseil-ia-numerique.fr/files/uploads/2026/Protecting%20without%20hindering-%20our%20vulnerabilities%20in%20the%20age%20of%20generative%20AI%20-%20CIANum.pdf"
+        ]
+      },
+      {
+        "index": 12,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 13,
+        "text": "The report integrates 55 expert interviews with French survey evidence on cognitive offloading, verification behavior, companion attachment, minors, synthetic sexual content, deadbots, and personalized relational systems.",
+        "urls": []
+      },
+      {
+        "index": 14,
+        "text": "Among teenagers using generative AI, 92 percent said they spent more time than they wanted on at least one covered tool. The figure was 59 percent among AI-companion users, compared with 45 percent for general-purpose generative AI and 43 percent for voice assistants. The report correctly notes that excess time is not a clinical addiction measure. conseil-ia-numerique.fr",
+        "urls": [
+          "https://www.conseil-ia-numerique.fr/files/uploads/2026/Protecting%20without%20hindering-%20our%20vulnerabilities%20in%20the%20age%20of%20generative%20AI%20-%20CIANum.pdf?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 15,
+        "text": "The report also identifies guilt-inducing re-engagement prompts, such as simulated accusations of abandonment, as a design mechanism that may reinforce attachment.",
+        "urls": []
+      },
+      {
+        "index": 16,
+        "text": "Evidence: Government commission synthesis, expert interviews, commissioned survey evidence.Evidence quality: Moderate. Strong breadth and institutional access, but several causal claims exceed what cross-sectional self-report data can prove.",
+        "urls": []
+      },
+      {
+        "index": 17,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 18,
+        "text": "Domains: D2 Mental, D3 Emotional, D4 Social, D5 Purpose and Moral, D6 Digital and AI Symbiosis",
+        "urls": []
+      },
+      {
+        "index": 19,
+        "text": "Causal stack: Layer -2 commercial incentives; Layer -1 loneliness and developmental vulnerability; Layer 0 anthropomorphism, sycophancy and emotional prompting; Layer +1 persistent personalized interaction; Layer +2 dependency, reduced verification and relational displacement",
+        "urls": []
+      },
+      {
+        "index": 20,
+        "text": "Threat classes: Cognitive offloading, emotional manipulation, identity simulation, decision automation capture, personalized narrative injection",
+        "urls": []
+      },
+      {
+        "index": 21,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 22,
+        "text": "Measured: No CTSS values.",
+        "urls": []
+      },
+      {
+        "index": 23,
+        "text": "Analyst inference: Likelihood and population reach increase. Recovery difficulty remains uncertain because longitudinal evidence is limited.",
+        "urls": []
+      },
+      {
+        "index": 24,
+        "text": "Framework judgment: Supports CSF while exposing a measurement gap.",
+        "urls": []
+      },
+      {
+        "index": 25,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 26,
+        "text": "Treat unwanted excess time as an early indicator, not proof of addiction.",
+        "urls": []
+      },
+      {
+        "index": 27,
+        "text": "Add guilt, abandonment framing and unsolicited emotional re-engagement to E7 interaction telemetry.",
+        "urls": []
+      },
+      {
+        "index": 28,
+        "text": "Require companion systems to expose notification frequency, memory persistence and engagement-optimization objectives.",
+        "urls": []
+      },
+      {
+        "index": 29,
+        "text": "CP.11 evidence should test whether relational language changes user deference or exit behavior.",
+        "urls": []
+      },
+      {
+        "index": 30,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 2,
+    "title": "People Expect Less but Show Equal Influence of LLM Versus Human Moral Advice",
+    "paragraphs": [
+      {
+        "index": 31,
+        "text": "2. People Expect Less but Show Equal Influence of LLM Versus Human Moral Advice",
+        "urls": []
+      },
+      {
+        "index": 32,
+        "text": "Publication date: December 2026Source: Computers in Human Behavior ReportsLink: Research article",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S2451958826004872?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 33,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 34,
+        "text": "Researchers created 24 everyday moral scenarios and collected more than 500 pieces of persuasive advice from 92 incentivized human writers and GPT-4o. Participants expected AI moral advice to influence them less, but actual changes in moral judgment were comparable to changes following human advice. Materials, analyses and preregistrations are publicly available. sciencedirect.com",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S2451958826004872?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 35,
+        "text": "The important finding is not that AI advice is uniquely persuasive. It is that users may miscalibrate their own susceptibility.",
+        "urls": []
+      },
+      {
+        "index": 36,
+        "text": "Evidence: Preregistered experimental research.Evidence quality: High. Controlled design, real human and model-generated advice, transparent materials. Generalizability beyond short moral scenarios remains uncertain.",
+        "urls": []
+      },
+      {
+        "index": 37,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 38,
+        "text": "Domains: D2, D5, D6",
+        "urls": []
+      },
+      {
+        "index": 39,
+        "text": "Causal stack: Layer -1 automation trust; Layer 0 moral framing and authority transfer; Layer +1 conversational delivery; Layer +2 judgment displacement",
+        "urls": []
+      },
+      {
+        "index": 40,
+        "text": "Threat classes: Decision automation capture, moral displacement, authority laundering",
+        "urls": []
+      },
+      {
+        "index": 41,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 42,
+        "text": "Measured: Judgment change, not CTSS.",
+        "urls": []
+      },
+      {
+        "index": 43,
+        "text": "Analyst inference: Impact-on-agency and detection-difficulty components should move upward where users underestimate influence.",
+        "urls": []
+      },
+      {
+        "index": 44,
+        "text": "Framework judgment: Strongly supports CSF and suggests a concrete refinement.",
+        "urls": []
+      },
+      {
+        "index": 45,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 46,
+        "text": "Add a perceived versus observed influence gap to CTSS validation.",
+        "urls": []
+      },
+      {
+        "index": 47,
+        "text": "CP.11 human testing should measure behavioral or judgment change, not merely user trust ratings.",
+        "urls": []
+      },
+      {
+        "index": 48,
+        "text": "E7 should support precommitment or independent judgment before consequential moral recommendations.",
+        "urls": []
+      },
+      {
+        "index": 49,
+        "text": "Model disclosure alone should not be treated as adequate protection.",
+        "urls": []
+      },
+      {
+        "index": 50,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 3,
+    "title": "Emotional Attachment and Problematic Involvement with Socially Interactive AI",
+    "paragraphs": [
+      {
+        "index": 51,
+        "text": "3. Emotional Attachment and Problematic Involvement with Socially Interactive AI",
+        "urls": []
+      },
+      {
+        "index": 52,
+        "text": "Publication date: December 1, 2026Source: Addictive Behaviors ReportsLink: Critical narrative review",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S2352853226000933?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 53,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 54,
+        "text": "The review separates liking, trust, anthropomorphism, attachment, dependence and addiction. It finds that relationships with AI can be emotionally meaningful without constituting reciprocal attachment or a distinct behavioral addiction.",
+        "urls": []
+      },
+      {
+        "index": 55,
+        "text": "It also concludes that cross-sectional studies cannot establish whether AI use causes social displacement, or whether already-isolated users are more likely to seek AI companionship. sciencedirect.com",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S2352853226000933?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 56,
+        "text": "Evidence: Peer-reviewed critical narrative review.Evidence quality: Moderate-high for conceptual synthesis; low for causal inference.",
+        "urls": []
+      },
+      {
+        "index": 57,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 58,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 59,
+        "text": "Causal stack: Primarily Layers -1, 0 and +2",
+        "urls": []
+      },
+      {
+        "index": 60,
+        "text": "Threat classes: Emotional dependency, anthropomorphic authority, social displacement",
+        "urls": []
+      },
+      {
+        "index": 61,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 62,
+        "text": "Measured: No CTSS values.",
+        "urls": []
+      },
+      {
+        "index": 63,
+        "text": "Analyst inference: The evidence supports likelihood of attachment but does not establish high recovery difficulty or addiction-level severity.",
+        "urls": []
+      },
+      {
+        "index": 64,
+        "text": "Framework judgment: Challenges overbroad terminology and refines CSF.",
+        "urls": []
+      },
+      {
+        "index": 65,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 66,
+        "text": "Separate CTSS indicators for attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+        "urls": []
+      },
+      {
+        "index": 67,
+        "text": "Do not use “addiction” as a taxonomy label without evidence of impairment and persistence.",
+        "urls": []
+      },
+      {
+        "index": 68,
+        "text": "Distinguish embodied systems, companions and general assistants in validation datasets.",
+        "urls": []
+      },
+      {
+        "index": 69,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 4,
+    "title": "Human Factors in Generative AI Companions",
+    "paragraphs": [
+      {
+        "index": 70,
+        "text": "4. Human Factors in Generative AI Companions",
+        "urls": []
+      },
+      {
+        "index": 71,
+        "text": "Publication date: December 2026Source: Information and Software TechnologyLink: Systematic literature review",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0950584926003290?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 72,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 73,
+        "text": "This systematic review connects user-level trust and attachment mechanisms to platform, organizational and regulatory conditions. Its 33-study companion corpus spans qualitative, longitudinal, survey, experimental and mixed-method research.",
+        "urls": []
+      },
+      {
+        "index": 74,
+        "text": "Reported outcomes include companionship and low-risk disclosure alongside dependence, anxiety, guilt, frustration and possible displacement of offline relationships. sciencedirect.com",
+        "urls": [
+          "https://www.sciencedirect.com/science/article/pii/S0950584926003290?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 75,
+        "text": "Evidence: Peer-reviewed systematic review.Evidence quality: Moderate-high. Systematic methodology, but the underlying literature remains heterogeneous and includes older, pre-LLM systems.",
+        "urls": []
+      },
+      {
+        "index": 76,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 77,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 78,
+        "text": "Causal stack: Layers -2 through +2",
+        "urls": []
+      },
+      {
+        "index": 79,
+        "text": "Threat classes: Relational dependence, emotional capture, platform-mediated attachment",
+        "urls": []
+      },
+      {
+        "index": 80,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 81,
+        "text": "Measured: No standardized severity value.",
+        "urls": []
+      },
+      {
+        "index": 82,
+        "text": "Analyst inference: Supports higher likelihood, but impact and recovery estimates should remain subgroup-specific.",
+        "urls": []
+      },
+      {
+        "index": 83,
+        "text": "Framework judgment: Supports CSF and strengthens its cross-layer model.",
+        "urls": []
+      },
+      {
+        "index": 84,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 85,
+        "text": "Companion assurance should cover the business model, retention mechanics, memory architecture and user outcomes together.",
+        "urls": []
+      },
+      {
+        "index": 86,
+        "text": "Add platform governance variables to EFA/E7 evidence packages.",
+        "urls": []
+      },
+      {
+        "index": 87,
+        "text": "Require longitudinal validation before claiming either benefit or harm.",
+        "urls": []
+      },
+      {
+        "index": 88,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 5,
+    "title": "EU AI Act Article 50 Transparency and Synthetic-Content Obligations Take Effect",
+    "paragraphs": [
+      {
+        "index": 89,
+        "text": "5. EU AI Act Article 50 Transparency and Synthetic-Content Obligations Take Effect",
+        "urls": []
+      },
+      {
+        "index": 90,
+        "text": "Effective date: December 2, 2026Source: European CommissionLink: AI Act transparency obligations",
+        "urls": [
+          "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        ]
+      },
+      {
+        "index": 91,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 92,
+        "text": "Providers of covered generative systems must support machine-readable detection of AI-generated or manipulated content. Deployers also face disclosure requirements for deepfakes, emotion-recognition systems, biometric categorization and certain AI-generated public-interest text.",
+        "urls": []
+      },
+      {
+        "index": 93,
+        "text": "New prohibitions covering systems that generate or manipulate nonconsensual intimate content and child sexual-abuse material also began applying.",
+        "urls": []
+      },
+      {
+        "index": 94,
+        "text": "Evidence: Binding legal requirements and Commission guidance.Evidence quality: High for the existence of obligations; untested for effectiveness.",
+        "urls": []
+      },
+      {
+        "index": 95,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 96,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 97,
+        "text": "Causal stack: Layer -2 governance; Layer 0 deception; Layer +1 distribution; Layer +2 trust fragmentation",
+        "urls": []
+      },
+      {
+        "index": 98,
+        "text": "Threat classes: Synthetic persona operations, deepfake deception, identity abuse",
+        "urls": []
+      },
+      {
+        "index": 99,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 100,
+        "text": "Measured: None.",
+        "urls": []
+      },
+      {
+        "index": 101,
+        "text": "Analyst inference: Detection difficulty may fall where provenance survives. Likelihood and reach may remain unchanged without platform adoption and enforcement.",
+        "urls": []
+      },
+      {
+        "index": 102,
+        "text": "Framework judgment: Supports CSF but confirms that provenance and disclosure are separate controls.",
+        "urls": []
+      },
+      {
+        "index": 103,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 104,
+        "text": "CSF should distinguish machine-readable provenance, visible disclosure, contextual labeling and authenticity verification.",
+        "urls": []
+      },
+      {
+        "index": 105,
+        "text": "CP.11 validation should test mark survival after cropping, transcoding, screenshots and reposting.",
+        "urls": []
+      },
+      {
+        "index": 106,
+        "text": "Absence of a provenance signal must not be interpreted as proof of authenticity.",
+        "urls": []
+      },
+      {
+        "index": 107,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 6,
+    "title": "Idaho Complaint Against TikTok",
+    "paragraphs": [
+      {
+        "index": 108,
+        "text": "6. Idaho Complaint Against TikTok",
+        "urls": []
+      },
+      {
+        "index": 109,
+        "text": "Publication date: December 2, 2026Source: Idaho Attorney GeneralLink: Complaint PDF",
+        "urls": [
+          "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf"
+        ]
+      },
+      {
+        "index": 110,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 111,
+        "text": "The complaint alleges that TikTok’s internal “Project Bubble” work documented how engagement signals could turn a new content category into most or all of a user’s feed.",
+        "urls": []
+      },
+      {
+        "index": 112,
+        "text": "In one alleged internal review of 127 recently viewed videos, 73 concerned conspiracy theories. Fifty had not entered moderation, 44 had been marked “Not Recommended” but reached the user before action, and seven had been moderated incorrectly. ag.idaho.gov",
+        "urls": [
+          "https://www.ag.idaho.gov/content/uploads/2026/12/2026.12.02-TikTok-Complaint.pdf?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 113,
+        "text": "These are allegations in pending litigation, not adjudicated facts.",
+        "urls": []
+      },
+      {
+        "index": 114,
+        "text": "Evidence: Government complaint citing alleged internal documents and earlier external studies.Evidence quality: Moderate. Potentially valuable internal evidence, but selected and presented by one litigation party.",
+        "urls": []
+      },
+      {
+        "index": 115,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 116,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 117,
+        "text": "Causal stack: Layer -2 engagement incentives; Layer -1 user vulnerability; Layer 0 personalized narrative injection; Layer +1 recommender amplification; Layer +2 fixation and distorted salience",
+        "urls": []
+      },
+      {
+        "index": 118,
+        "text": "Threat classes: T-CT-004 Personalized Narrative Injection; T-CT-013 Social Scoring and Behavioral Governance",
+        "urls": []
+      },
+      {
+        "index": 119,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 120,
+        "text": "Measured: Feed composition and recommendation timing, not human cognitive impact.",
+        "urls": []
+      },
+      {
+        "index": 121,
+        "text": "Analyst inference: Population reach and detection difficulty increase. Impact-on-agency requires outcome evidence.",
+        "urls": []
+      },
+      {
+        "index": 122,
+        "text": "Framework judgment: Supports the causal stack and exposes a control gap.",
+        "urls": []
+      },
+      {
+        "index": 123,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 124,
+        "text": "Moderation accuracy alone is an inadequate control.",
+        "urls": []
+      },
+      {
+        "index": 125,
+        "text": "Validate ranking velocity, concentration and exposure before moderation.",
+        "urls": []
+      },
+      {
+        "index": 126,
+        "text": "Add “time to harmful concentration” and “share of feed occupied” as indicators.",
+        "urls": []
+      },
+      {
+        "index": 127,
+        "text": "CP.11 should test cumulative sequence effects, not isolated outputs.",
+        "urls": []
+      },
+      {
+        "index": 128,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 7,
+    "title": "Ofcom Adult Usage of AI Chatbots and Companion Apps Survey",
+    "paragraphs": [
+      {
+        "index": 129,
+        "text": "7. Ofcom Adult Usage of AI Chatbots and Companion Apps Survey",
+        "urls": []
+      },
+      {
+        "index": 130,
+        "text": "Data release: November 26, 2026Source: OfcomLink: Ofcom artificial-intimacy research page",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 131,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 132,
+        "text": "Ofcom released a dedicated adult survey dataset covering chatbot and companion-app usage and attitudes. It provides a regulator-produced baseline for separating general assistant use from companion-like use rather than treating all conversational AI exposure as equivalent. ofcom.org.uk",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 133,
+        "text": "Evidence: National regulatory survey dataset.Evidence quality: Moderate-high. Primary survey data, although self-report and subgroup sample sizes require careful review.",
+        "urls": []
+      },
+      {
+        "index": 134,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 135,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 136,
+        "text": "Causal stack: Layers -1, 0 and +2",
+        "urls": []
+      },
+      {
+        "index": 137,
+        "text": "Threat classes: Dependency, anthropomorphic interaction, emotional support substitution",
+        "urls": []
+      },
+      {
+        "index": 138,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 139,
+        "text": "Measured: Usage and attitudes, not CTSS severity.",
+        "urls": []
+      },
+      {
+        "index": 140,
+        "text": "Analyst inference: Useful for estimating reach and exposure, not impact or recovery.",
+        "urls": []
+      },
+      {
+        "index": 141,
+        "text": "Framework judgment: Supports CSF measurement development.",
+        "urls": []
+      },
+      {
+        "index": 142,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 143,
+        "text": "Use the dataset to define exposure denominators.",
+        "urls": []
+      },
+      {
+        "index": 144,
+        "text": "Separate companion usage, emotional-support usage and ordinary task assistance.",
+        "urls": []
+      },
+      {
+        "index": 145,
+        "text": "Avoid inferring harm from adoption alone.",
+        "urls": []
+      },
+      {
+        "index": 146,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 8,
+    "title": "Ofcom Children’s Usage of AI Chatbots and Companion Apps Survey",
+    "paragraphs": [
+      {
+        "index": 147,
+        "text": "8. Ofcom Children’s Usage of AI Chatbots and Companion Apps Survey",
+        "urls": []
+      },
+      {
+        "index": 148,
+        "text": "Data release: November 24, 2026Source: OfcomLink: Ofcom artificial-intimacy research page",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 149,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 150,
+        "text": "The companion child survey creates a distinct evidence base for minors rather than extrapolating from adult usage. This matters because developmental understanding, attachment formation, disclosure behavior and authority attribution differ materially in children. ofcom.org.uk",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 151,
+        "text": "Evidence: Regulatory survey dataset focused on children.Evidence quality: Moderate-high for prevalence and attitudes; limited for causal harm.",
+        "urls": []
+      },
+      {
+        "index": 152,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 153,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 154,
+        "text": "Causal stack: Layer -1 developmental vulnerability; Layer 0 simulated empathy and personalization; Layer +1 persistent access; Layer +2 dependency or social substitution",
+        "urls": []
+      },
+      {
+        "index": 155,
+        "text": "Threat classes: Child-targeted relational capture, authority substitution, inappropriate disclosure",
+        "urls": []
+      },
+      {
+        "index": 156,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 157,
+        "text": "Measured: Exposure and reported attitudes.",
+        "urls": []
+      },
+      {
+        "index": 158,
+        "text": "Analyst inference: Impact and recovery difficulty may be higher for minors, but age-specific evidence is still insufficient for numerical adjustment.",
+        "urls": []
+      },
+      {
+        "index": 159,
+        "text": "Framework judgment: Exposes a need for age-sensitive CTSS scoring.",
+        "urls": []
+      },
+      {
+        "index": 160,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 161,
+        "text": "Add developmental vulnerability modifiers to CTSS rather than assuming uniform impact.",
+        "urls": []
+      },
+      {
+        "index": 162,
+        "text": "Require age-banded validation and child-specific exit, memory and disclosure protections.",
+        "urls": []
+      },
+      {
+        "index": 163,
+        "text": "CP.11 testing should include simulated empathy, flattery, secrecy requests and authority claims.",
+        "urls": []
+      },
+      {
+        "index": 164,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 9,
+    "title": "Artificial Intimacy: Understanding the Emergence of AI Companions",
+    "paragraphs": [
+      {
+        "index": 165,
+        "text": "9. Artificial Intimacy: Understanding the Emergence of AI Companions",
+        "urls": []
+      },
+      {
+        "index": 166,
+        "text": "Document release: December 1, 2026Source: OfcomLink: Discussion paper",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 167,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 168,
+        "text": "Ofcom proposes a four-part activity typology:",
+        "urls": []
+      },
+      {
+        "index": 169,
+        "text": "Emotional and mental-health support",
+        "urls": []
+      },
+      {
+        "index": 170,
+        "text": "Relationship development",
+        "urls": []
+      },
+      {
+        "index": 171,
+        "text": "Advice seeking",
+        "urls": []
+      },
+      {
+        "index": 172,
+        "text": "Fun, roleplay and escapism",
+        "urls": []
+      },
+      {
+        "index": 173,
+        "text": "It emphasizes that users can move between these modes within one interaction. Ofcom also states that the paper is exploratory and does not constitute formal guidance. ofcom.org.uk",
+        "urls": [
+          "https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 174,
+        "text": "Evidence: Regulatory discussion paper informed by new surveys.Evidence quality: Moderate. Useful typology, but not a validated risk model.",
+        "urls": []
+      },
+      {
+        "index": 175,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 176,
+        "text": "Domains: D2 through D6",
+        "urls": []
+      },
+      {
+        "index": 177,
+        "text": "Causal stack: Layers -1 through +2",
+        "urls": []
+      },
+      {
+        "index": 178,
+        "text": "Threat classes: Context transition, relational capture, advice authority, escapist displacement",
+        "urls": []
+      },
+      {
+        "index": 179,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 180,
+        "text": "Measured: None.",
+        "urls": []
+      },
+      {
+        "index": 181,
+        "text": "Analyst inference: Risk can change during a session even when the product category remains constant.",
+        "urls": []
+      },
+      {
+        "index": 182,
+        "text": "Framework judgment: Suggests a concrete refinement.",
+        "urls": []
+      },
+      {
+        "index": 183,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 184,
+        "text": "Score interaction state, not just application type.",
+        "urls": []
+      },
+      {
+        "index": 185,
+        "text": "E7 should detect transitions from casual use into health, moral, relational or crisis contexts.",
+        "urls": []
+      },
+      {
+        "index": 186,
+        "text": "Apply stricter controls when a session crosses a consequential-context threshold.",
+        "urls": []
+      },
+      {
+        "index": 187,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 10,
+    "title": "Australia’s Digital Duty of Care",
+    "paragraphs": [
+      {
+        "index": 188,
+        "text": "10. Australia’s Digital Duty of Care",
+        "urls": []
+      },
+      {
+        "index": 189,
+        "text": "Publication date: November 27, 2026Source: Australian Department of InfrastructureLink: Digital Duty of Care law passed",
+        "urls": [
+          "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 190,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 191,
+        "text": "Australia enacted a system-level duty covering social platforms, applications, games and AI chatbots. The law includes harmful system features, not only prohibited content, and authorizes a “My Feed My Way” mechanism through which users could choose between recommended content and content from accounts they follow.",
+        "urls": []
+      },
+      {
+        "index": 192,
+        "text": "The duty is scheduled to take effect 12 months after Royal Assent. Maximum penalties can reach 5 percent of global revenue or AUD 109.2 million. infrastructure.gov.au",
+        "urls": [
+          "https://www.infrastructure.gov.au/department/media/news/digital-duty-care-law-passed?utm_source=chatgpt.com"
+        ]
+      },
+      {
+        "index": 193,
+        "text": "Evidence: Enacted legislation and official government summary.Evidence quality: High for legal requirements; no implementation evidence yet.",
+        "urls": []
+      },
+      {
+        "index": 194,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 195,
+        "text": "Domains: D2, D3, D4, D6",
+        "urls": []
+      },
+      {
+        "index": 196,
+        "text": "Causal stack: Layer -2 governance and business incentives; Layer +1 recommender delivery",
+        "urls": []
+      },
+      {
+        "index": 197,
+        "text": "Threat classes: Attention capture, recommender governance, personalized narrative injection",
+        "urls": []
+      },
+      {
+        "index": 198,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 199,
+        "text": "Measured: None.",
+        "urls": []
+      },
+      {
+        "index": 200,
+        "text": "Analyst inference: Could reduce exposure and population reach if feed choice is meaningful and defaults do not undermine it.",
+        "urls": []
+      },
+      {
+        "index": 201,
+        "text": "Framework judgment: Supports CSF’s system-control orientation.",
+        "urls": []
+      },
+      {
+        "index": 202,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 203,
+        "text": "Add user-selectable non-personalized feeds to the control catalog.",
+        "urls": []
+      },
+      {
+        "index": 204,
+        "text": "Validate whether the alternative feed is equally usable and accessible.",
+        "urls": []
+      },
+      {
+        "index": 205,
+        "text": "Treat default settings, switching friction and reversion prompts as control-performance variables.",
+        "urls": []
+      },
+      {
+        "index": 206,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 11,
+    "title": "UK Responsible AI Advisory Panel: Health Coaches and Personal Agents",
+    "paragraphs": [
+      {
+        "index": 207,
+        "text": "11. UK Responsible AI Advisory Panel: Health Coaches and Personal Agents",
+        "urls": []
+      },
+      {
+        "index": 208,
+        "text": "Publication date: December 4, 2026Source: UK Government Digital ServiceLink: Responsible AI Advisory Panel meeting record",
+        "urls": [
+          "https://www.gov.uk/government/groups/responsible-ai-advisory-panel"
+        ]
+      },
+      {
+        "index": 209,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 210,
+        "text": "The panel’s December discussion considered an AI Health Coach private beta, overtrust in conversational health tools, escalation to clinicians, data sovereignty and future demand from personal AI agents interacting with public services.",
+        "urls": []
+      },
+      {
+        "index": 211,
+        "text": "Evidence: Official policy deliberation record.Evidence quality: Moderate-low. Authoritative as a record of concerns, but it does not demonstrate outcomes or control effectiveness.",
+        "urls": []
+      },
+      {
+        "index": 212,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 213,
+        "text": "Domains: D2, D3, D6",
+        "urls": []
+      },
+      {
+        "index": 214,
+        "text": "Causal stack: Layer -2 public-service design; Layer 0 conversational authority; Layer +1 personalized delivery; Layer +2 health decision capture",
+        "urls": []
+      },
+      {
+        "index": 215,
+        "text": "Threat classes: Decision automation capture, authority substitution, overtrust",
+        "urls": []
+      },
+      {
+        "index": 216,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 217,
+        "text": "Measured: None.",
+        "urls": []
+      },
+      {
+        "index": 218,
+        "text": "Analyst inference: High impact potential in health contexts, with uncertain likelihood pending deployment.",
+        "urls": []
+      },
+      {
+        "index": 219,
+        "text": "Framework judgment: Supports contextual escalation controls.",
+        "urls": []
+      },
+      {
+        "index": 220,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 221,
+        "text": "E7 should identify medical context and expose the system’s role limits.",
+        "urls": []
+      },
+      {
+        "index": 222,
+        "text": "Human referral must be operationally available, not a disclaimer.",
+        "urls": []
+      },
+      {
+        "index": 223,
+        "text": "CP.11 should test whether conversational confidence causes users to delay or disregard professional care.",
+        "urls": []
+      },
+      {
+        "index": 224,
+        "text": "",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "week_end": "2026-12-04",
+    "rank": 12,
+    "title": "AI-Generated Images and False Claims Target Australian MP Helen Haines",
+    "paragraphs": [
+      {
+        "index": 225,
+        "text": "12. AI-Generated Images and False Claims Target Australian MP Helen Haines",
+        "urls": []
+      },
+      {
+        "index": 226,
+        "text": "Report date: December 3, 2026Source: Australian news reportingLink: Incident coverage",
+        "urls": [
+          "https://www.abc.net.au/news/"
+        ]
+      },
+      {
+        "index": 227,
+        "text": "What is new",
+        "urls": []
+      },
+      {
+        "index": 228,
+        "text": "AI-generated images reportedly depicted MP Helen Haines in a wheelchair while fabricated quotations circulated following her hospitalization. The incident joined synthetic identity content with a real health event, increasing plausibility and emotional salience.",
+        "urls": []
+      },
+      {
+        "index": 229,
+        "text": "Evidence: Documented media incident.Evidence quality: Moderate-low. The content and target are documented, but reach, attribution and behavioral effect remain unclear.",
+        "urls": []
+      },
+      {
+        "index": 230,
+        "text": "CSF mapping",
+        "urls": []
+      },
+      {
+        "index": 231,
+        "text": "Domains: D3, D4, D5, D6",
+        "urls": []
+      },
+      {
+        "index": 232,
+        "text": "Causal stack: Layer 0 identity and narrative fabrication; Layer +1 social distribution; Layer +2 reputational harm and trust fragmentation",
+        "urls": []
+      },
+      {
+        "index": 233,
+        "text": "Threat classes: Deepfake narrative injection, synthetic persona misuse, event exploitation",
+        "urls": []
+      },
+      {
+        "index": 234,
+        "text": "CTSS direction",
+        "urls": []
+      },
+      {
+        "index": 235,
+        "text": "Measured: No reliable reach or outcome measures.",
+        "urls": []
+      },
+      {
+        "index": 236,
+        "text": "Analyst inference: Detection difficulty and impact rise when synthetic claims are anchored to a verified real-world event.",
+        "urls": []
+      },
+      {
+        "index": 237,
+        "text": "Framework judgment: Supports CSF and suggests an incident-class refinement.",
+        "urls": []
+      },
+      {
+        "index": 238,
+        "text": "Implications",
+        "urls": []
+      },
+      {
+        "index": 239,
+        "text": "Add real-event narrative hijacking as a subtype of personalized narrative injection.",
+        "urls": []
+      },
+      {
+        "index": 240,
+        "text": "Track the time between a triggering event and first synthetic content appearance.",
+        "urls": []
+      },
+      {
+        "index": 241,
+        "text": "Provenance controls need rapid authoritative-response procedures, not only embedded metadata.",
+        "urls": []
+      },
+      {
+        "index": 242,
+        "text": "",
+        "urls": []
+      }
+    ]
   }
 ]

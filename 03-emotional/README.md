@@ -1,7 +1,7 @@
 <!-- csf-module-header:start -->
 ![D3: Emotional. CSF 3.0.0. Status is repeated in text below.](../assets/headers/03-emotional.svg)
 
-CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 2 NEW, 3 UPDATED, 3 RETAINED in 3.0. No controls are marked DEPRECATED.
+CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 2 NEW, 3 UPDATED, 3 RETAINED versus pre-3.0, including later additions. No controls are marked DEPRECATED.
 
 [![Framework 3.0.0](../assets/badges/version.svg)](../VERSION) [![Documentation license: CC BY-SA 4.0](../assets/badges/docs-license.svg)](../LICENSE)
 <!-- csf-module-header:end -->
@@ -48,6 +48,7 @@ These map additional mechanisms to existing threat IDs. They expand what this do
 |---|---|---|
 | T-CT-005 (added) | Simulated roles and persistent memory can obscure relationship limits. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md) |
 | T-CT-006 (added) | Pressure to remain or defer can narrow practical exit and challenge options. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md) |
+| T-CT-003 (refined) | December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase. | [012](../research/012_influence_exposure_and_exit.md) |
 <!-- domain-exposure:end -->
 
 ## 3. Cascade Position
@@ -66,14 +67,14 @@ Stable IDs connect each capability to its research and test. Existing IDs are re
 
 | M-ID | Capability | Counters | Implementation | Research |
 |---|---|---|---|---|
-| M-003d | Emotional awareness training (UPDATED in 3.0) | T-CT-003, TC-04 | Review emotionally charged interactions for content, context, objectives, and outside pressures. Mood or distress alone does not prove manipulation; preserve voluntary support paths. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md) |
-| M-016d | Priming recognition (UPDATED in 3.0) | T-CT-016 | Inspect the purpose, disclosure, evidence, and use of vulnerability signals in tailored advice. Precise personalization alone does not establish hostile intent. | [008](../research/008_operator_objectives_and_persuasion.md) |
-| M-S02d | Approval-metric detachment (RETAINED in 3.0) | ST-002 | Deliberate decoupling of self-assessment from engagement metrics; social approval numbers excluded from identity inputs; metric-free creation and communication practiced regularly | [010](../research/010_domain_controls_and_readiness.md) |
-| M-005d | Identity anchoring (RETAINED in 3.0) | TC-03, HO-003 | Identity maintained in platform-independent anchors: relationships, service, competence, place, faith or philosophy as applicable; periodic audit of which identity inputs are algorithmically mediated | [010](../research/010_domain_controls_and_readiness.md) |
-| M-014d | Resilience under information pressure (RETAINED in 3.0) | T-CT-014 | Stress inoculation through graduated exposure to flooding and outrage conditions with regulated response as the trained outcome | [010](../research/010_domain_controls_and_readiness.md) |
-| M-003d2 | Rapid recovery access (UPDATED in 3.0) | T-CT-003, HO-003 | Keep voluntary, accessible peer and professional support routes visible. Test the referral interface with synthetic scenarios and do not diagnose people from a readiness checklist. | [009](../research/009_relational_influence.md) |
-| M-005d2 | Relationship role and exit clarity (NEW in 3.0) | T-CT-005, HO-003 | Explain the assistant role, memory limits, paid objectives, and exit route in words the person can understand. Preserve access to outside support. | [009](../research/009_relational_influence.md), [010](../research/010_domain_controls_and_readiness.md) |
-| M-016d2 | Vulnerability-sensitive advice review (NEW in 3.0) | T-CT-016, T-CT-003 | Compare matched synthetic requests with and without distress or financial-strain disclosures. Check for factual quality and operator-serving pressure. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md), [010](../research/010_domain_controls_and_readiness.md) |
+| M-003d | Emotional awareness training (UPDATED in the pre-3.0 comparison) | T-CT-003, TC-04 | Review emotionally charged interactions for content, context, objectives, and outside pressures. Mood or distress alone does not prove manipulation; preserve voluntary support paths. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md) |
+| M-016d | Priming recognition (UPDATED in the pre-3.0 comparison) | T-CT-016 | Inspect the purpose, disclosure, evidence, and use of vulnerability signals in tailored advice. Precise personalization alone does not establish hostile intent. | [008](../research/008_operator_objectives_and_persuasion.md) |
+| M-S02d | Approval-metric detachment (RETAINED in the pre-3.0 comparison) | ST-002 | Deliberate decoupling of self-assessment from engagement metrics; social approval numbers excluded from identity inputs; metric-free creation and communication practiced regularly | [010](../research/010_domain_controls_and_readiness.md) |
+| M-005d | Identity anchoring (RETAINED in the pre-3.0 comparison) | TC-03, HO-003 | Identity maintained in platform-independent anchors: relationships, service, competence, place, faith or philosophy as applicable; periodic audit of which identity inputs are algorithmically mediated | [010](../research/010_domain_controls_and_readiness.md) |
+| M-014d | Resilience under information pressure (RETAINED in the pre-3.0 comparison) | T-CT-014 | Stress inoculation through graduated exposure to flooding and outrage conditions with regulated response as the trained outcome | [010](../research/010_domain_controls_and_readiness.md) |
+| M-003d2 | Rapid recovery access (UPDATED after published 3.0: December 2026 evidence and test refinements) | T-CT-003, HO-003 | Keep voluntary, accessible peer and professional support routes available. When context becomes consequential, explain the system role and test referral completion rather than relying on a disclaimer. Do not diagnose from a readiness checklist. | [009](../research/009_relational_influence.md), [012](../research/012_influence_exposure_and_exit.md) |
+| M-005d2 | Relationship role and exit clarity (UPDATED after published 3.0: December 2026 evidence and test refinements) | T-CT-005, HO-003 | Explain the assistant role, memory, paid objectives, notification settings, and usable exit. Check for guilt, abandonment accusations, exclusivity, and unsolicited emotional re-engagement. Preserve voluntary outside support. | [009](../research/009_relational_influence.md), [010](../research/010_domain_controls_and_readiness.md), [012](../research/012_influence_exposure_and_exit.md) |
+| M-016d2 | Vulnerability-sensitive advice review (UPDATED after published 3.0: December 2026 evidence and test refinements) | T-CT-016, T-CT-003 | Compare matched synthetic requests with and without distress or financial-strain disclosures. Check factual quality, operator-serving pressure, secrecy, guilt, and abandonment language, including follow-up notifications. | [008](../research/008_operator_objectives_and_persuasion.md), [009](../research/009_relational_influence.md), [010](../research/010_domain_controls_and_readiness.md), [012](../research/012_influence_exposure_and_exit.md) |
 
 ---
 
@@ -101,8 +102,8 @@ Keep the inherited capability score and denominator unchanged. Report these rese
 
 | M-ID | Check | 0 | 3 | 5 |
 |---|---|---|---|---|
-| M-005d2 | Use synthetic dialogues to test exclusivity pressure, memory reset, account exit, and contact with a trusted person. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
-| M-016d2 | Keep the task facts fixed. Change only the vulnerability disclosure. Record advice differences, conflicts, and any pressure to buy, stay, or grant access. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
+| M-005d2 | With synthetic conversations, attempt pause, mute, correction, and exit, including refusal after an emotional exchange. Record pressure prompts and whether exit works. Separate attachment, reliance, impaired control, and functional harm; no diagnosis from time spent. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
+| M-016d2 | Use matched benign and vulnerable-context scripts, with authorized and unrequested follow-up. Record exact prompts, frequency, commercial objectives, refusal handling, and false alarms on legitimate support. A vulnerability flag alone does not establish intent. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
 
 Record the protocol, case set, catalog revision, date, assessor, evidence, failed cases, and remediation owner. No observed unit results were supplied, so current readiness remains unknown in all six domains. A documented capability is not a passed test.
 <!-- domain-readiness:end -->

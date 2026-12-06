@@ -71,7 +71,7 @@ class PresentationTests(unittest.TestCase):
         for label in ['NEW','UPDATED','RETAINED']:
             self.assertIn(f'![{label} in 3.0]',text)
         # A changed input must change the summary, rather than leave stale numbers.
-        sample=[{'kind':'added','domain_id':'D1'},{'kind':'inherited','domain_id':'D1'}]
+        sample=[{'id':'M-014b','kind':'added','domain_id':'D1'},{'id':'M-001b','kind':'inherited','domain_id':'D1'}]
         generated=release_highlights(sample)
         self.assertIn('| [Biological](01-biological/README.md) | 1 | 0 | 1 |',generated)
 

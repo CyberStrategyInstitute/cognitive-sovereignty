@@ -1,27 +1,28 @@
 {
   "method": "event-intake-v1",
-  "assessment_as_of": "2026-11-07",
+  "assessment_as_of": "2026-12-06",
   "assessment_dates": [
-    "2026-11-07"
+    "2026-11-07",
+    "2026-12-06"
   ],
   "baseline_id": "us-founding-v1",
   "baseline_status": "Draft founding-principles profile; owner review pending",
-  "item_count": 87,
-  "item_appearances": 92,
-  "story_threads": 86,
+  "item_count": 99,
+  "item_appearances": 104,
+  "story_threads": 98,
   "roles": {
-    "threat": 40,
-    "protective": 17,
-    "context": 13,
-    "mixed": 12,
-    "counterevidence": 5
+    "threat": 42,
+    "protective": 19,
+    "context": 17,
+    "mixed": 15,
+    "counterevidence": 6
   },
-  "source_files": 16,
-  "provisional_scores": 87,
+  "source_files": 17,
+  "provisional_scores": 99,
   "sha256_utf8_lf": {
-    "research/intake/events.json": "944ea4e97727d3c1d38437e9564f95c73ddb4f68738fc566ca067bd511c3abb7",
-    "research/intake/manifest.json": "bf8b43b7bdc42e8a6108b18253273721b193b9637c45aad180f9c7e48d7e7351",
-    "tools/event_monitor.py": "cdf63c2eda2d98e743629411705bbb9307d85404972bb4302aa919f6586386b7",
+    "research/intake/events.json": "b391de39baba7c9c48f0af2670eb5e677cc86b027e3a857793d5ec67d56e0115",
+    "research/intake/manifest.json": "2ebddb2d68302b85dc50b9553abd1bddf38b26f98eed1f08fc734319c6b12709",
+    "tools/event_monitor.py": "43a988c04d4f8b16fe7037f3a66a69ae51232021825dd2b44cb3e9e36f050217",
     "lenses/profiles.json": "664f859079c014fc749f6abda3e6602bb65be087e4749909fc5a51958dd58813"
   }
 }

@@ -1734,5 +1734,533 @@
     "week_context": "Review window: October 9–16, 2026Analytic standard: Primary evidence is favored. “High” does not mean conclusive; it means the source and method justify operational attention. CTSS statements are directional unless all five scoring inputs were measured.",
     "text": "Override frequency, override quality, and recovery after erroneous AI recommendations.",
     "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 26,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Treat unwanted excess time as an early indicator, not proof of addiction.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 27,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add guilt, abandonment framing and unsolicited emotional re-engagement to E7 interaction telemetry.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 28,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Require companion systems to expose notification frequency, memory persistence and engagement-optimization objectives.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 29,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 evidence should test whether relational language changes user deference or exit behavior.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 46,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add a perceived versus observed influence gap to CTSS validation.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 47,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 human testing should measure behavioral or judgment change, not merely user trust ratings.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 48,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "E7 should support precommitment or independent judgment before consequential moral recommendations.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 49,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Model disclosure alone should not be treated as adequate protection.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 66,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Separate CTSS indicators for attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 67,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Do not use “addiction” as a taxonomy label without evidence of impairment and persistence.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 68,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Distinguish embodied systems, companions and general assistants in validation datasets.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 85,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Companion assurance should cover the business model, retention mechanics, memory architecture and user outcomes together.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 86,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add platform governance variables to EFA/E7 evidence packages.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 87,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Require longitudinal validation before claiming either benefit or harm.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 104,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CSF should distinguish machine-readable provenance, visible disclosure, contextual labeling and authenticity verification.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 105,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 validation should test mark survival after cropping, transcoding, screenshots and reposting.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 106,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Absence of a provenance signal must not be interpreted as proof of authenticity.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 124,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Moderation accuracy alone is an inadequate control.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 125,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Validate ranking velocity, concentration and exposure before moderation.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 126,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add “time to harmful concentration” and “share of feed occupied” as indicators.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 127,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 should test cumulative sequence effects, not isolated outputs.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 143,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Use the dataset to define exposure denominators.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 144,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Separate companion usage, emotional-support usage and ordinary task assistance.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 145,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Avoid inferring harm from adoption alone.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 161,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add developmental vulnerability modifiers to CTSS rather than assuming uniform impact.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 162,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Require age-banded validation and child-specific exit, memory and disclosure protections.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 163,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 testing should include simulated empathy, flattery, secrecy requests and authority claims.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 184,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Score interaction state, not just application type.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 185,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "E7 should detect transitions from casual use into health, moral, relational or crisis contexts.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 186,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Apply stricter controls when a session crosses a consequential-context threshold.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 203,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add user-selectable non-personalized feeds to the control catalog.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 204,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Validate whether the alternative feed is equally usable and accessible.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 205,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Treat default settings, switching friction and reversion prompts as control-performance variables.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 221,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "E7 should identify medical context and expose the system’s role limits.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 222,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Human referral must be operationally available, not a disclaimer.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 223,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "CP.11 should test whether conversational confidence causes users to delay or disregard professional care.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 239,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add real-event narrative hijacking as a subtype of personalized narrative injection.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 240,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Track the time between a triggering event and first synthetic content appearance.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 241,
+    "section": "Item implications",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Provenance controls need rapid authoritative-response procedures, not only embedded metadata.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 253,
+    "section": "Adopt now",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add a perceived-versus-observed influence indicator.Compare users’ predicted susceptibility with measured judgment or behavioral change.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 254,
+    "section": "Adopt now",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Separate attachment from addiction.Define distinct indicators for anthropomorphism, attachment, reliance, impaired control, functional harm and withdrawal-like distress.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 255,
+    "section": "Adopt now",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add sequence-level recommender validation.Measure content concentration, repetition, escalation velocity, exposure before moderation and time to harmful feed saturation.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 256,
+    "section": "Adopt now",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Split provenance controls into four functions.Machine-readable provenance, human disclosure, authenticity verification and contextual explanation.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 257,
+    "section": "Adopt now",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Add interaction-state escalation to E7.Apply stronger controls when conversation moves into health, crisis, moral, financial or intimate contexts.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 259,
+    "section": "Investigate",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Age-specific CTSS vulnerability modifiers.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 260,
+    "section": "Investigate",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Longitudinal recovery after companion dependency or intensive cognitive offloading.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 261,
+    "section": "Investigate",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Whether independent judgment before AI advice reduces moral and behavioral influence.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 262,
+    "section": "Investigate",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Whether non-personalized feed options materially reduce capture or merely shift engagement patterns.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 263,
+    "section": "Investigate",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Guilt-inducing re-engagement prompts as a distinct emotional-manipulation technique.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 265,
+    "section": "Monitor",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Enforcement quality under EU Article 50.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 266,
+    "section": "Monitor",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Implementation of Australia’s “My Feed My Way” mechanism.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 267,
+    "section": "Monitor",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Litigation disclosures concerning recommender concentration and moderation latency.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 268,
+    "section": "Monitor",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Deployment of public-sector AI health coaches.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 269,
+    "section": "Monitor",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Synthetic narratives attached to illness, death, disaster or other emotionally salient real events.",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 283,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Predicted versus observed AI influence",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 285,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Unwanted-use duration",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 287,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Guilt or abandonment language in notifications",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 289,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Interaction-mode transitions",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 291,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Feed concentration ratio",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 293,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Time to harmful recommendation saturation",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 295,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Exposure occurring before moderation",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 297,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Independent-judgment completion rate",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 299,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Provenance survival after transformation",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 301,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Human referral completion",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 303,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Non-personalized feed adoption and reversion",
+    "record_type": "watch_or_action_signal"
+  },
+  {
+    "source_id": "DOC-b80b150f4e08",
+    "paragraph": 305,
+    "section": "Emerging indicators to watch",
+    "week_context": "Review window: November 28 through December 4, 2026Selection standard: Relevance to human agency, novelty, evidence strength, likely impact, and control actionability.",
+    "text": "Real-event-to-synthetic-narrative latency",
+    "record_type": "watch_or_action_signal"
   }
 ]

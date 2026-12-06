@@ -10,6 +10,8 @@ CSF 3.0.0. Documentation: NEW in 3.0. Research intake; event CTSS judgments rema
 
 The unit of intake is one event, news item, report, study, or distinct insight. Each item retains its evidence and its own assessment. A short editorial brief can select highlights; the research ledger keeps the rest.
 
+December 4 intake adds 12 provisional assessments dated December 6, 2026 and 66 tracked excerpts. See [the weekly report](reports/2026-12-04.md), [corrections and decisions](../012_influence_exposure_and_exit.md), and [import receipt](december-2026-receipt.json). All original 87 items and 217 tracker records remain unchanged; the current ledger has 99 items and 283 signals. Three Ofcom records share an evidence family. Missing November weeks are coverage gaps, not zero scores.
+
 ## Start here
 
 - [Full baseline and weekly trends](reports/baseline.md).
@@ -26,7 +28,7 @@ Keep a stable ID, occurrence date if known, publication date if known, intake we
 
 An item may be threat evidence, protective evidence, counterevidence, mixed, or context. Its CTSS describes the human-agency risk being assessed. Its role explains whether the development exposes, reduces, challenges, or frames that risk. A standard announcing safeguards is not automatically evidence that protection works. A helpful study is not relabeled as a harmful event.
 
-The current backfill uses the supplied analysis as evidence. Scores are new CSI provisional judgments dated November 7, 2026. They are not invented historical scores. Each source's original score wording remains intact. No item was excluded for lacking a high headline impact.
+The initial backfill uses the supplied analysis as evidence. Scores are new CSI provisional judgments dated November 7, 2026. They are not invented historical scores. Each source's original score wording remains intact. No item was excluded for lacking a high headline impact.
 
 ## Raw information to an assessment
 
@@ -70,6 +72,7 @@ Repository report receipts hash UTF-8 text with LF line endings, so Windows and 
 <!-- csf-section-files:start -->
 ## Section files
 
+- [december-2026-receipt.json](december-2026-receipt.json)
 - [event-template.json](event-template.json)
 - [events.json](events.json)
 - [manifest.json](manifest.json)

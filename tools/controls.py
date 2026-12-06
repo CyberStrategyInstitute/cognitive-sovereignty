@@ -32,19 +32,19 @@ def replace_block(text,key,body):
 def views():
     controls=read_json(ROOT/'resources/controls.json');domains=read_json(ROOT/'resources/domains.json')
     validate(controls,domains)
-    lines=['# Mitigation catalog','','Use the stable M-ID to connect research, implementation, assessment, and remediation. All 44 inherited IDs are retained; 20 are refined and 13 are added. Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).','','[Search and filter controls](../docs/practice.html#controls) | [JSON](controls.json) | [Domain mappings](domains.json)','']
+    lines=['# Mitigation catalog','','Use the stable M-ID to connect research, implementation, assessment, and remediation. The published 3.0 baseline retained 44 inherited IDs, refined 20, and added 12. Later additions and refinements carry dated latest-change labels below; see [December research](../research/012_influence_exposure_and_exit.md). Guidance is documented, not evidence of field effectiveness. See [the six-domain change assessment](../research/010_domain_controls_and_readiness.md) and [readiness worksheet](readiness-worksheet.md).','','[Search and filter controls](../docs/practice.html#controls) | [JSON](controls.json) | [Domain mappings](domains.json)','']
     results={}
     for d in domains:
         selected=[c for c in controls if c['domain_id']==d['id']]
         lines+=['## '+d['id']+': '+d['name'],'']
         for c in selected:
-            lines += [f'<a id="{c["id"].lower()}"></a>','', '### '+c['id']+': '+c['name'],'',f"Status: {STATUS_LABELS[c['kind']]} in the 3.0 comparison. Owner role: {c['owner_role']}. {c['evidence_status']}.",'',c['implementation'],'','Expected outcome: '+c['expected_outcome'],'','Check: '+c['test'],'','If it fails: '+c['failure_response'],'','Why: '+c['rationale'],'','Threats: '+', '.join(c['taxonomy'])+'. Research: '+', '.join(f'[{p.rsplit("/",1)[-1]}](../{p})' for p in c['research_notes'])+'.','']
+            lines += [f'<a id="{c["id"].lower()}"></a>','', '### '+c['id']+': '+c['name'],'',f"Status: {c.get('latest_change',STATUS_LABELS[c['kind']]+' in the pre-3.0 comparison')}. Owner role: {c['owner_role']}. {c['evidence_status']}.",'',c['implementation'],'','Expected outcome: '+c['expected_outcome'],'','Check: '+c['test'],'','If it fails: '+c['failure_response'],'','Why: '+c['rationale'],'','Threats: '+', '.join(c['taxonomy'])+'. Research: '+', '.join(f'[{p.rsplit("/",1)[-1]}](../{p})' for p in c['research_notes'])+'.','']
         path=ROOT/d['path'];text=path.read_text(encoding='utf-8')
         a=text.index('## 4.');b=text.index('## 5.',a)
         rows=['## 4. Protective Capabilities and Mitigation Catalog','','Stable IDs connect each capability to its research and test. Existing IDs are retained. See the [full catalog](../resources/mitigation-catalog.md) for expected outcomes, owner roles, checks, and failure responses.','','| M-ID | Capability | Counters | Implementation | Research |','|---|---|---|---|---|']
         for c in selected:
             refs=', '.join(f'[{p.rsplit("/",1)[-1].split("_")[0]}](../{p})' for p in c['research_notes'])
-            rows.append(f"| {c['id']} | {c['name']} ({STATUS_LABELS[c['kind']]} in 3.0) | "+', '.join(c['taxonomy'])+' | '+c['implementation']+' | '+refs+' |')
+            rows.append(f"| {c['id']} | {c['name']} ({c.get('latest_change',STATUS_LABELS[c['kind']]+' in the pre-3.0 comparison')}) | "+', '.join(c['taxonomy'])+' | '+c['implementation']+' | '+refs+' |')
         text=text[:a]+'\n'.join(rows)+'\n\n---\n\n'+text[b:]
         for c in selected:
             if c.get('readiness_label'):

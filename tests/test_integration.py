@@ -8,7 +8,9 @@ class IntegrationTests(unittest.TestCase):
     def test_signal_conservation(self):
         records=read_json(signals.PATH)
         signals.validate(records)
-        self.assertEqual(len(records),217)
+        self.assertEqual(len(records),len(read_json(signals.ROOT/'research/intake/signals.json')))
+        prior=read_json(signals.ROOT/'research/intake/december-2026-receipt.json')['preserved_signal_ids']
+        self.assertEqual(217,len([r for r in records if r['id'] in prior]))
         records[0]['source_text']='Changed original'
         with self.assertRaises(ValueError):signals.validate(records)
 

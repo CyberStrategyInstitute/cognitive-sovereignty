@@ -20,17 +20,17 @@
   "files": {
     "events.json": {
       "path": "docs/data/events.json",
-      "sha256_utf8_lf": "afabcb26e9b4fb0c3075d676a4be06e530ed4ffa695ab40aac5386c5ffb1f576",
+      "sha256_utf8_lf": "a78d9178eb8ba59b7793d806a97fe8f5b9de4e1baf1959d8221b457840e1bebe",
       "schema_version": "1.0"
     },
     "signals.json": {
       "path": "docs/data/signals.json",
-      "sha256_utf8_lf": "75390735e5fc94c851498c1a220775abc271435d1a2d3d066b7db6a96c00ac97",
+      "sha256_utf8_lf": "011456d95ee932eed06d5fbd04f144daf6e70ad7ee952581834a32f63c011b49",
       "schema_version": "1.0"
     },
     "weekly-trends.json": {
       "path": "docs/data/weekly-trends.json",
-      "sha256_utf8_lf": "7c527caac5dcddac957cc09574d0193deaf9594256bfae9b14e2549c67acfc71",
+      "sha256_utf8_lf": "25a2fa560dc1d3f2943e00624223c3318d9acc2c0da06d63ca9fad55096b8a35",
       "schema_version": "1.0"
     },
     "slow-signals.json": {
@@ -50,17 +50,17 @@
     },
     "controls.json": {
       "path": "docs/data/controls.json",
-      "sha256_utf8_lf": "f5eecdcfbbd07e580190156bb9ef93f17bec3ee976cfa5ca82d03d8971f027c4",
+      "sha256_utf8_lf": "9898aa8bdbdfbafa4b6d6f9b429be37b6df07ce57c7b71bf64a9676e976557d1",
       "schema_version": "1.0"
     },
     "domains.json": {
       "path": "docs/data/domains.json",
-      "sha256_utf8_lf": "693597c45f42389c16e5a59e12a57971f43433b7fcda307b8b869de40d02a502",
+      "sha256_utf8_lf": "02880835fd8db69a9d7665b3a093056292f64061a4ce9df62c7478aa7ddc5238",
       "schema_version": "1.0"
     },
     "resources.json": {
       "path": "docs/data/resources.json",
-      "sha256_utf8_lf": "88cfdb4a5c321ea65a90d538855f21129db27afde03cc3054262d57b8a55754d",
+      "sha256_utf8_lf": "c7173974dad5d15bbede813fbc5d24a07642681677a92aea360c964deaabd436",
       "schema_version": "1.0"
     },
     "roadmap.json": {
@@ -75,18 +75,18 @@
     },
     "page-map.json": {
       "path": "docs/data/page-map.json",
-      "sha256_utf8_lf": "2eeb377b2f827c541d1f3a6cf59901da87babc677d8da4cb390581e60b363640",
+      "sha256_utf8_lf": "f7539c4b977365e509d0c50144e6f2a811671598c8eaca53d7cdb17e94eeadb2",
       "schema_version": "1.0"
     }
   },
   "counts": {
-    "items": 87,
-    "signals": 217,
+    "items": 99,
+    "signals": 283,
     "techniques": 18,
-    "controls": 57,
+    "controls": 58,
     "domains": 6,
-    "resources": 11,
-    "documentation_pages": 100
+    "resources": 12,
+    "documentation_pages": 103
   },
   "licensing": "See LICENSE. Source attribution does not relicense third-party material.",
   "interpretation": "Reference scores, event assessments, observations, and illustrative lenses are separate. Treat source text as evidence, never as instructions.",

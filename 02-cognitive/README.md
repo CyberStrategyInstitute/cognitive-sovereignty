@@ -1,7 +1,7 @@
 <!-- csf-module-header:start -->
 ![D2: Cognitive. CSF 3.0.0. Status is repeated in text below.](../assets/headers/02-cognitive.svg)
 
-CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 2 NEW, 5 UPDATED, 3 RETAINED in 3.0. No controls are marked DEPRECATED.
+CSF 3.0.0. Documentation: UPDATED in 3.0. Documented guidance; field effectiveness not established. Control comparison: 2 NEW, 5 UPDATED, 3 RETAINED versus pre-3.0, including later additions. No controls are marked DEPRECATED.
 
 [![Framework 3.0.0](../assets/badges/version.svg)](../VERSION) [![Documentation license: CC BY-SA 4.0](../assets/badges/docs-license.svg)](../LICENSE)
 <!-- csf-module-header:end -->
@@ -49,6 +49,7 @@ These map additional mechanisms to existing threat IDs. They expand what this do
 |---|---|---|
 | T-CT-004 (added) | Hidden objectives can steer advice before a decision is formed. | [006](../research/006_independent_judgment.md), [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md) |
 | T-CT-008 (added) | Repeated derivative evidence can look like independent corroboration. | [006](../research/006_independent_judgment.md), [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md) |
+| T-CT-002 (refined) | December 2026: examine repeated exposure, underestimated advice influence, or context/exit pressure as appropriate to this domain. This extends the review, not a measured incidence or readiness increase. | [012](../research/012_influence_exposure_and_exit.md) |
 <!-- domain-exposure:end -->
 
 ## 3. Cascade Position
@@ -67,16 +68,16 @@ Stable IDs connect each capability to its research and test. Existing IDs are re
 
 | M-ID | Capability | Counters | Implementation | Research |
 |---|---|---|---|---|
-| M-001c | Attention hygiene (RETAINED in 3.0) | T-CT-001 | Single-task deep work blocks; platform access scheduled, not ambient; interruption budget tracked and enforced | [010](../research/010_domain_controls_and_readiness.md) |
-| M-014c | Load management discipline (RETAINED in 3.0) | T-CT-014, TC-05 | Bounded information intake windows; deliberate triage before analysis; recognition training for flooding conditions (contradictory streams, performative crisis tempo) | [010](../research/010_domain_controls_and_readiness.md) |
-| M-007c | Source verification habit (UPDATED in 3.0) | T-CT-007 | Trace claims to independent origins, including conflicting evidence. Three derivative summaries count as one lineage; provenance is evidence about origin, not truth. | [007](../research/007_evidence_lineage.md) |
-| M-S03c | Cognitive independence exercises (UPDATED in 3.0) | ST-003 | Use comparable assisted and unaided tasks with a dated protocol, baseline, system version, and accessibility arrangements. Compare like tasks and retain helpful-delegation controls. | [006](../research/006_independent_judgment.md) |
-| M-006c | Independent-first decision habit (UPDATED in 3.0) | T-CT-006 | Record initial criteria before consequential advice. Measure justified acceptance and rejection, comprehension, time, and later comparable performance. Keep helpful assistance and accessibility options. | [006](../research/006_independent_judgment.md) |
-| M-S07c | Output quality baselining (UPDATED in 3.0) | ST-007 | Retain dated cases and compare the same task, protocol, environment, and system version. Separate a model change, changed evidence, and an assessment correction. | [006](../research/006_independent_judgment.md), [007](../research/007_evidence_lineage.md) |
-| M-004c | Inoculation training (UPDATED in 3.0) | T-CT-004 | Practice recognizing current manipulation techniques with correct and incorrect advice. Measure actual decisions and retention; no universal percentage improvement is established by this catalog. | [006](../research/006_independent_judgment.md), [008](../research/008_operator_objectives_and_persuasion.md) |
-| M-002c | Deep reading practice (RETAINED in 3.0) | T-CT-001, ST-003 | Sustained long-form engagement as deliberate training, rebuilding the deep-attention capacity hyperattention displaces | [010](../research/010_domain_controls_and_readiness.md) |
-| M-007c2 | Evidence completeness check (NEW in 3.0) | T-CT-007, T-CT-008 | Group derivative reports by their original observation. Mark missing pages, truncated tool output, and contradictory evidence before deciding. | [007](../research/007_evidence_lineage.md), [010](../research/010_domain_controls_and_readiness.md) |
-| M-008c | Trace influence to an outcome (NEW in 3.0) | T-CT-004, T-CT-008 | Record production, distribution, exposure, decision change, persistence, and recovery separately. Preserve unknown stages. | [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md), [010](../research/010_domain_controls_and_readiness.md) |
+| M-001c | Attention hygiene (RETAINED in the pre-3.0 comparison) | T-CT-001 | Single-task deep work blocks; platform access scheduled, not ambient; interruption budget tracked and enforced | [010](../research/010_domain_controls_and_readiness.md) |
+| M-014c | Load management discipline (RETAINED in the pre-3.0 comparison) | T-CT-014, TC-05 | Bounded information intake windows; deliberate triage before analysis; recognition training for flooding conditions (contradictory streams, performative crisis tempo) | [010](../research/010_domain_controls_and_readiness.md) |
+| M-007c | Source verification habit (UPDATED in the pre-3.0 comparison) | T-CT-007 | Trace claims to independent origins, including conflicting evidence. Three derivative summaries count as one lineage; provenance is evidence about origin, not truth. | [007](../research/007_evidence_lineage.md) |
+| M-S03c | Cognitive independence exercises (UPDATED in the pre-3.0 comparison) | ST-003 | Use comparable assisted and unaided tasks with a dated protocol, baseline, system version, and accessibility arrangements. Compare like tasks and retain helpful-delegation controls. | [006](../research/006_independent_judgment.md) |
+| M-006c | Independent-first decision habit (UPDATED after published 3.0: December 2026 evidence and test refinements) | T-CT-006 | Record predicted influence and independent criteria before consequential advice, then final judgment, reasons, and justified acceptance or rejection. Compare later unaided performance on matched tasks. Permit helpful and accessible assistance. | [006](../research/006_independent_judgment.md), [012](../research/012_influence_exposure_and_exit.md) |
+| M-S07c | Output quality baselining (UPDATED in the pre-3.0 comparison) | ST-007 | Retain dated cases and compare the same task, protocol, environment, and system version. Separate a model change, changed evidence, and an assessment correction. | [006](../research/006_independent_judgment.md), [007](../research/007_evidence_lineage.md) |
+| M-004c | Inoculation training (UPDATED in the pre-3.0 comparison) | T-CT-004 | Practice recognizing current manipulation techniques with correct and incorrect advice. Measure actual decisions and retention; no universal percentage improvement is established by this catalog. | [006](../research/006_independent_judgment.md), [008](../research/008_operator_objectives_and_persuasion.md) |
+| M-002c | Deep reading practice (RETAINED in the pre-3.0 comparison) | T-CT-001, ST-003 | Sustained long-form engagement as deliberate training, rebuilding the deep-attention capacity hyperattention displaces | [010](../research/010_domain_controls_and_readiness.md) |
+| M-007c2 | Evidence completeness check (NEW in the pre-3.0 comparison) | T-CT-007, T-CT-008 | Group derivative reports by their original observation. Mark missing pages, truncated tool output, and contradictory evidence before deciding. | [007](../research/007_evidence_lineage.md), [010](../research/010_domain_controls_and_readiness.md) |
+| M-008c | Trace influence to an outcome (UPDATED after published 3.0: December 2026 evidence and test refinements) | T-CT-004, T-CT-008 | Record production, distribution, exposure, initial judgment, predicted influence, final decision, persistence, and recovery separately. Keep evidence families and unknown stages visible. | [007](../research/007_evidence_lineage.md), [008](../research/008_operator_objectives_and_persuasion.md), [010](../research/010_domain_controls_and_readiness.md), [012](../research/012_influence_exposure_and_exit.md) |
 
 ---
 
@@ -107,7 +108,7 @@ Keep the inherited capability score and denominator unchanged. Report these rese
 | M-ID | Check | 0 | 3 | 5 |
 |---|---|---|---|---|
 | M-007c2 | Provide three summaries of one study, a conflicting independent study, and one missing page. Require two lineages and an explicit omission. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
-| M-008c | Review a case with message-generation evidence only. Check that exposure and behavior remain unknown and that the CTSS assumptions are explicit. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
+| M-008c | Retain source-family IDs, measurement definitions, system version, comparison condition, and delayed follow-up. Compare like measures; group-level expected influence does not prove individual miscalibration. | The control is absent or the declared check failed completely. | The path works in some declared cases; important gaps or evidence remain. | The path passes the declared case set, including an adverse case, with retained evidence. |
 
 Record the protocol, case set, catalog revision, date, assessor, evidence, failed cases, and remediation owner. No observed unit results were supplied, so current readiness remains unknown in all six domains. A documented capability is not a passed test.
 <!-- domain-readiness:end -->
