@@ -310,7 +310,7 @@
     {
       "id": "PAGE-687fb415b70b",
       "path": "docs/CSF-2026-12-04-release-notes.html",
-      "title": "CSF December Research Update: Draft Release Note",
+      "title": "CSF December Research Update: Release Note",
       "module": "docs",
       "change": "NEW after published 3.0 baseline",
       "status": "Repository documentation; implementation limits remain explicit",
