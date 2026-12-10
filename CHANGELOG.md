@@ -1,8 +1,8 @@
 # Change log
 
-## Unreleased: December release-note draft
+## December research release note
 
-- Add the December research release-note draft using the existing colorful HTML release-note layout and section structure, with linked changes, outcomes, checks, upgrade guidance, and open work.
+- Add the December research release note using the existing colorful HTML release-note layout and section structure, with linked changes, outcomes, checks, upgrade guidance, and open work.
 - Link the note from the README and shared site navigation; include it in version checks, the page map, sitemap, and script checks. No framework or assessment data changes.
 
 ## December 4 research intake (merged in PR #8)
